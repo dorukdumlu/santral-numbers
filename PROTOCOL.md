@@ -42,3 +42,24 @@ If five or more of the eight systems give the same digits and the reference has 
 I list those, and report question 1 with and without them. The reference is not edited.
 
 Changes after this commit go into a "Changes" section with the reason.
+
+## Changes
+
+**After the first scoring run.** I read all 88 long numbers that at least one system had wrong, and compared the scorer
+with a second reader that shares no code with it (`scripts/second_reader.py`). Some answers were marked wrong only
+because the same number was spelled another way. `spell()` in `scripts/score.py` now handles these, for the reference
+and the output alike:
+
+- "Iki" with an ASCII capital I (Deepgram) lost its first word: `241806` became `141806`.
+- "14 bin 800" was read as 14000800, not 14800 (ElevenLabs, Speechmatics).
+- Number words written together ("Otuzyedi").
+- A suffix on the last word cut the number: "seksen dört sıfır dokuzda", "84.09'da", "iki bin otuz dördüncü".
+- Dates: "17.06.96" against a spoken "on yedi altı doksan altı"; the year is split off.
+- "yetmiş dokuz, bin dokuz yüz ..." was read as 79 thousand 9 hundred. So was a "bin" after "sıfır dört".
+- "kırk bir. Bir not aldım": the second "bir" is an article.
+
+`python -X utf8 scripts/score.py --as-registered` gives the first rule, `out/tables_registered.txt` its output. Long
+numbers went from 169 to 167, because two references had been misread. No answer to a question above changes.
+
+Not fixed, and only among numbers under five digits: "539 bir saniye" still reads as `5391`, "15:00" as `15`. I did not
+read every short miss, so the figures for all numbers are rougher than those for long ones.

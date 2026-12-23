@@ -1,2 +1,5 @@
 data/
+out/*
+!out/tables_registered.txt
+!out/tables_after.txt
 __pycache__/

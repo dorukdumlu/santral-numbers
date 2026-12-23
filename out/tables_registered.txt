@@ -1,0 +1,53 @@
+Rule: as registered
+676 numbers, 169 long, 470 turns, 104 calls
+
+Q1  system        WER    numbers right            long numbers right
+    soniox        9.44   613  90.7% [88-94]       144  85.2% [80-91]
+    deepgram     10.77   622  92.0% [89-95]       150  88.8% [83-94]
+    gemini       11.91   598  88.5% [85-92]       142  84.0% [78-90]
+    elevenlabs   12.35   581  85.9% [82-90]       127  75.1% [67-83]
+    openai       13.73   575  85.1% [81-89]       126  74.6% [66-84]
+    assemblyai   14.39   584  86.4% [82-90]       133  78.7% [71-86]
+    speechmatics 15.42   532  78.7% [74-84]       111  65.7% [57-75]
+    whisper      18.89   546  80.8% [76-86]       120  71.0% [63-79]
+
+Q2  pairs where the lower-WER system gets fewer long numbers right
+    soniox -> deepgram: WER +1.3 [0.1, 2.6]  long +3.6 [-2.5, 9.9]  not separable
+    elevenlabs -> assemblyai: WER +2.0 [1.2, 2.9]  long +3.5 [-2.7, 10.3]  not separable
+    openai -> assemblyai: WER +0.7 [-0.3, 1.5]  long +4.0 [-1.2, 9.0]  not separable
+    speechmatics -> whisper: WER +3.5 [2.1, 5.0]  long +5.4 [-1.2, 12.1]  not separable
+    flipped pairs: 0
+
+Q3  wrong long numbers: same length / shorter / longer / nothing there
+    soniox         25:  13 /   5 /   7 /   0
+    deepgram       19:  10 /   5 /   4 /   0
+    gemini         27:  11 /   8 /   7 /   1
+    elevenlabs     42:  18 /   9 /  13 /   2
+    openai         43:  21 /  17 /   4 /   1
+    assemblyai     36:  17 /  16 /   3 /   0
+    speechmatics   58:  15 /  28 /  15 /   0
+    whisper        49:  17 /  15 /   9 /   8
+
+Q4  two systems give the same long numbers
+    163 turns have a long number. Right when agreeing: 91.9-100.0% over 28 pairs; agreeing turns 90-136
+    soniox + deepgram: 125 of 126
+    soniox + gemini: 125 of 136
+    gemini + elevenlabs: 114 of 124
+    assemblyai + speechmatics: 97 of 104
+    deepgram + assemblyai: 120 of 122
+    soniox + deepgram: 125 of 126
+    deepgram + whisper: 108 of 108
+
+Reference check: five or more systems give the same other digits
+    AJ_RSzXJdyPummU_U035 ref 72415318 | 5 systems 72045318 | yedi yüz yirmi dört yüz elli üç on sekiz.
+    AJ_k4ptdqzvvvLM_U011 ref 593174 | 5 systems 590374 | Beş yüz doksan üç yüz yetmiş dört.
+    AJ_eYDCXYaZLE4p_U010 ref 1203100 | 6 systems 1200300 | Bizim burada kasap var, ismi Fehmi. Fehmi kasaba gittim, Fehmi kasapta bir iki yüz, üç yüz liralık kadar bir tavuk aldım
+    AJ_6y7M5G9wXL2W_U011 ref 21511051 | 5 systems 21051055 | İki yüz on, beş yüz on, elli bir.
+    AJ_JxcWwgtGhynE_U013 ref 2030 | 6 systems 2034 | Posta kodu yanlış oldu. Sıfır altı iki yüz yetmiş, bir de iki bin otuz dördüncü cadde.
+    AJ_JxcWwgtGhynE_U016 ref 06 | 5 systems 0 | Anladım. K üç Ç N sıfır altı. Değil mi, doğru söylüyorum?
+    AJ_kEkCjrLHYcFs_U013 ref 531172 | 5 systems 503172 | Söylerim. Iı, Elli üç yüz on yedi iki.
+    AJ_G82cybhnRkUv_U011 ref 150 | 7 systems 15 | Yani perşembe günü saat on beş sıfır sıfırda gelebilirler.
+    AJ_KFgNaDRcXBtj_U007 ref 1404985 | 5 systems 14041985 | On dört Sıfır dört bin dokuz yüz seksen beş.
+    AJ_79VjzfTwjKGZ_U014 ref 78346102 | 6 systems 78346502 | Yetmiş sekiz otuz dört altmış bir sıfır iki.
+    AJ_gEkBcYbVp5pu_U024 ref 417 | 7 systems 17 | kırk bir, yedi.
+    without these 11: soniox 91.9/88.3, deepgram 92.3/88.9, gemini 89.9/87.7, elevenlabs 87.2/77.8, openai 85.9/75.9, assemblyai 87.5/80.9, speechmatics 79.5/66.7, whisper 82.0/73.5

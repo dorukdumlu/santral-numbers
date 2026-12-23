@@ -1,0 +1,77 @@
+Sentences
+
+  telefon numaram sıfır beş otuz iki yüz yirmi üç kırk beş altmış yedi
+      damga   telefon numaram 0532 123 45 67
+      tr-itn  telefon numaram sıfır beş otuz iki yüz yirmi üç kırk beş altmış yedi
+  telefon numaram sıfır beş otuz, iki yüz yirmi üç kırk beş altmış yedi
+      damga   telefon numaram 0532 123 45 67
+      tr-itn  telefon numaram sıfır beş otuz, iki yüz yirmi üç kırk beş altmış yedi
+  telefon numaram sıfır beş otuz. İki yüz yirmi üç kırk beş altmış yedi
+      damga   telefon numaram 0530 223 45 67
+      tr-itn  telefon numaram sıfır beş otuz. İki yüz yirmi üç kırk beş altmış yedi
+  yedi yüz yirmi dört yüz elli üç
+      damga   724 153
+      tr-itn  yedi yüz yirmi dört yüz elli üç
+  yedi yüz yirmi, dört yüz elli üç
+      damga   720, 453
+      tr-itn  yedi yüz yirmi, dört yüz elli üç
+  müşteri numaram beş yüz doksan üç yüz yetmiş dört
+      damga   müşteri numaram 593 174
+      tr-itn  müşteri numaram beş yüz doksan üç yüz yetmiş dört
+  yirmi dört yüz lira
+      damga   24 100 TL
+      tr-itn  yirmi dört yüz lira
+  beş yüz yirmi yedi dokuz yüz on dört
+      damga   527 914
+      tr-itn  beş yüz yirmi yedi dokuz yüz on dört
+  dört sekiz iki bir yedi beş dokuz üç
+      damga   4 8 2 bir 7 5 9 3
+      tr-itn  dört sekiz iki bir yedi beş dokuz üç
+  sıfır beş yüz otuz iki yüz yirmi üç kırk beş altmış yedi
+      damga   0532 123 45 67
+      tr-itn  sıfır beş yüz otuz iki yüz yirmi üç kırk beş altmış yedi
+  sıfır beş yüz otuz, iki yüz yirmi üç, kırk beş, altmış yedi
+      damga   0532 123 45 67
+      tr-itn  sıfır beş yüz otuz, iki yüz yirmi üç, kırk beş, altmış yedi
+  sıfır beş yüz otuz iki, yüz yirmi üç, kırk beş, altmış yedi
+      damga   0532 123 45 67
+      tr-itn  sıfır beş yüz otuz iki, yüz yirmi üç, kırk beş, altmış yedi
+
+trnorm turns digits into words, for word error rate
+
+  720 453 -> yedi yüz yirmi dört yüz elli üç
+  724 153 -> yedi yüz yirmi dört yüz elli üç
+
+damga reads back its own words
+
+  customer: {'numbers': 1000, 'two numbers fit': 188, 'came back as another number': 91, 'of these, two numbers fit': 91, 'round first group, two numbers fit': 91}
+      970 800 -> dokuz yüz yetmiş sekiz yüz -> 978 100; with a comma -> 970, 800
+      560 583 -> beş yüz altmış beş yüz seksen üç -> 565 183; with a comma -> 560, 583
+  mobile: {'numbers': 1000, 'two numbers fit': 108, 'came back as another number': 53, 'of these, two numbers fit': 49, 'with the comma, another number': 53, 'of these, two numbers fit, with the comma': 49, 'round first group, two numbers fit': 49}
+      0530 388 27 22 -> sıfır beş yüz otuz üç yüz seksen sekiz yirmi yedi yirmi iki -> 0533 188 27 22; with a comma -> 0533 188 27 22
+      0530 682 18 42 -> sıfır beş yüz otuz altı yüz seksen iki on sekiz kırk iki -> 0536 182 18 42; with a comma -> 0536 182 18 42
+
+The words Deepgram wrote in the turns with a long number
+
+  turns: 162
+  damga right: 131
+  reader of the post right: 142
+  tr-itn right: 2
+  of the turns where two numbers fit, damga right: 10
+  of the turns where two numbers fit, damga wrong: 4
+  damga misses: a spoken "bir" stays a word: 13
+  damga right, reader of the post not: 2
+
+  AJ_Tj7S4AbcUzq4_U008 a spoken "bir" stays a word: ['123456'] | Bir, 2, 3, 4, 5, 6.
+  AJ_iUz2bChz9BSR_U016 a spoken "bir" stays a word: ['48217593'] | 4 8 2 bir 7 5 9 3.
+  AJ_SxasfgTMUAZS_U008 a spoken "bir" stays a word: ['8012001'] | 8 0 bir 2001.
+  AJ_o7LLWARnCne6_U013 a spoken "bir" stays a word: ['418562937'] | 4, bir, 8, 5, 6, 2, 9, 3, 7.
+  AJ_BvHVvkpnKMJd_U008 a spoken "bir" stays a word: ['40712268'] | 4 0 7 bir, 2 2 68.
+  AJ_JxcWwgtGhynE_U006 a spoken "bir" stays a word: ['61285930'] | Söyleyeyim, 6, bir, 2, 8, 5, 9, 3, 0.
+  AJ_JxcWwgtGhynE_U008 a spoken "bir" stays a word: ['61385939'] | Tamam, söylüyorum. A, şimdi gördüm doğrusunu. 6 bir, 3, 8, 5, 9, 3, 9.
+  AJ_H3uUerqzMaBs_U011 a spoken "bir" stays a word: ['418307'] | Tamam, söylüyorum şimdi. Sıfırdan her şeyi düşün. 4 bir 8 3 0 7.
+  AJ_poK383xAaX59_U003 a spoken "bir" stays a word: ['123456'] | Bir, 2, 3, 4, 5, 6.
+  AJ_bqp8QtVgh4ob_U005 a spoken "bir" stays a word: ['503172'] | Tabii, 5 0 3 bir 7 2.
+  AJ_bqp8QtVgh4ob_U006 a spoken "bir" stays a word: ['503172'] | 5 0 3 bir 7 2.
+  AJ_bqp8QtVgh4ob_U017 a spoken "bir" stays a word: ['71402586'] | 7 bir 4 0 2 5 8 6
+  AJ_rBGqrbpaGqA5_U004 a spoken "bir" stays a word: ['527190348', '425093'] |  söylüyorum, 5 2 7 bir 9 0 3 4 8. Pardon yanlış söyledim. 4 2 5 0 9 3.

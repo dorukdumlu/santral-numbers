@@ -6,4 +6,5 @@ out/*
 !out/tables_corrected.txt
 !out/two_readings.txt
 !out/pauses.txt
+!out/parsers.txt
 __pycache__/

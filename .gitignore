@@ -2,4 +2,5 @@ data/
 out/*
 !out/tables_registered.txt
 !out/tables_after.txt
+!out/agreement.txt
 __pycache__/

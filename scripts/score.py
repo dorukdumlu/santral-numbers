@@ -22,9 +22,27 @@ GLUED = re.compile(rf"\b(?:{ANY}){{2,}}\b", F)
 TAIL = re.compile(rf"(?:(?<=\d)|(?<=\d\W)|(?<=\d\W\W)|(?:\b(?:{ANY})\W{{1,2}}))((?:{SAFE})(?={SUFFIX}\b)|(?:bir|on|altı|yedi)(?=(?:[ıiuü]?nc[ıiuü]|[dt][ae])\b)){SUFFIX}\b", F)
 STRICT = True
 
+# Correction of 23 December 2026 (PROTOCOL.md, "Changes"). The same words can be two numbers: "yirmi dört yüz" is 20 400
+# or 24 100. A comma after the tens decides it. Without one the longest number is taken, 24 100. MARK keeps two groups apart.
+TENS, UNIT = 'on|yirmi|otuz|kırk|elli|altmış|yetmiş|seksen|doksan', 'iki|üç|dört|beş|altı|yedi|sekiz|dokuz'
+MARK, MONTH = 'ayrıyeten', 'ocak|şubat|mart|nisan|mayıs|haziran|temmuz|ağustos|eylül|ekim|kasım|aralık'
+APART = re.compile(rf'\b({TENS}|yüz)[,.;]\s+(?=(?:{UNIT})\s+yüz\b)', F)
+NOT_PART = [re.compile(rf'[,.]?\s+(?=(?:(?:on\s+)?(?:{UNIT})|on|\d{{1,2}})\s+[ht]ane)', F),          # "on yedi, sekiz hane", "8 tane": eight digits
+            re.compile(r'[,.]\s+(?=bir\s+de\b)', F),                                                # "iki yüz yetmiş, bir de": also
+            re.compile(rf'[,.]\s+(?=(?:(?:{TENS})(?:\s+(?:bir|{UNIT}))?|bir|{UNIT})\s+(?:{MONTH})\b)', F),   # a day and its month
+            re.compile(rf'\s+(?=\d{{1,2}}\s+(?:{MONTH})\b)', F)]
+# Four references without that comma where the longest number is the wrong one, with what shows it.
+REFS = {'AJ_RSzXJdyPummU_U035': ('yirmi dört yüz', 'yirmi, dört yüz', 'two turns earlier the caller says "Yedi yüz yirmi" and stops'),
+        'AJ_k4ptdqzvvvLM_U011': ('doksan üç yüz', 'doksan, üç yüz', 'two turns earlier the caller says "Sıfır üç yetmiş dört": it ends in 0374'),
+        'AJ_kEkCjrLHYcFs_U013': ('Elli üç yüz', 'Elli, üç yüz', 'the same number in AJ_bqp8QtVgh4ob_U005: "Beş sıfır üç bir yedi iki"'),
+        'AJ_6y7M5G9wXL2W_U010': ('elli beş yüz,', 'elli, beş yüz,', 'the caller repeats the group: "beş yüz, beş yüz diyorum"')}
+
 
 def spell(text, date_zero=True):
     text = re.sub(r'\bIki', 'İki', text or '').replace('’', "'")
+    text = APART.sub(rf'\1 {MARK} ', text)
+    for rule in NOT_PART:
+        text = rule.sub(' ayrı ', text)
     text = GLUED.sub(lambda m: ' '.join(re.findall(ANY, m.group(), F)), text)
     text = re.sub(r'\b(\d{1,3}) bin (\d{1,3})(?!\d)', lambda m: str(int(m[1]) * 1000 + int(m[2])) if m[2][0] != '0' else m[0], text, flags=F)
     text = re.sub(r'\b(\d{1,2})[./-](\d{1,2})[./-](\d{4}|\d{2})\b',
@@ -38,7 +56,7 @@ def spell(text, date_zero=True):
 
 
 def runs(text, date_zero=True):
-    return [m.group().replace(' ', '') for m in RUN.finditer(normalize(text if STRICT else spell(text, date_zero)))]
+    return [m.group().replace(' ', '') for m in RUN.finditer(normalize(text if STRICT else spell(text, date_zero)).replace(f' {MARK} ', ' '))]
 
 
 def runs_like(ref, text):
@@ -116,12 +134,21 @@ def self_test():
         assert len(match(runs(b), runs_like(runs(b), a))) == len(runs(b)), (runs(b), runs_like(runs(b), a))
     for a, b in (('241805', 'iki yüz kırk bir sekiz yüz altı'), ('14.05.1985', 'on dört sıfır dört bin dokuz yüz seksen beş'), ('14 bin 080', 'on dört bin sekiz yüz')):
         assert len(match(runs(b), runs_like(runs(b), a))) < len(runs(b)), a
+    for a, b in (('yedi yüz yirmi dört yüz elli üç', ['724153']), ('yedi yüz yirmi, dört yüz elli üç', ['720453']), ('beş yüz, dört yüz on', ['500410']),
+                 ('elli üç, doksan, kırk dört, on yedi, sekiz hane', ['53904417', '8']), ('sıfır altı iki yüz yetmiş, bir de iki bin', ['06270', '2000']),
+                 ('on yedi altı doksan altı. On yedi haziran', ['17696', '17']), ('17 6 96 17 Haziran', ['17696', '17']), ('53, 90, 44, 17, 8 tane', ['53904417', '8']), ('dört yüz iki, beş yüz seksen altı', ['402586'])):
+        assert runs(a) == b, (a, runs(a), b)
     STRICT = keep
     assert runs('8.000 lira') == runs('sekiz bin lira') == ['8000'] and runs('0532') == ['0532']
 
 
 def load():
     refs = [json.loads(l) for l in open(ROOT / 'data/hf/data/test/metadata.jsonl', encoding='utf-8')]
+    for r in refs:
+        if not STRICT and r['segment_id'] in REFS:
+            a, b, _ = REFS[r['segment_id']]
+            assert r['text'].count(a) == 1
+            r['text'] = r['text'].replace(a, b)
     hyps = {}
     for p in sorted((ROOT / 'data/code/results').glob('*/hypotheses.jsonl')):
         hyps[p.parent.name] = {r['segment_id']: r['text'] or '' for r in map(json.loads, open(p, encoding='utf-8'))}

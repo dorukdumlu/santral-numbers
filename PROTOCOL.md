@@ -63,3 +63,25 @@ numbers went from 169 to 167, because two references had been misread. No answer
 
 Not fixed, and only among numbers under five digits: "539 bir saniye" still reads as `5391`, "15:00" as `15`. I did not
 read every short miss, so the figures for all numbers are rougher than those for long ones.
+
+**Correction, 23 December 2026, after the results were published.** The same Turkish words can be two numbers: "yedi yüz
+yirmi dört yüz elli üç" is 720 453 or 724 153. `score.py` always took the longest number, 724 153, for the transcript
+too. 14 of the 162 turns have such words, and in 6 of them the longest number is the wrong one
+(`scripts/two_readings.py`). Systems that write digits were marked wrong there for being right. What changed, in both
+number readers and for all systems alike:
+
+- A comma or full stop after the tens decides: "yirmi, dört yüz" is 20 400. Two of the six have that comma.
+- For the other four, the reading of the transcript is fixed by hand. `REFS` in `scripts/score.py` names the evidence for
+  each. The words of the transcript stay the same. For a system that writes such words without a comma, the longest
+  number still counts, because that is what a parser would get.
+- Three smaller faults, found by reading all 162 references: "on yedi, sekiz hane" (eight digits) added an 8 to the
+  number, "iki yüz yetmiş, bir de" (also) added a 1, and a day before a month was joined to the number before it.
+
+Tables: [out/tables_corrected.txt](out/tables_corrected.txt); [out/tables_after.txt](out/tables_after.txt) has the ones
+from before. Two answers change:
+
+- Question 2 now has one flipped pair. Whisper has a higher WER than Speechmatics and gets more long numbers right,
+  124 against 109. By the rule above, that supports "WER hides number errors".
+- Deepgram and Soniox now have 148 long numbers right each. They had 152 and 146.
+
+Soniox and Deepgram agree in 128 turns as before, and are right in 126, not 127.

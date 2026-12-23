@@ -3,4 +3,6 @@ out/*
 !out/tables_registered.txt
 !out/tables_after.txt
 !out/agreement.txt
+!out/tables_corrected.txt
+!out/two_readings.txt
 __pycache__/

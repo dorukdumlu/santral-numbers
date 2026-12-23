@@ -1,52 +1,49 @@
-162 turns with a long number; 6 where five or more systems agree on another number:
-    AJ_RSzXJdyPummU_U035 ['72415318'] yedi yüz yirmi dört yüz elli üç on sekiz.
-    AJ_k4ptdqzvvvLM_U011 ['593174'] Beş yüz doksan üç yüz yetmiş dört.
-    AJ_eYDCXYaZLE4p_U010 ['1203100'] Bizim burada kasap var, ismi Fehmi. Fehmi kasaba gittim, Fehmi kasapta bir iki y
-    AJ_6y7M5G9wXL2W_U011 ['21511051'] İki yüz on, beş yüz on, elli bir.
-    AJ_kEkCjrLHYcFs_U013 ['531172'] Söylerim. Iı, Elli üç yüz on yedi iki.
+162 turns with a long number; 2 where five or more systems agree on another number:
+    AJ_6y7M5G9wXL2W_U011 ['21051051'] İki yüz on, beş yüz on, elli bir.
     AJ_79VjzfTwjKGZ_U014 ['78346102'] Yetmiş sekiz otuz dört altmış bir sıfır iki.
 
 One system: turns where every long number is right
-    assemblyai   127 of 162; wrote a long number in 162 turns, 127 of them right (78.4%, 71.4-84.0); 10 turns without one in the reference
-    deepgram     146 of 162; wrote a long number in 162 turns, 146 of them right (90.1%, 84.6-93.8); 3 turns without one in the reference
-    elevenlabs   121 of 162; wrote a long number in 160 turns, 121 of them right (75.6%, 68.4-81.6); 7 turns without one in the reference
-    gemini       134 of 162; wrote a long number in 167 turns, 134 of them right (80.2%, 73.5-85.6); 10 turns without one in the reference
-    openai       120 of 162; wrote a long number in 160 turns, 120 of them right (75.0%, 67.8-81.1); 6 turns without one in the reference
-    soniox       135 of 162; wrote a long number in 163 turns, 135 of them right (82.8%, 76.3-87.8); 9 turns without one in the reference
-    speechmatics 100 of 162; wrote a long number in 159 turns, 100 of them right (62.9%, 55.2-70.0); 10 turns without one in the reference
-    whisper      111 of 162; wrote a long number in 143 turns, 111 of them right (77.6%, 70.1-83.7); 6 turns without one in the reference
+    assemblyai   129 of 162; wrote a long number in 162 turns, 129 of them right (79.6%, 72.8-85.1); 10 turns without one in the reference
+    deepgram     142 of 162; wrote a long number in 162 turns, 142 of them right (87.7%, 81.7-91.9); 3 turns without one in the reference
+    elevenlabs   127 of 162; wrote a long number in 160 turns, 127 of them right (79.4%, 72.5-84.9); 7 turns without one in the reference
+    gemini       138 of 162; wrote a long number in 167 turns, 138 of them right (82.6%, 76.2-87.6); 10 turns without one in the reference
+    openai       122 of 162; wrote a long number in 160 turns, 122 of them right (76.2%, 69.1-82.2); 6 turns without one in the reference
+    soniox       137 of 162; wrote a long number in 163 turns, 137 of them right (84.0%, 77.7-88.9); 9 turns without one in the reference
+    speechmatics 96 of 162; wrote a long number in 159 turns, 96 of them right (60.4%, 52.6-67.6); 10 turns without one in the reference
+    whisper      115 of 162; wrote a long number in 143 turns, 115 of them right (80.4%, 73.2-86.1); 6 turns without one in the reference
 
-soniox + deepgram: agree 128, right 127 (99.2%, Wilson 95.7-99.9)
+soniox + deepgram: agree 128, right 126 (98.4%, Wilson 94.5-99.6)
+    agreed and wrong: AJ_eYDCXYaZLE4p_U010 ref ['1200300'] both ['1203100'] | Bizim burada kasap var, ismi Fehmi. Fehmi kasaba gittim, Fehmi kasapta bir iki yüz, üç yüz liralık kadar bir tavuk aldım. | Benim burada kasat var, ismi FM FM kasada gittim, FM kasatta bir iki yüz üç yüz liralık kadar bir tavuk aldım. | Burada kasap var, ismi Fehmi. Fehmi Kasap'a gittim. Fehmi Kasap'ta bir iki yüz üç yüz liralık kadar bir tavuk aldım.
     agreed and wrong: AJ_79VjzfTwjKGZ_U014 ref ['78346102'] both ['78346502'] | Yetmiş sekiz otuz dört altmış bir sıfır iki. | 78346502. | Yetmiş sekiz otuz dört altmış beş sıfır iki
-    the other 34 turns: both wrong 7, only soniox right 8, only deepgram right 19
-    either wrote a long number in 171 turns; ask again in 43: deepgram right in 19, soniox right in 8
+    the other 34 turns: both wrong 7, only soniox right 11, only deepgram right 16
+    either wrote a long number in 171 turns; ask again in 43: deepgram right in 16, soniox right in 11
     standard: agree in 109 of 121 turns, right 109
-    challenging: agree in 19 of 41 turns, right 18
-    167 long numbers, 91 different ones; the agreed and right turns hold 73 different ones
+    challenging: agree in 19 of 41 turns, right 17
+    167 long numbers, 90 different ones; the agreed and right turns hold 72 different ones
     speakers unknown; calls with an agreed turn: 81
        ['12884'] | soniox [] | deepgram ['12884']
        ['503172'] | soniox ['500372'] | deepgram ['503172']
        ['402586'] | soniox [] | deepgram ['402586']
        ['72720'] | soniox [] | deepgram []
-       ['72415318'] | soniox ['72045318'] | deepgram ['72415318']
+       ['72045318'] | soniox ['72045318'] | deepgram ['72415318']
        ['418307'] | soniox [] | deepgram []
        ['61948772'] | soniox ['61948773'] | deepgram ['61948772']
        ['8012001'] | soniox [] | deepgram ['8012001']
-       ['593174'] | soniox ['590374'] | deepgram ['593174']
+       ['590374'] | soniox ['590374'] | deepgram ['593174']
        ['926058'] | soniox ['926058'] | deepgram ['9262458']
        ['284763'] | soniox [] | deepgram ['284763']
        ['284763'] | soniox [] | deepgram ['284763']
-       ['245555105100'] | soniox ['30550500500'] | deepgram ['245555105100']
-       ['21511051'] | soniox ['21051055'] | deepgram ['21511051']
+       ['245550500500'] | soniox ['30550500500'] | deepgram ['245550500500']
+       ['21051051'] | soniox ['21051055'] | deepgram ['21051051']
        ['40712268'] | soniox ['10712268'] | deepgram ['712268']
        ['05994123807'] | soniox ['05894123807'] | deepgram ['058941238']
        ['5998361052'] | soniox ['59948361052'] | deepgram ['5998361052']
-       ['539044178'] | soniox ['5394178'] | deepgram ['539044178']
+       ['53904417'] | soniox ['5394178'] | deepgram ['53904417']
        ['61385939'] | soniox ['61285939'] | deepgram ['61385939']
-       ['06271'] | soniox ['06370'] | deepgram ['062000']
+       ['06270'] | soniox ['06370'] | deepgram ['062000']
        ['06370'] | soniox ['06370'] | deepgram ['10341', '06370']
        ['61285930'] | soniox ['61285930'] | deepgram ['61285939']
-       ['1769617'] | soniox [] | deepgram ['1769617']
+       ['17696'] | soniox [] | deepgram ['17696']
        ['89157743'] | soniox ['891571'] | deepgram []
        ['5998361052'] | soniox ['5998361052'] | deepgram ['5968961052']
        ['5998361052'] | soniox ['5998361052'] | deepgram ['5998061052']
@@ -54,39 +51,39 @@ soniox + deepgram: agree 128, right 127 (99.2%, Wilson 95.7-99.9)
        ['40712268'] | soniox ['40712268'] | deepgram ['40712262']
        ['78346102'] | soniox ['791979', '78346102'] | deepgram ['78346102']
        ['14800'] | soniox ['14800'] | deepgram ['1014800']
-       ['531172'] | soniox ['503172'] | deepgram ['531172']
+       ['503172'] | soniox ['503172'] | deepgram ['531172']
        ['241806'] | soniox ['241800'] | deepgram ['241806']
        ['733505194'] | soniox ['733805194'] | deepgram ['733505194']
        ['92640375'] | soniox ['492640375'] | deepgram ['926403']
 
 All pairs: agreed, right, wrong, wrong without the suspect references
     deepgram     whisper       107  107   0   0   100.0%   without suspects 100.0%
-    deepgram     soniox        128  127   1   0   99.2%   without suspects 100.0%
-    assemblyai   deepgram      125  123   2   1   98.4%   without suspects 99.2%
-    deepgram     openai        120  118   2   1   98.3%   without suspects 99.1%
-    deepgram     elevenlabs    118  116   2   2   98.3%   without suspects 98.3%
-    deepgram     speechmatics  100   98   2   1   98.0%   without suspects 99.0%
-    soniox       speechmatics   96   94   2   1   97.9%   without suspects 98.9%
-    gemini       speechmatics   94   92   2   0   97.9%   without suspects 100.0%
-    elevenlabs   speechmatics   92   90   2   1   97.8%   without suspects 98.9%
+    elevenlabs   whisper       106  105   1   1   99.1%   without suspects 99.0%
+    gemini       speechmatics   93   92   1   0   98.9%   without suspects 100.0%
+    elevenlabs   speechmatics   90   89   1   1   98.9%   without suspects 98.9%
+    speechmatics whisper        83   82   1   1   98.8%   without suspects 98.8%
+    deepgram     soniox        128  126   2   1   98.4%   without suspects 99.2%
+    deepgram     elevenlabs    120  118   2   2   98.3%   without suspects 98.3%
+    elevenlabs   openai        113  111   2   2   98.2%   without suspects 98.2%
+    gemini       whisper       109  107   2   1   98.2%   without suspects 99.1%
+    openai       whisper       106  104   2   1   98.1%   without suspects 99.0%
     deepgram     gemini        129  126   3   2   97.7%   without suspects 98.4%
-    speechmatics whisper        85   83   2   1   97.6%   without suspects 98.8%
-    elevenlabs   openai        112  108   4   2   96.4%   without suspects 98.2%
-    openai       whisper       105  101   4   1   96.2%   without suspects 99.0%
-    assemblyai   soniox        124  119   5   1   96.0%   without suspects 99.2%
-    gemini       openai        118  113   5   1   95.8%   without suspects 99.1%
-    openai       soniox        118  113   5   2   95.8%   without suspects 98.3%
-    elevenlabs   whisper       106  101   5   1   95.3%   without suspects 99.0%
-    assemblyai   elevenlabs    119  113   6   3   95.0%   without suspects 97.4%
-    soniox       whisper       111  105   6   2   94.6%   without suspects 98.1%
-    gemini       whisper       109  103   6   1   94.5%   without suspects 99.0%
-    assemblyai   gemini        126  119   7   2   94.4%   without suspects 98.3%
-    assemblyai   whisper       108  102   6   2   94.4%   without suspects 98.1%
-    elevenlabs   gemini        122  115   7   3   94.3%   without suspects 97.5%
-    elevenlabs   soniox        122  115   7   4   94.3%   without suspects 96.6%
-    openai       speechmatics  100   94   6   4   94.0%   without suspects 95.8%
-    assemblyai   openai        122  114   8   5   93.4%   without suspects 95.8%
-    gemini       soniox        133  124   9   4   93.2%   without suspects 96.9%
-    assemblyai   speechmatics  103   96   7   5   93.2%   without suspects 95.0%
+    assemblyai   deepgram      125  122   3   2   97.6%   without suspects 98.4%
+    assemblyai   soniox        124  121   3   1   97.6%   without suspects 99.2%
+    elevenlabs   gemini        122  119   3   3   97.5%   without suspects 97.5%
+    assemblyai   elevenlabs    119  116   3   3   97.5%   without suspects 97.5%
+    deepgram     openai        119  116   3   2   97.5%   without suspects 98.3%
+    gemini       openai        119  116   3   1   97.5%   without suspects 99.1%
+    soniox       whisper       111  108   3   2   97.3%   without suspects 98.2%
+    assemblyai   whisper       108  105   3   2   97.2%   without suspects 98.1%
+    soniox       speechmatics   97   94   3   2   96.9%   without suspects 97.9%
+    assemblyai   gemini        126  122   4   2   96.8%   without suspects 98.4%
+    elevenlabs   soniox        122  118   4   4   96.7%   without suspects 96.7%
+    openai       soniox        119  115   4   2   96.6%   without suspects 98.3%
+    gemini       soniox        133  127   6   4   95.5%   without suspects 96.9%
+    assemblyai   openai        122  116   6   4   95.1%   without suspects 96.7%
+    deepgram     speechmatics   98   93   5   4   94.9%   without suspects 95.9%
+    assemblyai   speechmatics  101   95   6   5   94.1%   without suspects 95.0%
+    openai       speechmatics   98   91   7   6   92.9%   without suspects 93.8%
 
-Wrong long numbers with the right length, all systems: 120 of 273
+Wrong long numbers with the right length, all systems: 107 of 261

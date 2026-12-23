@@ -7,6 +7,7 @@ score.STRICT = False
 U = dict(zip('bir iki üç dört beş altı yedi sekiz dokuz'.split(), range(1, 10)))
 T = dict(zip('on yirmi otuz kırk elli altmış yetmiş seksen doksan'.split(), range(10, 100, 10)))
 FILL = {'ıı', 'ııı', 'ee', 'eee', 'e', 'ı', 'iı', 'ıh', 'hı', 'evet', 'yani'}
+MONTHS = set('ocak şubat mart nisan mayıs haziran temmuz ağustos eylül ekim kasım aralık'.split())
 W = sorted([*U, *T, 'yüz', 'bin', 'sıfır'], key=len, reverse=True)
 SUF = r"(?:'?(?:[yn]?[ıiuüae]|[dt][ae]n?|l[ıiuü]k?|inci|ıncı|uncu|üncü|nci|ncı|si|sı|ydi|de|da))?"
 
@@ -34,8 +35,15 @@ def read(t):
         nonlocal cur, low
         if cur is not None: run.append(str(cur) if not isinstance(cur, str) else cur)
         cur = low = None
-    for k, w in tokens(t):
+    seq = [*tokens(t), ('x', ''), ('x', '')]
+    for i, (k, w) in enumerate(seq[:-2]):
         if k == 'p': comma = True; continue
+        after = seq[i + 1]
+        # "yirmi, dört yüz" is 20 400; "sekiz hane" counts digits; ", bir de" means also; "on yedi haziran" is a day
+        if k != 'x' and comma and w in U and after == ('w', 'yüz'): flush()
+        elif k != 'x' and (after[1][:4] in ('hane', 'tane') or k == 'd' and after[1] in MONTHS or comma and (after[1] in MONTHS or w == 'bir' and after[1] == 'de' or w in T and seq[i + 2][1] in MONTHS)):
+            flush()
+            if run: runs.append(''.join(run)); run = []
         if k == 'x':
             flush()
             if run: runs.append(''.join(run)); run = []
@@ -64,7 +72,9 @@ def read(t):
 
 for a, b in (('Beş yüz yirmi yedi dokuz yüz on dört.', ['527914']), ('14 bin 800 lira', ['14800']), ('Iki yüz kırk bir sekiz yüz altı', ['241806']),
              ('Otuz ekim yetmiş dokuz, bin dokuz yüz yetmiş dokuz yani', ['30', '791979']), ('Sıfır beş yüz doksan dokuz dört yüz on iki otuz sekiz sıfır yedi', ['05994123807']),
-             ('8.000 lira, 240 dakika', ['8000', '240']), ('Yedi yüz otuz üç, beş yüz beş, yüz doksan dört.', ['733505194']), ('bin yedi yüz elli altı sokak', ['1756'])):
+             ('8.000 lira, 240 dakika', ['8000', '240']), ('Yedi yüz otuz üç, beş yüz beş, yüz doksan dört.', ['733505194']), ('bin yedi yüz elli altı sokak', ['1756']),
+             ('yedi yüz yirmi, dört yüz elli üç', ['720453']), ('doksan, kırk dört, on yedi, sekiz hane', ['904417', '8']), ('sıfır altı iki yüz yetmiş, bir de iki bin', ['06270', '1', '2000']),
+             ('on yedi altı doksan altı. On yedi haziran', ['17696', '17']), ('17 6 96 17 Haziran', ['17696', '17']), ('53, 90, 44, 17, 8 tane', ['53904417', '8'])):
     assert read(a) == b, (a, read(a), b)
 
 if __name__ == '__main__':

@@ -1,0 +1,55 @@
+14 of 162 turns with a long number have words that fit two numbers. In 6 the longest number is the wrong one.
+  AJ_3UpYexymZGnf_U009 longest ('536184',) right ('536184',) (the longest number) | systems that write digits: 6 of 6 have it | Tabii. Beş yüz otuz altı yüz seksen dört.
+  AJ_RSzXJdyPummU_U012 longest ('358127',) right ('358127',) (the longest number) | systems that write digits: 4 of 4 have it | üç yüz elli sekiz yüz yirmi yedi.
+  AJ_RSzXJdyPummU_U035 longest ('72415318',) right ('72045318',) (two turns earlier the caller says "Yedi yüz yirmi" and stops) | systems that write digits: 5 of 5 have it | yedi yüz yirmi dört yüz elli üç on sekiz.
+  AJ_pYcSxqF7AZ4e_U004 longest ('609118640',) right ('609118640',) (the longest number) | systems that write digits: 5 of 6 have it | Tamam ben süpürgenin kodunu söyleyeyim o zaman. Altı yüz dokuz yüz on sekiz altı yüz kırk.
+  AJ_5pGcDkDySbda_U007 longest ('845168027',) right ('845168027',) (the longest number) | systems that write digits: 6 of 6 have it | Sekiz yüz kırk beş yüz altmış sekiz sıfır yirmi yedi.
+  AJ_k4ptdqzvvvLM_U011 longest ('593174',) right ('590374',) (two turns earlier the caller says "Sıfır üç yetmiş dört": it ends in 0374) | systems that write digits: 5 of 5 have it | Beş yüz doksan üç yüz yetmiş dört.
+  AJ_eYDCXYaZLE4p_U010 longest ('1203100',) right ('1200300',) (comma in the transcript) | systems that write digits: 6 of 6 have it | Bizim burada kasap var, ismi Fehmi. Fehmi kasaba gittim, Fehmi kasapta bir iki yüz, üç yüz
+  AJ_6y7M5G9wXL2W_U010 longest ('245555105100',) right ('245550500500',) (the caller repeats the group: "beş yüz, beş yüz diyorum") | systems that write digits: 1 of 3 have it | İki yüz kırk beş beş yüz elli beş yüz, beş yüz diyorum pardon, elli bir.
+  AJ_6y7M5G9wXL2W_U011 longest ('21511051',) right ('21051051',) (comma in the transcript) | systems that write digits: 1 of 6 have it | İki yüz on, beş yüz on, elli bir.
+  AJ_kEkCjrLHYcFs_U013 longest ('531172',) right ('503172',) (the same number in AJ_bqp8QtVgh4ob_U005: "Beş sıfır üç bir yedi iki") | systems that write digits: 5 of 5 have it | Söylerim. Iı, Elli üç yüz on yedi iki.
+  AJ_KxzsSYcU8Vk8_U002 longest ('358127',) right ('358127',) (the longest number) | systems that write digits: 6 of 6 have it | Tabii, üç yüz elli sekiz yüz yirmi yedi.
+  AJ_PaaBBGMyUXxd_U003 longest ('609118640',) right ('609118640',) (the longest number) | systems that write digits: 6 of 6 have it | Sipariş numarası, kağıdı burada bir yere koymuştum. Tamam, buldum. Altı yüz dokuz yüz on s
+  AJ_TqgYUZXiE3q9_U003 longest ('418109274',) right ('418109274',) (the longest number) | systems that write digits: 6 of 6 have it | Tamam, söylüyorum. Dört yüz on sekiz yüz dokuz iki yüz yetmiş dört.
+  AJ_xDcE3MjMHRda_U012 longest ('42986107',) right ('42986107',) (the longest number) | systems that write digits: 6 of 6 have it | Tabii. Kırk iki dokuz yüz seksen altı yüz yedi. Doğru yazdım bence. Bir de ben iki şey dah
+
+Turns with a long number: right, and wrong although the words fit the right number
+  assemblyai    129   1
+  deepgram      142   4
+  elevenlabs    127   0
+  gemini        138   0
+  openai        122   1
+  soniox        137   1
+  speechmatics   96   3
+  whisper       115   0
+
+Pairs: agreed, right with the longest number on both sides | accepted, right when exactly one number fits both | left open, two fit
+  assemblyai   deepgram      125 122  |  125 123  |   3
+  assemblyai   elevenlabs    119 116  |  120 117  |   0
+  assemblyai   gemini        126 122  |  127 123  |   0
+  assemblyai   openai        122 116  |  123 117  |   1
+  assemblyai   soniox        124 121  |  127 123  |   0
+  assemblyai   speechmatics  101  95  |  102  96  |   2
+  assemblyai   whisper       108 105  |  108 105  |   1
+  deepgram     elevenlabs    120 118  |  124 122  |   0
+  deepgram     gemini        129 126  |  133 130  |   0
+  deepgram     openai        119 116  |  120 118  |   2
+  deepgram     soniox        128 126  |  131 129  |   1
+  deepgram     speechmatics   98  93  |   91  88  |   9
+  deepgram     whisper       107 107  |  109 109  |   2
+  elevenlabs   gemini        122 119  |  122 119  |   0
+  elevenlabs   openai        113 111  |  114 112  |   0
+  elevenlabs   soniox        122 118  |  123 119  |   0
+  elevenlabs   speechmatics   90  89  |   93  92  |   0
+  elevenlabs   whisper       106 105  |  106 105  |   0
+  gemini       openai        119 116  |  120 117  |   0
+  gemini       soniox        133 127  |  134 128  |   0
+  gemini       speechmatics   93  92  |   96  95  |   0
+  gemini       whisper       109 107  |  109 107  |   0
+  openai       soniox        119 115  |  121 117  |   0
+  openai       speechmatics   98  91  |   98  92  |   2
+  openai       whisper       106 104  |  107 105  |   0
+  soniox       speechmatics   97  94  |  101  98  |   0
+  soniox       whisper       111 108  |  113 109  |   0
+  speechmatics whisper        83  82  |   86  84  |   1

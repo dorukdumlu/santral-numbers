@@ -1,0 +1,45 @@
+Rule: with the spelling rules
+681 numbers, 167 long, 470 turns, 104 calls
+
+Q1  system        WER    numbers right            long numbers right
+    soniox        9.44   628  92.2% [90-95]       148  88.6% [83-94]
+    deepgram     10.77   629  92.4% [89-95]       148  88.6% [83-94]
+    gemini       11.91   610  89.6% [86-93]       147  88.0% [82-93]
+    elevenlabs   12.35   600  88.1% [85-91]       136  81.4% [74-88]
+    openai       13.73   580  85.2% [81-89]       127  76.0% [68-85]
+    assemblyai   14.39   596  87.5% [84-91]       136  81.4% [75-88]
+    speechmatics 15.42   541  79.4% [75-84]       109  65.3% [57-74]
+    whisper      18.89   557  81.8% [77-86]       124  74.3% [66-82]
+
+Q2  pairs where the lower-WER system gets fewer long numbers right
+    openai -> assemblyai: WER +0.7 [-0.3, 1.5]  long +5.3 [0.0, 10.8]  not separable
+    speechmatics -> whisper: WER +3.5 [2.1, 5.0]  long +9.0 [1.7, 16.4]  FLIPPED
+    flipped pairs: 1
+
+Q3  wrong long numbers: same length / shorter / longer / nothing there
+    soniox         19:  12 /   5 /   2 /   0
+    deepgram       19:  11 /   5 /   3 /   0
+    gemini         20:   7 /   8 /   4 /   1
+    elevenlabs     31:  13 /   9 /   7 /   2
+    openai         40:  19 /  17 /   3 /   1
+    assemblyai     31:  15 /  14 /   2 /   0
+    speechmatics   58:  17 /  27 /  14 /   0
+    whisper        43:  13 /  16 /   6 /   8
+
+Q4  two systems give the same long numbers
+    162 turns have a long number. Right when agreeing: 92.9-100.0% over 28 pairs; agreeing turns 83-133
+    soniox + deepgram: 126 of 128
+    openai + speechmatics: 91 of 98
+    assemblyai + speechmatics: 95 of 101
+    deepgram + speechmatics: 93 of 98
+    gemini + speechmatics: 92 of 93
+    elevenlabs + whisper: 105 of 106
+    deepgram + whisper: 107 of 107
+
+Reference check: five or more systems give the same other digits
+    AJ_6y7M5G9wXL2W_U011 ref 21051051 | 5 systems 21051055 | İki yüz on, beş yüz on, elli bir.
+    AJ_JxcWwgtGhynE_U016 ref 06 | 5 systems 0 | Anladım. K üç Ç N sıfır altı. Değil mi, doğru söylüyorum?
+    AJ_G82cybhnRkUv_U011 ref 1500 | 7 systems 15 | Yani perşembe günü saat on beş sıfır sıfırda gelebilirler.
+    AJ_79VjzfTwjKGZ_U014 ref 78346102 | 6 systems 78346502 | Yetmiş sekiz otuz dört altmış bir sıfır iki.
+    AJ_gEkBcYbVp5pu_U024 ref 417 | 7 systems 17 | kırk bir, yedi.
+    without these 5: soniox 92.8/89.7, deepgram 92.8/89.1, gemini 90.2/89.1, elevenlabs 88.5/81.2, openai 85.8/77.0, assemblyai 88.2/82.4, speechmatics 80.0/66.1, whisper 82.2/74.5

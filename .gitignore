@@ -7,4 +7,5 @@ out/*
 !out/two_readings.txt
 !out/pauses.txt
 !out/parsers.txt
+!out/readings.txt
 __pycache__/

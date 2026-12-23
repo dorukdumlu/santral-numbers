@@ -17,3 +17,13 @@ tools. It is not a registered test.
   words, so a word error rate computed after it cannot see this mistake.
 
 The made-up mobile numbers use a list of prefixes I wrote down myself, each with the same chance.
+
+## A function that returns both
+
+`readings.py` returns every way to read the words with the fewest groups. Output: [out/readings.txt](../out/readings.txt).
+
+- For all 810,000 numbers of two three-digit groups it returns exactly the numbers that share the words. 144,000 of them
+  (17.78%) share their words with another number.
+- On the words Deepgram wrote in the 162 turns with a long number, it gives more than one reading in 13. The right number
+  is one of them in all 13.
+- It does not know "bin" (thousand), and it reads a comma or a full stop as the end of a group.

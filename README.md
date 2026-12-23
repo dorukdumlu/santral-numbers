@@ -9,6 +9,10 @@ agree? Scored on the published outputs of eight systems; no recognizer is run he
 - [out/tables_after.txt](out/tables_after.txt), [out/tables_registered.txt](out/tables_registered.txt): the same tables
   before the correction of 23 December 2026, and under the first rule.
 
+- [pauses/PROTOCOL.md](pauses/PROTOCOL.md): does the caller's pause say which of the two numbers it is?
+- [parsers/README.md](parsers/README.md): what three open Turkish tools do with such words, and a short function that
+  returns both numbers.
+
 ## Run
 
 Python 3.10 or later. About a minute, most of it the download (text only, no audio).
@@ -21,11 +25,13 @@ Python 3.10 or later. About a minute, most of it the download (text only, no aud
     python -X utf8 scripts/agreement.py
     python -X utf8 scripts/replicate.py               # the main results with a second number reader
     python -X utf8 scripts/two_readings.py            # "yirmi dört yüz": 20 400 or 24 100
+    python -X utf8 parsers/readings.py                # the function that returns both numbers, tested
 
 ## Data
 
 [ThinkVoice-Santral](https://huggingface.co/datasets/ThinkVoiceAI/ThinkVoice-Santral) by Uçar, Yavuz, Çufalcı,
 Hadimlioğlu and Kömeçoğlu ([arXiv:2612.36347](https://arxiv.org/abs/2612.36347)), CC BY 4.0. The system outputs and the
 text normalizer come from their [code repository](https://github.com/ThinkVoiceAI/ThinkVoice-Santral), MIT. Neither is
-copied here. `out/agreement.txt` and `out/two_readings.txt` quote a few transcript lines from the dataset. The callers followed role cards, so
+copied here. `out/agreement.txt`, `out/two_readings.txt`, `out/pauses.txt`, `out/parsers.txt` and `out/readings.txt` quote a few
+transcript lines from the dataset. The callers followed role cards, so
 the numbers in it are invented.

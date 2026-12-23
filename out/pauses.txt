@@ -1,0 +1,95 @@
+378 triples with one boundary; {'not heard as written': 71, 'fits two numbers': 62}
+All, no punctuation: 243 of 308 right, 78.9% [73.8-83.7], 78 calls; without sound 51.0%
+    difference of 0.08 s or more: 207 of 220 right, 94.1%, covers 71%
+    difference of 0.16 s or more: 106 of 108 right, 98.1%, covers 35%
+With "yüz" second or third: 58 of 65 right, 89.2% [80.8-96.6], 45 calls; without sound 100.0%
+    difference of 0.08 s or more: 52 of 53 right, 98.1%, covers 82%
+    difference of 0.16 s or more: 31 of 32 right, 96.9%, covers 49%
+Punctuation at a joint: 58 of 70 right, 82.9% [69.7-93.2], 21 calls; without sound 52.9%
+    difference of 0.08 s or more: 52 of 55 right, 94.5%, covers 79%
+    difference of 0.16 s or more: 36 of 36 right, 100.0%, covers 51%
+
+The turns whose words fit two numbers
+  AJ_3UpYexymZGnf_U009 otuz altı yüz      | 0.32 0.44 | longest number                   right
+  AJ_RSzXJdyPummU_U012 elli sekiz yüz     | 0.20 0.40 | longest number                   right
+  AJ_RSzXJdyPummU_U035 yirmi dört yüz     | 0.52 0.24 | two groups after the first word  right
+  AJ_pYcSxqF7AZ4e_U004 yüz dokuz yüz      | 0.28 0.40 | longest number                   right
+  AJ_5pGcDkDySbda_U007 kırk beş yüz       | 0.20 0.36 | longest number                   right
+  AJ_k4ptdqzvvvLM_U011 doksan üç yüz      | 0.12 0.12 | two groups after the first word  wrong, under 0.08 s
+  AJ_eYDCXYaZLE4p_U010 yüz üç yüz         | 0.12 0.16 | two groups after the first word  wrong, under 0.08 s
+  AJ_6y7M5G9wXL2W_U010 elli beş yüz       | 0.24 0.20 | two groups after the first word  right, under 0.08 s
+  AJ_6y7M5G9wXL2W_U010 yüz beş yüz        | 0.80 0.16 | two groups after the first word  right
+  AJ_6y7M5G9wXL2W_U011 on beş yüz         | 0.28 0.20 | two groups after the first word  right
+  AJ_kEkCjrLHYcFs_U013 elli üç yüz        | 0.40 0.20 | two groups after the first word  right
+  AJ_KxzsSYcU8Vk8_U002 elli sekiz yüz     | 0.20 0.40 | longest number                   right
+  AJ_PaaBBGMyUXxd_U003 yüz dokuz yüz      | 0.24 0.44 | longest number                   right
+  AJ_TqgYUZXiE3q9_U003 on sekiz yüz       | 0.24 0.64 | longest number                   right
+  AJ_xDcE3MjMHRda_U012 seksen altı yüz    | 0.20 0.56 | longest number                   right
+   {'right': 13, 'sure, right': 12, 'wrong': 2, 'silent': 3}
+
+Wrong, no punctuation
+  AJ_7F6d5mtzkuBf_U044 bir yirmi dokuz | 0.20 0.24 | boundary first
+  AJ_DUK42RecUnuE_U005 sıfır on sekiz | 0.20 0.24 | boundary first
+  AJ_9F5WxnGt6DHX_U013 kırk iki seksen | 0.20 0.20 | boundary second
+  AJ_Dfs2VVa4tCeb_U014 sıfır elli altı | 0.12 0.16 | boundary first
+  AJ_HemBta4maANv_U006 on sekiz yirmi | 0.20 0.16 | boundary second
+  AJ_HemBta4maANv_U006 sekiz yirmi bir | 0.16 0.20 | boundary first
+  AJ_iUz2bChz9BSR_U005 yirmi dört on | 0.24 0.24 | boundary second
+  AJ_pYcSxqF7AZ4e_U009 bir yirmi sekiz | 0.24 0.32 | boundary first
+  AJ_pYcSxqF7AZ4e_U010 bir yirmi sekiz | 0.28 0.32 | boundary first
+  AJ_pYcSxqF7AZ4e_U013 on yedi iki | 0.20 0.20 | boundary second
+  AJ_5pGcDkDySbda_U003 sıfır yirmi yedi | 0.20 0.28 | boundary first
+  AJ_5pGcDkDySbda_U006 sıfır yirmi yedi | 0.24 0.24 | boundary first
+  AJ_5pGcDkDySbda_U007 sıfır yirmi yedi | 0.24 0.24 | boundary first
+  AJ_5pGcDkDySbda_U008 on bir yirmi | 0.20 0.20 | boundary second
+  AJ_5pGcDkDySbda_U008 bir yirmi sekiz | 0.20 0.28 | boundary first
+  AJ_5pGcDkDySbda_U013 otuz beş dört | 0.32 0.24 | boundary second
+  AJ_5pGcDkDySbda_U013 beş dört yüz | 0.24 0.24 | boundary first
+  AJ_MYUpDJeM6Ht5_U003 sıfır kırk altı | 0.16 0.16 | boundary first
+  AJ_SxasfgTMUAZS_U006 sıfır kırk iki | 0.16 0.16 | boundary first
+  AJ_YBd4NFgAYn7U_U007 otuz bir yetmiş | 0.32 0.24 | boundary second
+  AJ_k4ptdqzvvvLM_U001 iki elli dokuz | 0.16 0.16 | boundary first
+  AJ_k4ptdqzvvvLM_U009 üç yetmiş dört | 0.16 0.16 | boundary first
+  AJ_o7LLWARnCne6_U006 yirmi altı otuz | 0.32 0.28 | boundary second
+  AJ_o7LLWARnCne6_U006 altı otuz yedi | 0.28 0.32 | boundary first
+  AJ_uzEgKXwwPUTU_U005 yedi altmış üç | 0.12 0.12 | boundary first
+  AJ_ynWDvG2sDYzx_U013 otuz üç on | 0.24 0.16 | boundary second
+  AJ_ynWDvG2sDYzx_U013 üç on altı | 0.16 0.20 | boundary first
+  AJ_BvHVvkpnKMJd_U010 bir yirmi iki | 0.28 0.40 | boundary first
+  AJ_BvHVvkpnKMJd_U010 yirmi iki altmış | 0.40 0.32 | boundary second
+  AJ_BvHVvkpnKMJd_U016 on iki otuz | 0.12 0.12 | boundary second
+  AJ_L3YPcKsGBtQf_U015 yetmiş yedi kırk | 0.20 0.20 | boundary second
+  AJ_L3YPcKsGBtQf_U026 otuz altı on | 0.28 0.24 | boundary second
+  AJ_yVjABBQaZpHS_U007 iki on dokuz | 0.20 0.24 | boundary first
+  AJ_yVjABBQaZpHS_U010 iki altmış dört | 0.16 0.16 | boundary first
+  AJ_JxcWwgtGhynE_U012 sıfır altı yüz | 0.24 1.04 | boundary first
+  AJ_KpZ5FKMsu5bN_U013 sıfır beş yüz | 0.16 0.20 | boundary first
+  AJ_H3uUerqzMaBs_U007 elli bir sıfır | 0.16 0.16 | boundary second
+  AJ_H3uUerqzMaBs_U008 elli bir sıfır | 0.16 0.16 | boundary second
+  AJ_Rt9DqwAWAwu9_U014 otuz beş doksan | 0.28 0.24 | boundary second
+  AJ_VuVZ7wCjB7gg_U017 yirmi iki altmış | 0.24 0.20 | boundary second
+  AJ_VuVZ7wCjB7gg_U017 iki altmış dört | 0.20 0.20 | boundary first
+  AJ_gw6amV4gGkCv_U003 yirmi beş elli | 0.24 0.24 | boundary second
+  AJ_nkRdF62sPfu7_U025 elli bir elli | 0.16 0.16 | boundary second
+  AJ_9baq42gPDjXS_U003 yetmiş iki elli | 0.16 0.12 | boundary second
+  AJ_9baq42gPDjXS_U003 iki elli dokuz | 0.12 0.20 | boundary first
+  AJ_9baq42gPDjXS_U007 altmış dört yetmiş | 0.20 0.20 | boundary second
+  AJ_9baq42gPDjXS_U007 iki elli dokuz | 0.16 0.16 | boundary first
+  AJ_DFcp73JphX7k_U005 üç yedi yüz | 0.24 0.24 | boundary first
+  AJ_G82cybhnRkUv_U004 yirmi beş sıfır | 0.24 0.16 | boundary second
+  AJ_TqgYUZXiE3q9_U002 kırk bir seksen | 0.16 0.16 | boundary second
+  AJ_TqgYUZXiE3q9_U002 bir seksen bir | 0.16 0.16 | boundary first
+  AJ_cQMNTMTzqHoG_U006 otuz üç sekiz | 1.00 0.64 | boundary second
+  AJ_d5SN6VWPWfqZ_U006 elli otuz bir | 0.28 0.32 | boundary first
+  AJ_d5SN6VWPWfqZ_U006 otuz bir yetmiş | 0.32 0.24 | boundary second
+  AJ_hjnoaNwwKL6p_U003 bir sekiz yüz | 0.28 0.32 | boundary first
+  AJ_zJ4Zu4DNbvZ4_U007 sıfır on sekiz | 0.12 0.12 | boundary first
+  AJ_9jeQV7RxUekh_U004 yirmi üç on | 0.24 0.20 | boundary second
+  AJ_9jeQV7RxUekh_U004 üç on dört | 0.20 0.20 | boundary first
+  AJ_SsndpvpVAnsx_U004 bir sekiz yüz | 0.28 0.28 | boundary first
+  AJ_SsndpvpVAnsx_U014 dört sekiz yüz | 0.28 0.28 | boundary first
+  AJ_fY8NuUp9vzoi_U017 sıfır doksan yedi | 0.16 0.16 | boundary first
+  AJ_fdVdfsCeQYCA_U005 yetmiş beş seksen | 0.24 0.24 | boundary second
+  AJ_79VjzfTwjKGZ_U014 altmış bir sıfır | 0.16 0.16 | boundary second
+  AJ_ytREpdmd3D2U_U019 doksan iki altmış | 0.32 0.28 | boundary second
+  AJ_ytREpdmd3D2U_U019 iki altmış dört | 0.28 0.28 | boundary first

@@ -36,3 +36,23 @@ A baseline that needs no sound: always the first joint, or always the second, wh
 
 Limits known in advance: recorded role-play calls with ten speakers; one recognizer's token times, which are not measured
 silences; a live system would use the word times of its own recognizer.
+
+## Results
+
+Full output: [out/pauses.txt](../out/pauses.txt).
+
+| | Right | 95% interval | Without sound |
+|---|---|---|---|
+| All 308 triples, no punctuation | 243, 78.9% | 73.8-83.7% | 51.0% |
+| Difference of 0.08 s or more, 220 of them | 207, 94.1% | 90.3-97.3% | |
+| Difference of 0.16 s or more, 108 of them | 106, 98.1% | | |
+
+**A hint only**, by the rule above: better than no sound, but under 90%. Most misses are ties and differences of 0.04 s,
+one step of the recognizer's clock.
+
+The triples with "yüz" have their boundary first in every case, so 89.2% there says little. A triple with the boundary
+second and "yüz" last is exactly the case whose words fit two numbers.
+
+In the 14 turns whose words fit two numbers there are 15 such places. The difference is 0.08 s or more in 12, and the
+pause is right in all 12. I had seen most of these times before, so this is an example, not a test. The interval for
+0.08 s and this last part were added after the first run of the script.

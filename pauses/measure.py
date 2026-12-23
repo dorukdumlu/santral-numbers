@@ -103,6 +103,24 @@ def report(name, rows):
         print(f'    difference of {m:.2f} s or more: {sum(right[k] for k in keep)} of {len(keep)} right, {100 * np.mean([right[k] for k in keep]):.1f}%, covers {100 * len(keep) / len(rows):.0f}%')
 
 
+def open_places():
+    """The places where the words fit two numbers, in turns with a long number (out/two_readings.txt). Seen before the test."""
+    sys.path.insert(0, str(ROOT / 'scripts')); import score
+    listed = set(re.findall(r'^  (AJ_\S+) longest', open(ROOT / 'out/two_readings.txt', encoding='utf-8').read(), re.M)); n = collections.Counter()
+    heard = {r['segment_id']: r['words'] for r in map(json.loads, open(OUT, encoding='utf-8'))}; print('\nThe turns whose words fit two numbers')
+    for t in turns:
+        if t['segment_id'] not in listed: continue
+        fixed = score.REFS.get(t['segment_id']); ws = words(t['text'].replace(*fixed[:2]) if fixed else t['text']); hs = heard[t['segment_id']]; w = [x for x, _ in ws]
+        for i in range(len(w) - 2):
+            if not (w[i] in (*TENS, 'yüz') and w[i + 1] in UNIT[1:] and w[i + 2] == 'yüz'): continue
+            at = [j for j in range(len(hs) - 2) if [h[0] for h in hs[j:j + 3]] == w[i:i + 3]]; split = ws[i][1]
+            if len(at) != 1: n['not heard as written'] += 1; print(f"  {t['segment_id']} {' '.join(w[i:i + 3])}: not heard as written"); continue
+            p, q, s = hs[at[0]:at[0] + 3]; d1, d2 = round(q[1] - p[2], 2), round(s[1] - q[2], 2); ok = d1 > d2 if split else d2 > d1; sure = abs(d1 - d2) >= .08 - 1e-9
+            n['right' if ok else 'wrong'] += 1; n['silent' if not sure else 'sure, right' if ok else 'sure, wrong'] += 1
+            print(f"  {t['segment_id']} {' '.join(w[i:i + 3]):18} | {d1:.2f} {d2:.2f} | {'two groups after the first word' if split else 'longest number':32} {'right' if ok else 'wrong'}{'' if sure else ', under 0.08 s'}")
+    print('  ', dict(n))
+
+
 def self_test():
     f = lambda t: joints(t.split())
     assert f('beş yüz yirmi yedi dokuz yüz on dört') == [False, False, False, True, False, False, False]
@@ -118,6 +136,7 @@ if __name__ == '__main__':
     report('All, no punctuation', clean)
     report('With "yüz" second or third', [r for r in clean if 'yüz' in r['words'][1:]])
     report('Punctuation at a joint', [r for r in rows if r['mark']])
+    open_places()
     print('\nWrong, no punctuation')
     for r in clean:
         if not ((r['d1'] > r['d2']) if r['first'] else (r['d2'] > r['d1'])): print(f"  {r['turn']} {' '.join(r['words'])} | {r['d1']:.2f} {r['d2']:.2f} | boundary {'first' if r['first'] else 'second'}")

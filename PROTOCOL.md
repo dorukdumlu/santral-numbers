@@ -1,0 +1,44 @@
+# Do the numbers survive? Protocol, written before any system output was scored
+
+Data: ThinkVoice-Santral (CC BY 4.0), revision `ea51908e`, 1,759 caller turns from 104 role-played phone calls, 10
+speakers, 8 kHz. System outputs: `results/` of the authors' code repository (MIT), commit `710f922`. I run no
+recognizer.
+
+What I had seen when I wrote this: the paper's WER tables, the reference texts, and five Soniox outputs without a
+number in them. No number in any system output.
+
+## Unit
+
+Both sides go through the authors' `normalize()`. It writes spoken and written numbers as single digits, drops
+hesitations, and keeps a lone "bir", "altı", "yedi", "on", "yüz" or "bin" as a word, because each is also an
+everyday word. A **number** is a maximal run of digit tokens in the normalized reference, joined: "beş yüz yirmi yedi
+dokuz yüz on dört" is `527914`. A **long number** has five or more digits.
+
+References: 676 numbers in 470 turns, 169 of them long.
+
+## Right or wrong
+
+A reference number is right when the output has the same digits, in order, with nothing missing, added or changed.
+Numbers are matched in order within the turn. If one side splits a number with a word in between and the other does
+not, the joined digits decide. A turn without an output counts as wrong. No partial credit.
+
+## Questions
+
+1. Share of numbers right per system: all, and long ones. 95% intervals from a bootstrap over calls (2,000 draws).
+2. Is the order by WER the order by long numbers? I call a pair of systems flipped only if the call-bootstrap
+   intervals of both differences exclude zero, in opposite directions.
+3. When a long number is wrong, does it still have the right length? A length check catches the others.
+4. When two systems give the same long numbers for a turn, how often are they right, and how many turns does that
+   cover? All 28 pairs, reported as a range, plus the two systems with the lowest WER.
+
+## What would support "WER hides number errors"
+
+At least one flipped pair in question 2, or 20% or more of the long numbers wrong in the system with the lowest WER.
+If neither holds, the finding is that WER was a good enough guide here, and I write that.
+
+## Reference errors
+
+If five or more of the eight systems give the same digits and the reference has others, the reference may be wrong.
+I list those, and report question 1 with and without them. The reference is not edited.
+
+Changes after this commit go into a "Changes" section with the reason.

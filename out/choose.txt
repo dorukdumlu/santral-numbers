@@ -1,0 +1,24 @@
+  AJ_3UpYexymZGnf_U009 530 684 or 536 184, right 536 184; longer right; pause right; assemblyai right, elevenlabs right, gemini right, openai right, soniox right, whisper right
+  AJ_4e83UNgEXCZy_U028 500 372 or 503 172, right 503 172; longer right; pause wrong; elevenlabs right, gemini neither, soniox wrong
+  AJ_RH6FbszRbuKT_U018 350 827 or 358 127, right 358 127; longer right; pause right; assemblyai right, elevenlabs right, gemini right, openai right, soniox right
+  AJ_RSzXJdyPummU_U012 350 827 or 358 127, right 358 127; longer right; pause right; elevenlabs right, gemini right, soniox right, whisper right
+  AJ_RSzXJdyPummU_U035 720 453 18 or 724 153 18, right 720 453 18; longer wrong; pause right; assemblyai right, elevenlabs right, gemini right, soniox right, whisper right
+  AJ_pYcSxqF7AZ4e_U004 600 918 640 or 609 118 640, right 609 118 640; longer right; pause right; assemblyai right, elevenlabs right, gemini right, openai right, soniox right, whisper neither
+  AJ_5pGcDkDySbda_U007 840 568 0 27 or 845 168 0 27, right 845 168 0 27; longer right; pause right; elevenlabs right, gemini right, openai right, soniox right, speechmatics right, whisper right
+  AJ_k4ptdqzvvvLM_U011 590 374 or 593 174, right 590 374; longer wrong; pause too close; elevenlabs right, gemini right, openai right, soniox right, whisper right
+  AJ_kEkCjrLHYcFs_U013 50 317 2 or 53 117 2, right 50 317 2; longer wrong; pause right; assemblyai right, elevenlabs right, gemini right, soniox right, whisper right
+  AJ_KxzsSYcU8Vk8_U002 350 827 or 358 127, right 358 127; longer right; pause right; assemblyai right, elevenlabs right, gemini right, openai right, soniox right, whisper right
+  AJ_PaaBBGMyUXxd_U003 600 918 640 or 609 118 640, right 609 118 640; longer right; pause right; assemblyai right, elevenlabs right, gemini right, openai right, soniox right, whisper right
+  AJ_xDcE3MjMHRda_U012 42 980 607 or 42 986 107, right 42 986 107; longer right; pause right; assemblyai right, elevenlabs right, gemini right, openai right, soniox right, whisper right
+
+12 of 161 turns with a long number, 7.5%: asking costs one more question there
+  longer number: {'right': 9, 'wrong': 3}
+  assemblyai: {'right': 8, 'words': 4}
+  deepgram: {'words': 12}
+  elevenlabs: {'right': 12}
+  gemini: {'right': 11, 'neither': 1}
+  openai: {'right': 8, 'words': 4}
+  soniox: {'right': 11, 'wrong': 1}
+  speechmatics: {'words': 11, 'right': 1}
+  whisper: {'right': 9, 'words': 2, 'neither': 1}
+  longer pause: {'right': 10, 'wrong': 1, 'too close': 1}

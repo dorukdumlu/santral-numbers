@@ -31,3 +31,14 @@ The made-up mobile numbers use a list of prefixes I wrote down myself, each with
   most of them. In 7 the text has more number words next to the number, such as "sekiz hane" (eight digits) or "bin".
 - Two readings always have the same number of digits, so a known length does not choose between them.
 - It does not know "bin" (thousand), and it reads a comma or a full stop as the end of a group.
+
+## How to choose between two readings
+
+`choose.py` takes the 12 turns that Deepgram's words leave open and applies each way to choose. Output:
+[out/choose.txt](../out/choose.txt). I wrote it after I had seen the turns, so it describes them and tests nothing.
+
+- The longer reading is right in 9 of 12. The reading with the longer pause is right in 10, wrong in 1, too close in 1.
+- The reading that another recognizer wrote in digits: ElevenLabs right in 12, Gemini in 11 with 1 unclear, Soniox in 11
+  with 1 wrong. Whisper, AssemblyAI and OpenAI chose no wrong one, but they wrote words or something else in 3 or 4 turns.
+- The 12 turns hold 8 different numbers, so this does not rank the recognizers.
+- Asking the caller means one more question in 12 of the 161 turns with a long number, 7.5%.

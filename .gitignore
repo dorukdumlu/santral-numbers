@@ -9,4 +9,5 @@ out/*
 !out/parsers.txt
 !out/readings.txt
 !out/llm.txt
+!out/choose.txt
 __pycache__/

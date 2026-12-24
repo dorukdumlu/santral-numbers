@@ -57,8 +57,8 @@ The words Deepgram wrote in the turns with a long number
   damga right: 131
   reader of the post right: 142
   tr-itn right: 2
-  of the turns where two numbers fit, damga right: 10
-  of the turns where two numbers fit, damga wrong: 4
+  of the turns where two numbers fit, damga right: 17
+  of the turns where two numbers fit, damga wrong: 3
   damga misses: a spoken "bir" stays a word: 13
   damga right, reader of the post not: 2
 

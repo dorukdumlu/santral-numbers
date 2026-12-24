@@ -10,40 +10,50 @@
 810000 numbers of two three-digit groups, 738000 word strings. readings() gives exactly the numbers that share the words, every time.
 144000 numbers, 17.78%, share their words with another one. Always taking the longer first group is wrong for 72000, 8.89%.
 
-transcript: {'turns': 162, 'more than one reading': 12, 'right one among them': 12, 'one reading': 150, 'one reading, right': 139}
+transcript: {'turns': 161, 'more than one reading': 12, 'right one among them': 12, 'one reading': 149, 'one reading, right': 138}
   AJ_3UpYexymZGnf_U009 right 536184: [['530 684', '536 184']]
+  AJ_4e83UNgEXCZy_U028 right 503172: one reading [['503 172']]
+  AJ_RH6FbszRbuKT_U018 right 358127: one reading [['358 127']]
   AJ_RSzXJdyPummU_U012 right 358127: [['350 827', '358 127']]
   AJ_RSzXJdyPummU_U035 right 72045318: [['720 453 18', '724 153 18']]
   AJ_pYcSxqF7AZ4e_U004 right 609118640: [['600 918 640', '609 118 640']]
+  AJ_5pGcDkDySbda_U005 right 845168: one reading [['845 168']]
   AJ_5pGcDkDySbda_U007 right 845168027: [['840 568 0 27', '845 168 0 27']]
+  AJ_8aupXrc5AqnA_U012 right 594127386: one reading [['594 127 386']]
   AJ_k4ptdqzvvvLM_U011 right 590374: [['590 374', '593 174']]
-  AJ_eYDCXYaZLE4p_U010 right 1200300: one reading [['1 200 300'], ['1']]
   AJ_6y7M5G9wXL2W_U010 right 245550500500: [['245 550 500 500', '245 555 100 500']]
   AJ_6y7M5G9wXL2W_U011 right 21051051: one reading [['210 510 51']]
   AJ_kEkCjrLHYcFs_U013 right 503172: [['50 317 2', '53 117 2']]
+  AJ_nkRdF62sPfu7_U019 right 536184: one reading [['536 184']]
+  AJ_DFcp73JphX7k_U011 right 594193: one reading [['594 193'], ['2']]
   AJ_KxzsSYcU8Vk8_U002 right 358127: [['350 827', '358 127']]
   AJ_PaaBBGMyUXxd_U003 right 609118640: [['600 918 640', '609 118 640']]
   AJ_TqgYUZXiE3q9_U003 right 418109274: [['410 809 274', '418 109 274']]
   AJ_xDcE3MjMHRda_U012 right 42986107: [['42 980 607', '42 986 107']]
+  AJ_zJ4Zu4DNbvZ4_U006 right 733505194: one reading [['733 505 194']]
 
-Deepgram: {'turns': 162, 'more than one reading': 13, 'right one among them': 13, 'one reading': 149, 'one reading, right': 128}
+Deepgram: {'turns': 161, 'more than one reading': 12, 'right one among them': 12, 'one reading': 149, 'one reading, right': 128}
   AJ_3UpYexymZGnf_U009 right 536184: [['530 684', '536 184']]
-  AJ_4e83UNgEXCZy_U028 right 503172: [['500 372', '503 172']]  NOT IN two_readings.txt
-  AJ_RH6FbszRbuKT_U018 right 358127: [['350 827', '358 127']]  NOT IN two_readings.txt
+  AJ_4e83UNgEXCZy_U028 right 503172: [['500 372', '503 172']]
+  AJ_RH6FbszRbuKT_U018 right 358127: [['350 827', '358 127']]
   AJ_RSzXJdyPummU_U012 right 358127: [['350 827', '358 127']]
   AJ_RSzXJdyPummU_U035 right 72045318: [['720 453 18', '724 153 18']]
   AJ_pYcSxqF7AZ4e_U004 right 609118640: [['600 918 640', '609 118 640']]
+  AJ_5pGcDkDySbda_U005 right 845168: one reading [['845 168']]
   AJ_5pGcDkDySbda_U007 right 845168027: [['840 568 0 27', '845 168 0 27']]
+  AJ_8aupXrc5AqnA_U012 right 594127386: one reading [['594 127 386']]
   AJ_k4ptdqzvvvLM_U011 right 590374: [['590 374', '593 174']]
-  AJ_eYDCXYaZLE4p_U010 right 1200300: [['1 200 300', '1 203 100']]
   AJ_6y7M5G9wXL2W_U010 right 245550500500: one reading [['245 550 500 500'], ['51']]
   AJ_6y7M5G9wXL2W_U011 right 21051051: one reading [['210 510 51']]
   AJ_kEkCjrLHYcFs_U013 right 503172: [['50 317 2', '53 117 2']]
+  AJ_nkRdF62sPfu7_U019 right 536184: one reading [['536 184']]
+  AJ_DFcp73JphX7k_U011 right 594193: one reading [['594 193'], ['2']]
   AJ_KxzsSYcU8Vk8_U002 right 358127: [['350 827', '358 127']]
   AJ_PaaBBGMyUXxd_U003 right 609118640: [['600 918 640', '609 118 640']]
   AJ_TqgYUZXiE3q9_U003 right 418109274: one reading [['418 109 274']]
   AJ_xDcE3MjMHRda_U012 right 42986107: [['42 980 607', '42 986 107']]
+  AJ_zJ4Zu4DNbvZ4_U006 right 733505194: one reading [['733 505 194']]
 
-Systems that wrote digits, all 14 turns: right in 68 of 76
+Systems that wrote digits, all turns of two_readings.txt: right in 94 of 106
 
-Systems that wrote digits, the 6 where the longest number is wrong: right in 23 of 30
+Systems that wrote digits, the ones where the longest number is wrong: right in 17 of 24

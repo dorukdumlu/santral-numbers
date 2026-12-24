@@ -53,6 +53,8 @@ one step of the recognizer's clock.
 The triples with "yüz" have their boundary first in every case, so 89.2% there says little. A triple with the boundary
 second and "yüz" last is exactly the case whose words fit two numbers.
 
-In the 14 turns whose words fit two numbers there are 15 such places. The difference is 0.08 s or more in 12, and the
-pause is right in all 12. I had seen most of these times before, so this is an example, not a test. The interval for
+In the 20 turns whose words fit two numbers there are 21 such places. The difference is 0.08 s or more in 18, and the
+pause is right in 17 of them. The miss is "beş yüz üç yüz yetmiş iki", 503 172, with 0.28 s and 0.20 s. I had seen most of
+these times before, so this is an example, not a test. (Until 24 December 2026 this said 12 of 12 in 14 turns; the list
+of turns was incomplete, see [PROTOCOL.md](../PROTOCOL.md).) The interval for
 0.08 s and this last part were added after the first run of the script.

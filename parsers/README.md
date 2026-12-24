@@ -6,7 +6,7 @@ tools. It is not a registered test.
 
 - **damga 1.0.6** writes one number and gives no warning. When it writes a six-digit number out in words and reads its
   own words back, 91 of 1,000 come back as another number. All 91 are numbers whose words fit two numbers.
-- On the words Deepgram wrote in the published calls, damga picks the wrong one in 4 of the 14 turns where two fit.
+- On the words Deepgram wrote in the published calls, damga picks the wrong one in 3 of the 20 turns where two fit.
 - damga names this ambiguity in its changelog, as a known limitation: "the reading with fewer round groups wins".
 - A comma after the first group settles it in a customer number: "yedi yüz yirmi, dört yüz elli üç" gives 720, 453. In a
   phone number damga ignores the comma: "sıfır beş otuz, iki yüz yirmi üç kırk beş altmış yedi" gives 0532 123 45 67.
@@ -25,6 +25,9 @@ The made-up mobile numbers use a list of prefixes I wrote down myself, each with
 
 - For all 810,000 numbers of two three-digit groups it returns exactly the numbers that share the words. 144,000 of them
   (17.78%) share their words with another number.
-- On the words Deepgram wrote in the 162 turns with a long number, it gives more than one reading in 13. The right number
-  is one of them in all 13.
+- On the words Deepgram wrote in the 161 turns with a long number (without one price range), it gives more than one
+  reading in 12. The right number is one of them in all 12.
+- One reading can still be wrong. In the other 149 turns, 21 have another number than the caller said. Deepgram misheard
+  most of them. In 7 the text has more number words next to the number, such as "sekiz hane" (eight digits) or "bin".
+- Two readings always have the same number of digits, so a known length does not choose between them.
 - It does not know "bin" (thousand), and it reads a comma or a full stop as the end of a group.

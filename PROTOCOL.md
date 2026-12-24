@@ -85,3 +85,10 @@ from before. Two answers change:
 - Deepgram and Soniox now have 148 long numbers right each. They had 152 and 146.
 
 Soniox and Deepgram agree in 128 turns as before, and are right in 126, not 127.
+
+**Correction, 24 December 2026.** "14 of the 162 turns" above is wrong. `scripts/two_readings.py` looked past a comma after
+the tens ("yirmi, dört yüz") and not past one after the unit ("elli sekiz, yüz"), so it missed 7 turns. With all
+punctuation ignored it is 21 of 162. One of them is a price, "bir iki yüz, üç yüz liralık" (two or three hundred lira),
+which the scoring rule joined into 1200300. Without it, 20 of 161 turns have such words, and in 5 of them the longest
+number is the wrong one. No score changes: in the 7 missed turns the longest number is right. The price stays in the
+tables, for all systems alike.

@@ -33,7 +33,7 @@ def start(share, words): globals().update(SHARE=share, WORDS=words)
 def main():
     import collections, json, pathlib, re, sys
     from concurrent.futures import ProcessPoolExecutor
-    ROOT = pathlib.Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / 'scripts')); import score
+    ROOT = pathlib.Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / 'scripts')); import score; from two_readings import PRICE
     for s, want in {'yedi yüz yirmi dört yüz elli üç': ['720 453', '724 153'], 'Yedi yüz yirmi, dört yüz elli üç': ['720 453'], 'beş yüz yirmi yedi dokuz yüz on dört': ['527 914'], 'Iki yüz kırk bir sekiz yüz altı': ['241 806'],
                     'dört sekiz iki bir yedi beş dokuz üç': ['4 8 2 1 7 5 9 3'], 'elli üç yüz on yedi iki': ['50 317 2', '53 117 2'], 'sıfır beş otuz iki yüz yirmi üç kırk beş altmış yedi': ['0 5 30 223 45 67', '0 5 32 123 45 67'], 'merhaba': []}.items():
         assert sorted(readings(s)) == want, (s, readings(s)); print(f'  {s}: {readings(s)}')
@@ -54,7 +54,7 @@ def main():
         c = collections.Counter(); rows = []
         for r in refs:
             want, i = long(r['text']), r['segment_id']
-            if not want: continue
+            if not want or i == PRICE: continue
             runs = [readings(m) for m in run.findall(fold(texts.get(i, '')))]; flat = [[x.replace(' ', '') for x in ways] for ways in runs]
             hit = [ways for ways in flat if any(want[0].endswith(x) or x.endswith(want[0]) for x in ways if len(x) > 4)]; two = any(len(ways) > 1 for ways in runs if len(ways[0].replace(' ', '')) > 4)
             c['turns'] += 1; c['more than one reading'] += two; c['right one among them'] += two and bool(hit); c['one reading'] += not two; c['one reading, right'] += (not two) and bool(hit)
@@ -62,7 +62,7 @@ def main():
             elif i in known: rows.append(f'  {i} right {want[0]}: one reading {runs}')
         print(f'\n{name}: {dict(c)}'); print('\n'.join(rows))
     text = (ROOT / 'out/two_readings.txt').read_text(encoding='utf-8')
-    for name, lines in (('all 14 turns', re.findall(r'^  AJ_.*', text, re.M)), ('the 6 where the longest number is wrong', [l for l in re.findall(r'^  AJ_.*', text, re.M) if '(the longest number)' not in l])):
+    for name, lines in (('all turns of two_readings.txt', re.findall(r'^  AJ_.*', text, re.M)), ('the ones where the longest number is wrong', [l for l in re.findall(r'^  AJ_.*', text, re.M) if '(the longest number)' not in l])):
         pairs = [tuple(map(int, re.search(r'write digits: (\d+) of (\d+)', l).groups())) for l in lines]; print(f'\nSystems that wrote digits, {name}: right in {sum(a for a, _ in pairs)} of {sum(b for _, b in pairs)}')
 
 

@@ -11,21 +11,27 @@ Punctuation at a joint: 58 of 70 right, 82.9% [69.7-93.2], 21 calls; without sou
 
 The turns whose words fit two numbers
   AJ_3UpYexymZGnf_U009 otuz altı yüz      | 0.32 0.44 | longest number                   right
+  AJ_4e83UNgEXCZy_U028 yüz üç yüz         | 0.28 0.20 | longest number                   wrong
+  AJ_RH6FbszRbuKT_U018 elli sekiz yüz     | 0.20 0.36 | longest number                   right
   AJ_RSzXJdyPummU_U012 elli sekiz yüz     | 0.20 0.40 | longest number                   right
   AJ_RSzXJdyPummU_U035 yirmi dört yüz     | 0.52 0.24 | two groups after the first word  right
   AJ_pYcSxqF7AZ4e_U004 yüz dokuz yüz      | 0.28 0.40 | longest number                   right
+  AJ_5pGcDkDySbda_U005 kırk beş yüz       | 0.20 1.40 | longest number                   right
   AJ_5pGcDkDySbda_U007 kırk beş yüz       | 0.20 0.36 | longest number                   right
+  AJ_8aupXrc5AqnA_U012 doksan dört yüz    | 0.20 1.00 | longest number                   right
   AJ_k4ptdqzvvvLM_U011 doksan üç yüz      | 0.12 0.12 | two groups after the first word  wrong, under 0.08 s
-  AJ_eYDCXYaZLE4p_U010 yüz üç yüz         | 0.12 0.16 | two groups after the first word  wrong, under 0.08 s
   AJ_6y7M5G9wXL2W_U010 elli beş yüz       | 0.24 0.20 | two groups after the first word  right, under 0.08 s
   AJ_6y7M5G9wXL2W_U010 yüz beş yüz        | 0.80 0.16 | two groups after the first word  right
   AJ_6y7M5G9wXL2W_U011 on beş yüz         | 0.28 0.20 | two groups after the first word  right
   AJ_kEkCjrLHYcFs_U013 elli üç yüz        | 0.40 0.20 | two groups after the first word  right
+  AJ_nkRdF62sPfu7_U019 otuz altı yüz      | 0.32 0.44 | longest number                   right
+  AJ_DFcp73JphX7k_U011 doksan dört yüz    | 0.16 0.24 | longest number                   right
   AJ_KxzsSYcU8Vk8_U002 elli sekiz yüz     | 0.20 0.40 | longest number                   right
   AJ_PaaBBGMyUXxd_U003 yüz dokuz yüz      | 0.24 0.44 | longest number                   right
   AJ_TqgYUZXiE3q9_U003 on sekiz yüz       | 0.24 0.64 | longest number                   right
   AJ_xDcE3MjMHRda_U012 seksen altı yüz    | 0.20 0.56 | longest number                   right
-   {'right': 13, 'sure, right': 12, 'wrong': 2, 'silent': 3}
+  AJ_zJ4Zu4DNbvZ4_U006 yüz beş yüz        | 0.24 0.24 | longest number                   wrong, under 0.08 s
+   {'right': 18, 'sure, right': 17, 'wrong': 3, 'sure, wrong': 1, 'silent': 3}
 
 Wrong, no punctuation
   AJ_7F6d5mtzkuBf_U044 bir yirmi dokuz | 0.20 0.24 | boundary first

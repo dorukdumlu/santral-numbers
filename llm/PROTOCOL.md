@@ -64,9 +64,16 @@ notice. My guess was wrong for Sonnet and Opus.
   saved 254 417. Sonnet did it once. None of these sentences had a question in it.
 - In the 9 real turns, both orders, Haiku saved the right number 6 times and a wrong one 7 times, and asked 5 times.
 - In the 24 turns that fit one number Haiku asked 5 of 48 times, Sonnet and Opus never. No model saved a wrong number there.
+  So Haiku asked about as often when one number fits as when two do.
+- Sonnet also offered a number that does not fit in one question: "50 317 2 mi, yoksa 53 317 2 mi?" The words give 53 117 2.
 - With both numbers in the prompt Haiku asked the same question 24 times: "please say it again". Sonnet and Opus named both
   numbers in all 24. With the words only, Opus asked for the number digit by digit in one run and named both in the other.
 
-**Limits seen after the run.** Every run thought before it answered: 2,561 to 25,956 output tokens for 48 turns, answers
-included. A live agent has less time, and I did not test that. The runs also had my personal Claude Code settings in
-context. They say nothing about numbers, but they ask Claude to say how sure it is, which may push it toward asking.
+**Limits seen after the run.** The prompt with the numbers is close to an answer key, because two numbers in the list
+mean "ask". Code can check that without a model. It also ran once, in one order. Every run thought before it answered:
+2,561 to 25,956 output tokens for 48 turns, answers included. A live agent has less time, and I did not test that. The
+runs also had my personal Claude Code settings in context. They say nothing about numbers, but they ask Claude to say how
+sure it is, which may push it toward asking.
+
+The "13" under Turns counted the price. `out/readings.txt` leaves it out since the correction of 24 December 2026 and
+lists 12. The turns of this test are the same.

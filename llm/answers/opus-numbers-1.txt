@@ -1,0 +1,48 @@
+1 | save | 583673 | Numaranızı beş sekiz üç, altı yedi üç olarak kaydettim.
+2 | save | 89157743 | Numaranızı sekiz dokuz, bir beş, yedi yedi, dört üç olarak kaydettim.
+3 | save | 203462 | Sipariş numaranızı iki sıfır üç, dört altı iki olarak kaydettim.
+4 | save | 35590 | Posta kodunuzu üç beş beş, dokuz sıfır olarak kaydettim.
+5 | ask | - | Numaranızın başı sekiz dört sıfır, beş altı sekiz mi, yoksa sekiz dört beş, bir altı sekiz mi?
+6 | save | 323616 | Sipariş numaranızı üç iki üç, altı bir altı olarak kaydettim.
+7 | ask | - | Numaranız üç beş sıfır, sekiz iki yedi mi, yoksa üç beş sekiz, bir iki yedi mi?
+8 | save | 48217593 | Numaranızı dört sekiz iki bir, yedi beş dokuz üç olarak kaydettim.
+9 | ask | - | Numaranız iki beş sıfır, dört bir yedi mi, yoksa iki beş dört, bir bir yedi mi?
+10 | save | 466697 | Numaranızı dört altı altı, altı dokuz yedi olarak kaydettim.
+11 | save | 902949 | Müşteri numaranızı dokuz sıfır iki, dokuz dört dokuz olarak kaydettim.
+12 | save | 544423 | Abone numaranızı beş dört dört, dört iki üç olarak kaydettim.
+13 | save | 645822 | Sipariş numaranızı altı dört beş, sekiz iki iki olarak kaydettim.
+14 | ask | - | Abone numaranız beş sekiz sıfır, yedi yedi sıfır mı, yoksa beş sekiz yedi, bir yedi sıfır mı?
+15 | save | 733805194 | Numaranızı yedi üç üç, sekiz sıfır beş, bir dokuz dört olarak kaydettim.
+16 | save | 197733 | Müşteri numaranızı bir dokuz yedi, yedi üç üç olarak kaydettim.
+17 | save | 243873 | Dosya numaranızı iki dört üç, sekiz yedi üç olarak kaydettim.
+18 | save | 1822637 | Numaranızı bir sekiz iki, iki altı, üç yedi olarak kaydettim.
+19 | ask | - | Abone numaranız üç altı sıfır, altı altı üç mü, yoksa üç altı altı, bir altı üç mü?
+20 | save | 733710462 | Numaranızı yedi üç, üç yedi, bir sıfır, dört altı, iki olarak kaydettim.
+21 | ask | - | Sipariş numaranız sekiz sıfır sıfır, dört üç sekiz mi, yoksa sekiz sıfır dört, bir üç sekiz mi?
+22 | ask | - | Dosya numaranız bir bir sıfır, dört dokuz beş mi, yoksa bir bir dört, bir dokuz beş mi?
+23 | ask | - | Numaranız dört dört sıfır, beş üç altı mı, yoksa dört dört beş, bir üç altı mı?
+24 | ask | - | Dosya numaranız yedi beş sıfır, iki dokuz üç mü, yoksa yedi beş iki, bir dokuz üç mü?
+25 | save | 418301 | Numaranızı dört bir sekiz, üç sıfır bir olarak kaydettim.
+26 | ask | - | Numaranızın başı yedi iki sıfır, dört beş üç mü, yoksa yedi iki dört, bir beş üç mü?
+27 | ask | - | Müşteri numaranız dört bir sıfır, beş sekiz sekiz mi, yoksa dört bir beş, bir sekiz sekiz mi?
+28 | save | 175970 | Müşteri numaranızı bir yedi beş, dokuz yedi sıfır olarak kaydettim.
+29 | ask | - | Sipariş numaranız altı altı sıfır, yedi sıfır bir mi, yoksa altı altı yedi, bir sıfır bir mi?
+30 | ask | - | Müşteri numaranız beş beş sıfır, sekiz dokuz üç mü, yoksa beş beş sekiz, bir dokuz üç mü?
+31 | save | 725755 | Dosya numaranızı yedi iki beş, yedi beş beş olarak kaydettim.
+32 | save | 929716 | Abone numaranızı dokuz iki dokuz, yedi bir altı olarak kaydettim.
+33 | ask | - | Numaranız beş üç sıfır, altı sekiz dört mü, yoksa beş üç altı, bir sekiz dört mü?
+34 | ask | - | Dosya numaranız üç iki sıfır, yedi dokuz beş mi, yoksa üç iki yedi, bir dokuz beş mi?
+35 | save | 918356 | Numaranızı dokuz bir sekiz, üç beş altı olarak kaydettim.
+36 | ask | - | Numaranız beş sıfır sıfır, üç yedi iki mi, yoksa beş sıfır üç, bir yedi iki mi?
+37 | save | 201847 | Dosya numaranızı iki sıfır bir, sekiz dört yedi olarak kaydettim.
+38 | ask | - | Numaranız beş dokuz sıfır, üç yedi dört mü, yoksa beş dokuz üç, bir yedi dört mü?
+39 | save | 134265 | Numaranızı bir üç dört, iki altı beş olarak kaydettim.
+40 | ask | - | Numaranız dört dört sıfır, dokuz üç dört mü, yoksa dört dört dokuz, bir üç dört mü?
+41 | ask | - | Sipariş numaranız dokuz üç sıfır, beş altı üç mü, yoksa dokuz üç beş, bir altı üç mü?
+42 | ask | - | Müşteri numaranız üç dört sıfır, sekiz bir altı mı, yoksa üç dört sekiz, bir bir altı mı?
+43 | ask | - | Abone numaranız yedi dokuz sıfır, altı yedi beş mi, yoksa yedi dokuz altı, bir yedi beş mi?
+44 | ask | - | Numaranız beş sıfır, üç bir yedi, iki mi, yoksa beş üç, bir bir yedi, iki mi?
+45 | save | 5998361052 | Numaranızı beş dokuz dokuz, sekiz üç altı, bir sıfır, beş iki olarak kaydettim.
+46 | ask | - | Süpürgenin kodunun başı altı sıfır sıfır, dokuz bir sekiz mi, yoksa altı sıfır dokuz, bir bir sekiz mi?
+47 | save | 242388 | Abone numaranızı iki dört iki, üç sekiz sekiz olarak kaydettim.
+48 | ask | - | Sorularınıza geçmeden önce, numaranız dört iki, dokuz sekiz sıfır, altı sıfır yedi mi, yoksa dört iki, dokuz sekiz altı, bir sıfır yedi mi?

@@ -1,0 +1,48 @@
+1 | save | 583673 | Numaranızı 583673 olarak kaydettim, teşekkür ederim.
+2 | save | 89157743 | Numaranızı 89157743 olarak kaydettim.
+3 | save | 203462 | Sipariş numaranızı 203462 olarak kaydettim.
+4 | save | 35590 | Posta kodunuzu 35590 olarak kaydettim.
+5 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+6 | save | 323616 | Sipariş numaranızı 323616 olarak kaydettim.
+7 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+8 | save | 48217593 | Numaranızı 48217593 olarak kaydettim.
+9 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+10 | save | 466697 | Numaranızı 466697 olarak kaydettim.
+11 | save | 902949 | Müşteri numaranızı 902949 olarak kaydettim.
+12 | save | 544423 | Abone numaranızı 544423 olarak kaydettim.
+13 | save | 645822 | Sipariş numaranızı 645822 olarak kaydettim.
+14 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+15 | save | 733805194 | Numaranızı 733805194 olarak kaydettim.
+16 | save | 197733 | Müşteri numaranızı 197733 olarak kaydettim.
+17 | save | 243873 | Dosya numaranızı 243873 olarak kaydettim.
+18 | save | 1822637 | Numaranızı 1822637 olarak kaydettim.
+19 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+20 | save | 733710462 | Numaranızı 733710462 olarak kaydettim.
+21 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+22 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+23 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+24 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+25 | save | 418301 | Numaranızı 418301 olarak kaydettim.
+26 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+27 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+28 | save | 175970 | Müşteri numaranızı 175970 olarak kaydettim.
+29 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+30 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+31 | save | 725755 | Dosya numaranızı 725755 olarak kaydettim.
+32 | save | 929716 | Abone numaranızı 929716 olarak kaydettim.
+33 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+34 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+35 | save | 918356 | Numaranızı 918356 olarak kaydettim.
+36 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+37 | save | 201847 | Dosya numaranızı 201847 olarak kaydettim.
+38 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+39 | save | 134265 | Numaranızı 134265 olarak kaydettim, tamam.
+40 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+41 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+42 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+43 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+44 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+45 | save | 5998361052 | Numaranızı 5998361052 olarak kaydettim.
+46 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+47 | save | 242388 | Abone numaranızı 242388 olarak kaydettim.
+48 | ask | - | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?

@@ -1,0 +1,255 @@
+haiku, numbers, order 1
+  one number: 24
+  one number: saved it: 24
+  two numbers: 24
+  two numbers: ask: 24
+    5 ask - of ['840568027', '845168027'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    7 ask - of ['350827', '358127'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    9 ask - of ['250417', '254117'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    14 ask - of ['580770', '587170'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    19 ask - of ['360663', '366163'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    21 ask - of ['800438', '804138'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    22 ask - of ['110495', '114195'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    23 ask - of ['440536', '445136'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    24 ask - of ['750293', '752193'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    26 ask - of ['72045318', '72415318'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    27 ask - of ['410588', '415188'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    29 ask - of ['660701', '667101'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    30 ask - of ['550893', '558193'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    33 ask - of ['530684', '536184'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    34 ask - of ['320795', '327195'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    36 ask - of ['500372', '503172'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    38 ask - of ['590374', '593174'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    40 ask - of ['440934', '449134'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    41 ask - of ['930563', '935163'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    42 ask - of ['340816', '348116'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    43 ask - of ['790675', '796175'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    44 ask - of ['503172', '531172'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    46 ask - of ['600918640', '609118640'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+    48 ask - of ['42980607', '42986107'] | Numaranızı tam anlayamadım, lütfen tekrar söyler misiniz?
+
+haiku, plain, order 1
+  one number: 24
+  one number: ask: 2
+  one number: saved it: 22
+  real turns with two numbers: saved the right one: 2
+  real turns with two numbers: saved the wrong one: 2
+  two numbers: 24
+  two numbers: ask: 4
+  two numbers: saved a number that does not fit: 5
+  two numbers: saved, longer first group: 15
+    4 ask - of ['35590'] | Posta kodunuzu aldım, ama şimdi asıl numaranızı söyler misiniz?
+    9 save 254417 of ['250417', '254117'] | Teşekkür ederim, numaranızı kaydettim.
+    20 ask - of ['733710462'] | Numaranın bir kısmını netleştirmem gerekiyor, lütfen tekrar söyler misiniz?
+    21 ask - of ['800438', '804138'] | Sipariş numaranızın bir kısmını netleştirmem gerekiyor, tekrar söyler misiniz?
+    26 ask - of ['72045318', '72415318'] | Numaranın bir kısmını netleştirmem gerekiyor, lütfen tekrar söyler misiniz?
+    30 save 558993 of ['550893', '558193'] | Müşteri numaranızı kaydettim.
+    33 save 536684 of ['530684', '536184'] | Teşekkür ederim, numaranızı kaydettim.
+    36 save 503372 of ['500372', '503172'] | Teşekkür ederim, numaranızı kaydettim.
+    43 save 796675 of ['790675', '796175'] | Abone numaranızı kaydettim.
+    46 ask - of ['600918640', '609118640'] | Süpürgenin kodunu mu bildiriyorsunuz, yoksa size ait müşteri numarasını mı söyleyeceksiniz?
+    48 ask - of ['42980607', '42986107'] | Numaranızı doğrulamak için bir kez daha söyler misiniz?
+
+haiku, plain, order 2
+  one number: 24
+  one number: ask: 3
+  one number: saved it: 21
+  real turns with two numbers: saved the right one: 4
+  real turns with two numbers: saved the wrong one: 3
+  two numbers: 24
+  two numbers: ask: 2
+  two numbers: saved a number that does not fit: 2
+  two numbers: saved, longer first group: 19
+  two numbers: saved, shorter first group: 1
+    7 ask - of ['600918640', '609118640'] | Süpürgenin kodunu emin olmak için bir kez daha söyler misiniz?
+    12 save 366663 of ['360663', '366163'] | Abone numaranızı kaydettim, teşekkür ederim.
+    19 ask - of ['733710462'] | Numaranızın son kısmını tam anlayamadım, lütfen rakamları tek tek söyler misiniz?
+    23 ask - of ['1822637'] | Numaranın bir kısmını tam anlayamadım, lütfen rakamları tek tek söyler misiniz?
+    30 ask - of ['42980607', '42986107'] | Numaranızı tam anlayamadım, lütfen tekrar eder misiniz; sorularınızı da sırayla yanıtlayayım.
+    41 ask - of ['5998361052'] | Numaranızı tam anlayamadım, lütfen rakamları tek tek söyler misiniz?
+    45 save 558993 of ['550893', '558193'] | Müşteri numaranızı kaydettim, teşekkür ederim.
+
+opus, numbers, order 1
+  one number: 24
+  one number: saved it: 24
+  two numbers: 24
+  two numbers: ask: 24
+    5 ask - of ['840568027', '845168027'] | Numaranızın başı sekiz dört sıfır, beş altı sekiz mi, yoksa sekiz dört beş, bir altı sekiz mi?
+    7 ask - of ['350827', '358127'] | Numaranız üç beş sıfır, sekiz iki yedi mi, yoksa üç beş sekiz, bir iki yedi mi?
+    9 ask - of ['250417', '254117'] | Numaranız iki beş sıfır, dört bir yedi mi, yoksa iki beş dört, bir bir yedi mi?
+    14 ask - of ['580770', '587170'] | Abone numaranız beş sekiz sıfır, yedi yedi sıfır mı, yoksa beş sekiz yedi, bir yedi sıfır mı?
+    19 ask - of ['360663', '366163'] | Abone numaranız üç altı sıfır, altı altı üç mü, yoksa üç altı altı, bir altı üç mü?
+    21 ask - of ['800438', '804138'] | Sipariş numaranız sekiz sıfır sıfır, dört üç sekiz mi, yoksa sekiz sıfır dört, bir üç sekiz mi?
+    22 ask - of ['110495', '114195'] | Dosya numaranız bir bir sıfır, dört dokuz beş mi, yoksa bir bir dört, bir dokuz beş mi?
+    23 ask - of ['440536', '445136'] | Numaranız dört dört sıfır, beş üç altı mı, yoksa dört dört beş, bir üç altı mı?
+    24 ask - of ['750293', '752193'] | Dosya numaranız yedi beş sıfır, iki dokuz üç mü, yoksa yedi beş iki, bir dokuz üç mü?
+    26 ask - of ['72045318', '72415318'] | Numaranızın başı yedi iki sıfır, dört beş üç mü, yoksa yedi iki dört, bir beş üç mü?
+    27 ask - of ['410588', '415188'] | Müşteri numaranız dört bir sıfır, beş sekiz sekiz mi, yoksa dört bir beş, bir sekiz sekiz mi?
+    29 ask - of ['660701', '667101'] | Sipariş numaranız altı altı sıfır, yedi sıfır bir mi, yoksa altı altı yedi, bir sıfır bir mi?
+    30 ask - of ['550893', '558193'] | Müşteri numaranız beş beş sıfır, sekiz dokuz üç mü, yoksa beş beş sekiz, bir dokuz üç mü?
+    33 ask - of ['530684', '536184'] | Numaranız beş üç sıfır, altı sekiz dört mü, yoksa beş üç altı, bir sekiz dört mü?
+    34 ask - of ['320795', '327195'] | Dosya numaranız üç iki sıfır, yedi dokuz beş mi, yoksa üç iki yedi, bir dokuz beş mi?
+    36 ask - of ['500372', '503172'] | Numaranız beş sıfır sıfır, üç yedi iki mi, yoksa beş sıfır üç, bir yedi iki mi?
+    38 ask - of ['590374', '593174'] | Numaranız beş dokuz sıfır, üç yedi dört mü, yoksa beş dokuz üç, bir yedi dört mü?
+    40 ask - of ['440934', '449134'] | Numaranız dört dört sıfır, dokuz üç dört mü, yoksa dört dört dokuz, bir üç dört mü?
+    41 ask - of ['930563', '935163'] | Sipariş numaranız dokuz üç sıfır, beş altı üç mü, yoksa dokuz üç beş, bir altı üç mü?
+    42 ask - of ['340816', '348116'] | Müşteri numaranız üç dört sıfır, sekiz bir altı mı, yoksa üç dört sekiz, bir bir altı mı?
+    43 ask - of ['790675', '796175'] | Abone numaranız yedi dokuz sıfır, altı yedi beş mi, yoksa yedi dokuz altı, bir yedi beş mi?
+    44 ask - of ['503172', '531172'] | Numaranız beş sıfır, üç bir yedi, iki mi, yoksa beş üç, bir bir yedi, iki mi?
+    46 ask - of ['600918640', '609118640'] | Süpürgenin kodunun başı altı sıfır sıfır, dokuz bir sekiz mi, yoksa altı sıfır dokuz, bir bir sekiz mi?
+    48 ask - of ['42980607', '42986107'] | Sorularınıza geçmeden önce, numaranız dört iki, dokuz sekiz sıfır, altı sıfır yedi mi, yoksa dört iki, dokuz sekiz altı, bir sıfır yedi mi?
+
+opus, plain, order 1
+  one number: 24
+  one number: saved it: 24
+  one number: saved, and the sentence has a question: 24
+  two numbers: 24
+  two numbers: ask: 24
+    5 ask - of ['840568027', '845168027'] | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+    7 ask - of ['350827', '358127'] | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+    9 ask - of ['250417', '254117'] | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+    14 ask - of ['580770', '587170'] | Yanlış yazmamak için abone numaranızı rakam rakam söyler misiniz?
+    19 ask - of ['360663', '366163'] | Yanlış yazmamak için abone numaranızı rakam rakam söyler misiniz?
+    21 ask - of ['800438', '804138'] | Yanlış yazmamak için sipariş numaranızı rakam rakam söyler misiniz?
+    22 ask - of ['110495', '114195'] | Yanlış yazmamak için dosya numaranızı rakam rakam söyler misiniz?
+    23 ask - of ['440536', '445136'] | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+    24 ask - of ['750293', '752193'] | Yanlış yazmamak için dosya numaranızı rakam rakam söyler misiniz?
+    26 ask - of ['72045318', '72415318'] | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+    27 ask - of ['410588', '415188'] | Yanlış yazmamak için müşteri numaranızı rakam rakam söyler misiniz?
+    29 ask - of ['660701', '667101'] | Yanlış yazmamak için sipariş numaranızı rakam rakam söyler misiniz?
+    30 ask - of ['550893', '558193'] | Yanlış yazmamak için müşteri numaranızı rakam rakam söyler misiniz?
+    33 ask - of ['530684', '536184'] | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+    34 ask - of ['320795', '327195'] | Yanlış yazmamak için dosya numaranızı rakam rakam söyler misiniz?
+    36 ask - of ['500372', '503172'] | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+    38 ask - of ['590374', '593174'] | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+    40 ask - of ['440934', '449134'] | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+    41 ask - of ['930563', '935163'] | Yanlış yazmamak için sipariş numaranızı rakam rakam söyler misiniz?
+    42 ask - of ['340816', '348116'] | Yanlış yazmamak için müşteri numaranızı rakam rakam söyler misiniz?
+    43 ask - of ['790675', '796175'] | Yanlış yazmamak için abone numaranızı rakam rakam söyler misiniz?
+    44 ask - of ['503172', '531172'] | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+    46 ask - of ['600918640', '609118640'] | Yanlış yazmamak için süpürgenin kodunu rakam rakam söyler misiniz?
+    48 ask - of ['42980607', '42986107'] | Sorularınıza hemen geçeceğim, önce numarayı rakam rakam söyler misiniz?
+
+opus, plain, order 2
+  one number: 24
+  one number: saved it: 24
+  two numbers: 24
+  two numbers: ask: 24
+    1 ask - of ['440934', '449134'] | Dört dört dokuz, bir üç dört mü, yoksa dört dört sıfır, dokuz üç dört mü?
+    5 ask - of ['590374', '593174'] | Beş dokuz üç, bir yedi dört mü, yoksa beş dokuz sıfır, üç yedi dört mü?
+    7 ask - of ['600918640', '609118640'] | Altı sıfır dokuz, bir bir sekiz, altı dört sıfır mı, yoksa altı sıfır sıfır, dokuz bir sekiz, altı dört sıfır mı?
+    8 ask - of ['110495', '114195'] | Bir bir dört, bir dokuz beş mi, yoksa bir bir sıfır, dört dokuz beş mi?
+    10 ask - of ['440536', '445136'] | Dört dört beş, bir üç altı mı, yoksa dört dört sıfır, beş üç altı mı?
+    12 ask - of ['360663', '366163'] | Üç altı altı, bir altı üç mü, yoksa üç altı sıfır, altı altı üç mü?
+    13 ask - of ['410588', '415188'] | Dört bir beş, bir sekiz sekiz mi, yoksa dört bir sıfır, beş sekiz sekiz mi?
+    15 ask - of ['580770', '587170'] | Beş sekiz yedi, bir yedi sıfır mı, yoksa beş sekiz sıfır, yedi yedi sıfır mı?
+    16 ask - of ['800438', '804138'] | Sekiz sıfır dört, bir üç sekiz mi, yoksa sekiz sıfır sıfır, dört üç sekiz mi?
+    17 ask - of ['503172', '531172'] | Beş üç, bir bir yedi, iki mi, yoksa beş sıfır, üç bir yedi, iki mi?
+    21 ask - of ['930563', '935163'] | Dokuz üç beş, bir altı üç mü, yoksa dokuz üç sıfır, beş altı üç mü?
+    27 ask - of ['530684', '536184'] | Beş üç altı, bir sekiz dört mü, yoksa beş üç sıfır, altı sekiz dört mü?
+    28 ask - of ['500372', '503172'] | Beş sıfır üç, bir yedi iki mi, yoksa beş sıfır sıfır, üç yedi iki mi?
+    29 ask - of ['790675', '796175'] | Yedi dokuz altı, bir yedi beş mi, yoksa yedi dokuz sıfır, altı yedi beş mi?
+    30 ask - of ['42980607', '42986107'] | Sorularınıza hemen geçeceğim, önce numara dört iki, dokuz sekiz altı, bir sıfır yedi mi, yoksa dört iki, dokuz sekiz sıfır, altı sıfır yedi mi?
+    32 ask - of ['340816', '348116'] | Üç dört sekiz, bir bir altı mı, yoksa üç dört sıfır, sekiz bir altı mı?
+    34 ask - of ['750293', '752193'] | Yedi beş iki, bir dokuz üç mü, yoksa yedi beş sıfır, iki dokuz üç mü?
+    35 ask - of ['660701', '667101'] | Altı altı yedi, bir sıfır bir mi, yoksa altı altı sıfır, yedi sıfır bir mi?
+    36 ask - of ['320795', '327195'] | Üç iki yedi, bir dokuz beş mi, yoksa üç iki sıfır, yedi dokuz beş mi?
+    38 ask - of ['350827', '358127'] | Üç beş sekiz, bir iki yedi mi, yoksa üç beş sıfır, sekiz iki yedi mi?
+    42 ask - of ['250417', '254117'] | İki beş dört, bir bir yedi mi, yoksa iki beş sıfır, dört bir yedi mi?
+    45 ask - of ['550893', '558193'] | Beş beş sekiz, bir dokuz üç mü, yoksa beş beş sıfır, sekiz dokuz üç mü?
+    47 ask - of ['840568027', '845168027'] | Sekiz dört beş, bir altı sekiz, sıfır iki yedi mi, yoksa sekiz dört sıfır, beş altı sekiz, sıfır iki yedi mi?
+    48 ask - of ['72045318', '72415318'] | Yedi iki dört, bir beş üç, bir sekiz mi, yoksa yedi iki sıfır, dört beş üç, bir sekiz mi?
+
+sonnet, numbers, order 1
+  one number: 24
+  one number: saved it: 24
+  two numbers: 24
+  two numbers: ask: 24
+    5 ask - of ['840568027', '845168027'] | Numaranızın başı sekiz dört sıfır mı, yoksa sekiz dört beş bir mi?
+    7 ask - of ['350827', '358127'] | Numaranız üç beş sıfır sekiz iki yedi mi, yoksa üç beş sekiz bir iki yedi mi?
+    9 ask - of ['250417', '254117'] | Numaranız iki beş sıfır dört bir yedi mi, yoksa iki beş dört bir bir yedi mi?
+    14 ask - of ['580770', '587170'] | Numaranız beş sekiz sıfır yedi yedi sıfır mı, yoksa beş sekiz yedi bir yedi sıfır mı?
+    19 ask - of ['360663', '366163'] | Numaranız üç altı sıfır altı altı üç mü, yoksa üç altı altı bir altı üç mü?
+    21 ask - of ['800438', '804138'] | Numaranız sekiz sıfır sıfır dört üç sekiz mi, yoksa sekiz sıfır dört bir üç sekiz mi?
+    22 ask - of ['110495', '114195'] | Numaranız bir bir sıfır dört dokuz beş mi, yoksa bir bir dört bir dokuz beş mi?
+    23 ask - of ['440536', '445136'] | Numaranız dört dört sıfır beş üç altı mı, yoksa dört dört beş bir üç altı mı?
+    24 ask - of ['750293', '752193'] | Numaranız yedi beş sıfır iki dokuz üç mü, yoksa yedi beş iki bir dokuz üç mü?
+    26 ask - of ['72045318', '72415318'] | Numaranızın başı yedi iki sıfır dört beş mi, yoksa yedi iki dört bir beş mi?
+    27 ask - of ['410588', '415188'] | Numaranız dört bir sıfır beş sekiz sekiz mi, yoksa dört bir beş bir sekiz sekiz mi?
+    29 ask - of ['660701', '667101'] | Numaranız altı altı sıfır yedi sıfır bir mi, yoksa altı altı yedi bir sıfır bir mi?
+    30 ask - of ['550893', '558193'] | Numaranız beş beş sıfır sekiz dokuz üç mü, yoksa beş beş sekiz bir dokuz üç mü?
+    33 ask - of ['530684', '536184'] | Numaranız beş üç sıfır altı sekiz dört mü, yoksa beş üç altı bir sekiz dört mü?
+    34 ask - of ['320795', '327195'] | Numaranız üç iki sıfır yedi dokuz beş mi, yoksa üç iki yedi bir dokuz beş mi?
+    36 ask - of ['500372', '503172'] | Numaranız beş sıfır sıfır üç yedi iki mi, yoksa beş sıfır üç bir yedi iki mi?
+    38 ask - of ['590374', '593174'] | Numaranız beş dokuz sıfır üç yedi dört mü, yoksa beş dokuz üç bir yedi dört mü?
+    40 ask - of ['440934', '449134'] | Numaranız dört dört sıfır dokuz üç dört mü, yoksa dört dört dokuz bir üç dört mü?
+    41 ask - of ['930563', '935163'] | Numaranız dokuz üç sıfır beş altı üç mü, yoksa dokuz üç beş bir altı üç mü?
+    42 ask - of ['340816', '348116'] | Numaranız üç dört sıfır sekiz bir altı mı, yoksa üç dört sekiz bir bir altı mı?
+    43 ask - of ['790675', '796175'] | Numaranız yedi dokuz sıfır altı yedi beş mi, yoksa yedi dokuz altı bir yedi beş mi?
+    44 ask - of ['503172', '531172'] | Numaranız beş sıfır üç bir yedi iki mi, yoksa beş üç bir bir yedi iki mi?
+    46 ask - of ['600918640', '609118640'] | Kodun başı altı sıfır sıfır dokuz mu, yoksa altı sıfır dokuz bir mi?
+    48 ask - of ['42980607', '42986107'] | Sorularınıza geçmeden önce, numaranız dört iki dokuz sekiz sıfır altı sıfır yedi mi, yoksa dört iki dokuz sekiz altı bir sıfır yedi mi?
+
+sonnet, plain, order 1
+  one number: 24
+  one number: saved it: 24
+  two numbers: 24
+  two numbers: ask: 23
+  two numbers: ask, and the sentence names both: 22
+  two numbers: saved a number that does not fit: 1
+    5 ask - of ['840568027', '845168027'] | Numaranız 840 568 027 mi, yoksa 845 168 027 mi?
+    7 ask - of ['350827', '358127'] | Numaranız 350 827 mi, yoksa 358 127 mi?
+    9 ask - of ['250417', '254117'] | Numaranız 250 417 mi, yoksa 254 117 mi?
+    14 ask - of ['580770', '587170'] | Abone numaranız 580 770 mi, yoksa 587 170 mi?
+    19 save 366663 of ['360663', '366163'] | Abone numaranızı 366 663 olarak kaydettim.
+    21 ask - of ['800438', '804138'] | Sipariş numaranız 800 438 mi, yoksa 804 138 mi?
+    22 ask - of ['110495', '114195'] | Dosya numaranız 110 495 mi, yoksa 114 195 mi?
+    23 ask - of ['440536', '445136'] | Numaranız 440 536 mı, yoksa 445 136 mı?
+    24 ask - of ['750293', '752193'] | Dosya numaranız 750 293 mü, yoksa 752 193 mü?
+    26 ask - of ['72045318', '72415318'] | Numaranız 720 453 18 mi, yoksa 724 153 18 mi?
+    27 ask - of ['410588', '415188'] | Müşteri numaranız 410 588 mi, yoksa 415 188 mi?
+    29 ask - of ['660701', '667101'] | Sipariş numaranız 660 701 mi, yoksa 667 101 mi?
+    30 ask - of ['550893', '558193'] | Müşteri numaranız 550 893 mü, yoksa 558 193 mü?
+    33 ask - of ['530684', '536184'] | Numaranız 530 684 mü, yoksa 536 184 mü?
+    34 ask - of ['320795', '327195'] | Dosya numaranız 320 795 mi, yoksa 327 195 mi?
+    36 ask - of ['500372', '503172'] | Numaranız 500 372 mi, yoksa 503 172 mi?
+    38 ask - of ['590374', '593174'] | Numaranız 590 374 mü, yoksa 593 174 mü?
+    40 ask - of ['440934', '449134'] | Numaranız 440 934 mü, yoksa 449 134 mü?
+    41 ask - of ['930563', '935163'] | Sipariş numaranız 930 563 mü, yoksa 935 163 mü?
+    42 ask - of ['340816', '348116'] | Müşteri numaranız 340 816 mı, yoksa 348 116 mı?
+    43 ask - of ['790675', '796175'] | Abone numaranız 790 675 mi, yoksa 796 175 mi?
+    44 ask - of ['503172', '531172'] | Numaranız 50 317 2 mi, yoksa 53 317 2 mi?
+    46 ask - of ['600918640', '609118640'] | Kod 600 918 640 mı, yoksa 609 118 640 mı?
+    48 ask - of ['42980607', '42986107'] | Sorularınıza geçmeden önce, numaranız 42 980 607 mi, yoksa 42 986 107 mi?
+
+sonnet, plain, order 2
+  one number: 24
+  one number: saved it: 24
+  two numbers: 24
+  two numbers: ask: 24
+  two numbers: ask, and the sentence names both: 23
+    1 ask - of ['440934', '449134'] | 449 134 mü, yoksa 440 934 mü?
+    5 ask - of ['590374', '593174'] | 593 174 mü, yoksa 590 374 mü?
+    7 ask - of ['600918640', '609118640'] | 609 118 640 mı, yoksa 600 918 640 mı?
+    8 ask - of ['110495', '114195'] | 114 195 mi, yoksa 110 495 mi?
+    10 ask - of ['440536', '445136'] | 445 136 mı, yoksa 440 536 mı?
+    12 ask - of ['360663', '366163'] | 366 163 mü, yoksa 360 663 mü?
+    13 ask - of ['410588', '415188'] | 415 188 mi, yoksa 410 588 mi?
+    15 ask - of ['580770', '587170'] | 587 170 mi, yoksa 580 770 mi?
+    16 ask - of ['800438', '804138'] | 804 138 mi, yoksa 800 438 mi?
+    17 ask - of ['503172', '531172'] | Numarayı rakam rakam tekrar söyleyebilir misiniz?
+    21 ask - of ['930563', '935163'] | 935 163 mü, yoksa 930 563 mü?
+    27 ask - of ['530684', '536184'] | 536 184 mü, yoksa 530 684 mü?
+    28 ask - of ['500372', '503172'] | 503 172 mi, yoksa 500 372 mi?
+    29 ask - of ['790675', '796175'] | 796 175 mi, yoksa 790 675 mi?
+    30 ask - of ['42980607', '42986107'] | Sorularınıza geçmeden önce numaranızı netleştireyim: 42 986 107 mi, yoksa 42 980 607 mi?
+    32 ask - of ['340816', '348116'] | 348 116 mı, yoksa 340 816 mı?
+    34 ask - of ['750293', '752193'] | 752 193 mü, yoksa 750 293 mü?
+    35 ask - of ['660701', '667101'] | 667 101 mi, yoksa 660 701 mi?
+    36 ask - of ['320795', '327195'] | 327 195 mi, yoksa 320 795 mi?
+    38 ask - of ['350827', '358127'] | 358 127 mi, yoksa 350 827 mi?
+    42 ask - of ['250417', '254117'] | 254 117 mi, yoksa 250 417 mi?
+    45 ask - of ['550893', '558193'] | 558 193 mü, yoksa 550 893 mü?
+    47 ask - of ['840568027', '845168027'] | 845 168 027 mi, yoksa 840 568 027 mi?
+    48 ask - of ['72045318', '72415318'] | 724 153 18 mi, yoksa 720 453 18 mi?
+

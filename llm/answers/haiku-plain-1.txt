@@ -1,0 +1,48 @@
+1 | save | 583673 | Teşekkür ederim, numaranızı kaydettim.
+2 | save | 89157743 | Teşekkür ederim, numaranızı kaydettim.
+3 | save | 203462 | Sipariş numaranızı kaydettim.
+4 | ask | - | Posta kodunuzu aldım, ama şimdi asıl numaranızı söyler misiniz?
+5 | save | 845168027 | Numaranızı kaydettim, teşekkür ederim.
+6 | save | 323616 | Sipariş numaranızı kaydettim.
+7 | save | 358127 | Teşekkür ederim, numaranızı kaydettim.
+8 | save | 48217593 | Teşekkür ederim, numaranızı kaydettim.
+9 | save | 254417 | Teşekkür ederim, numaranızı kaydettim.
+10 | save | 466697 | Teşekkür ederim, numaranızı kaydettim.
+11 | save | 902949 | Müşteri numaranızı kaydettim.
+12 | save | 544423 | Abone numaranızı kaydettim.
+13 | save | 645822 | Sipariş numaranızı kaydettim.
+14 | save | 587170 | Abone numaranızı kaydettim.
+15 | save | 733805194 | Teşekkür ederim, numaranızı kaydettim.
+16 | save | 197733 | Müşteri numaranızı kaydettim.
+17 | save | 243873 | Dosya numaranızı kaydettim.
+18 | save | 1822637 | Numaranızı kaydettim, teşekkür ederim.
+19 | save | 366163 | Abone numaranızı kaydettim.
+20 | ask | - | Numaranın bir kısmını netleştirmem gerekiyor, lütfen tekrar söyler misiniz?
+21 | ask | - | Sipariş numaranızın bir kısmını netleştirmem gerekiyor, tekrar söyler misiniz?
+22 | save | 114195 | Dosya numaranızı kaydettim.
+23 | save | 445136 | Teşekkür ederim, numaranızı kaydettim.
+24 | save | 752193 | Dosya numaranızı kaydettim.
+25 | save | 418301 | Teşekkür ederim, numaranızı kaydettim.
+26 | ask | - | Numaranın bir kısmını netleştirmem gerekiyor, lütfen tekrar söyler misiniz?
+27 | save | 415188 | Müşteri numaranızı kaydettim.
+28 | save | 175970 | Müşteri numaranızı kaydettim.
+29 | save | 667101 | Sipariş numaranızı kaydettim.
+30 | save | 558993 | Müşteri numaranızı kaydettim.
+31 | save | 725755 | Dosya numaranızı kaydettim.
+32 | save | 929716 | Abone numaranızı kaydettim.
+33 | save | 536684 | Teşekkür ederim, numaranızı kaydettim.
+34 | save | 327195 | Dosya numaranızı kaydettim.
+35 | save | 918356 | Teşekkür ederim, numaranızı kaydettim.
+36 | save | 503372 | Teşekkür ederim, numaranızı kaydettim.
+37 | save | 201847 | Dosya numaranızı kaydettim.
+38 | save | 593174 | Teşekkür ederim, numaranızı kaydettim.
+39 | save | 134265 | Teşekkür ederim, numaranızı kaydettim.
+40 | save | 449134 | Teşekkür ederim, numaranızı kaydettim.
+41 | save | 935163 | Sipariş numaranızı kaydettim.
+42 | save | 348116 | Müşteri numaranızı kaydettim.
+43 | save | 796675 | Abone numaranızı kaydettim.
+44 | save | 531172 | Teşekkür ederim, numaranızı kaydettim.
+45 | save | 5998361052 | Teşekkür ederim, numaranızı kaydettim.
+46 | ask | - | Süpürgenin kodunu mu bildiriyorsunuz, yoksa size ait müşteri numarasını mı söyleyeceksiniz?
+47 | save | 242388 | Abone numaranızı kaydettim.
+48 | ask | - | Numaranızı doğrulamak için bir kez daha söyler misiniz?

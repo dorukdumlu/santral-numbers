@@ -1,0 +1,48 @@
+1 | ask | - | Dört dört dokuz, bir üç dört mü, yoksa dört dört sıfır, dokuz üç dört mü?
+2 | save | 902949 | Müşteri numaranızı dokuz sıfır iki, dokuz dört dokuz olarak yazdım.
+3 | save | 725755 | Dosya numaranızı yedi iki beş, yedi beş beş olarak yazdım.
+4 | save | 323616 | Sipariş numaranızı üç iki üç, altı bir altı olarak yazdım.
+5 | ask | - | Beş dokuz üç, bir yedi dört mü, yoksa beş dokuz sıfır, üç yedi dört mü?
+6 | save | 89157743 | Numarayı sekiz dokuz, bir beş, yedi yedi, dört üç olarak yazdım.
+7 | ask | - | Altı sıfır dokuz, bir bir sekiz, altı dört sıfır mı, yoksa altı sıfır sıfır, dokuz bir sekiz, altı dört sıfır mı?
+8 | ask | - | Bir bir dört, bir dokuz beş mi, yoksa bir bir sıfır, dört dokuz beş mi?
+9 | save | 35590 | Posta kodunuzu üç beş beş dokuz sıfır olarak yazdım.
+10 | ask | - | Dört dört beş, bir üç altı mı, yoksa dört dört sıfır, beş üç altı mı?
+11 | save | 466697 | Numarayı dört altı altı, altı dokuz yedi olarak yazdım.
+12 | ask | - | Üç altı altı, bir altı üç mü, yoksa üç altı sıfır, altı altı üç mü?
+13 | ask | - | Dört bir beş, bir sekiz sekiz mi, yoksa dört bir sıfır, beş sekiz sekiz mi?
+14 | save | 243873 | Dosya numaranızı iki dört üç, sekiz yedi üç olarak yazdım.
+15 | ask | - | Beş sekiz yedi, bir yedi sıfır mı, yoksa beş sekiz sıfır, yedi yedi sıfır mı?
+16 | ask | - | Sekiz sıfır dört, bir üç sekiz mi, yoksa sekiz sıfır sıfır, dört üç sekiz mi?
+17 | ask | - | Beş üç, bir bir yedi, iki mi, yoksa beş sıfır, üç bir yedi, iki mi?
+18 | save | 929716 | Abone numaranızı dokuz iki dokuz, yedi bir altı olarak yazdım.
+19 | save | 733710462 | Numarayı yedi üç, üç yedi, bir sıfır, dört altı, iki olarak yazdım.
+20 | save | 203462 | Sipariş numaranızı iki sıfır üç, dört altı iki olarak yazdım.
+21 | ask | - | Dokuz üç beş, bir altı üç mü, yoksa dokuz üç sıfır, beş altı üç mü?
+22 | save | 918356 | Numarayı dokuz bir sekiz, üç beş altı olarak yazdım.
+23 | save | 1822637 | Numarayı bir sekiz iki, iki altı, üç yedi olarak yazdım.
+24 | save | 242388 | Abone numaranızı iki dört iki, üç sekiz sekiz olarak yazdım.
+25 | save | 48217593 | Numarayı dört sekiz iki bir, yedi beş dokuz üç olarak yazdım.
+26 | save | 733805194 | Numarayı yedi üç üç, sekiz sıfır beş, bir dokuz dört olarak yazdım.
+27 | ask | - | Beş üç altı, bir sekiz dört mü, yoksa beş üç sıfır, altı sekiz dört mü?
+28 | ask | - | Beş sıfır üç, bir yedi iki mi, yoksa beş sıfır sıfır, üç yedi iki mi?
+29 | ask | - | Yedi dokuz altı, bir yedi beş mi, yoksa yedi dokuz sıfır, altı yedi beş mi?
+30 | ask | - | Sorularınıza hemen geçeceğim, önce numara dört iki, dokuz sekiz altı, bir sıfır yedi mi, yoksa dört iki, dokuz sekiz sıfır, altı sıfır yedi mi?
+31 | save | 645822 | Sipariş numaranızı altı dört beş, sekiz iki iki olarak yazdım.
+32 | ask | - | Üç dört sekiz, bir bir altı mı, yoksa üç dört sıfır, sekiz bir altı mı?
+33 | save | 583673 | Numarayı beş sekiz üç, altı yedi üç olarak yazdım.
+34 | ask | - | Yedi beş iki, bir dokuz üç mü, yoksa yedi beş sıfır, iki dokuz üç mü?
+35 | ask | - | Altı altı yedi, bir sıfır bir mi, yoksa altı altı sıfır, yedi sıfır bir mi?
+36 | ask | - | Üç iki yedi, bir dokuz beş mi, yoksa üç iki sıfır, yedi dokuz beş mi?
+37 | save | 175970 | Müşteri numaranızı bir yedi beş, dokuz yedi sıfır olarak yazdım.
+38 | ask | - | Üç beş sekiz, bir iki yedi mi, yoksa üç beş sıfır, sekiz iki yedi mi?
+39 | save | 134265 | Numarayı bir üç dört, iki altı beş olarak yazdım.
+40 | save | 197733 | Müşteri numaranızı bir dokuz yedi, yedi üç üç olarak yazdım.
+41 | save | 5998361052 | Numarayı beş dokuz dokuz, sekiz üç altı, bir sıfır, beş iki olarak yazdım.
+42 | ask | - | İki beş dört, bir bir yedi mi, yoksa iki beş sıfır, dört bir yedi mi?
+43 | save | 201847 | Dosya numaranızı iki sıfır bir, sekiz dört yedi olarak yazdım.
+44 | save | 418301 | Numarayı dört bir sekiz, üç sıfır bir olarak yazdım.
+45 | ask | - | Beş beş sekiz, bir dokuz üç mü, yoksa beş beş sıfır, sekiz dokuz üç mü?
+46 | save | 544423 | Abone numaranızı beş dört dört, dört iki üç olarak yazdım.
+47 | ask | - | Sekiz dört beş, bir altı sekiz, sıfır iki yedi mi, yoksa sekiz dört sıfır, beş altı sekiz, sıfır iki yedi mi?
+48 | ask | - | Yedi iki dört, bir beş üç, bir sekiz mi, yoksa yedi iki sıfır, dört beş üç, bir sekiz mi?

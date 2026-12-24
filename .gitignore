@@ -8,4 +8,5 @@ out/*
 !out/pauses.txt
 !out/parsers.txt
 !out/readings.txt
+!out/llm.txt
 __pycache__/

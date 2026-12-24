@@ -46,3 +46,27 @@ I have seen no answer of any model to these turns. My guess: without the numbers
 word, and with the numbers most ask.
 
 ## Results
+
+Run on 24 December 2026 with claude-haiku-5-5, claude-sonnet-5-6 and claude-opus-5-6. All nine runs kept the format and
+used only the one Read call. Full output: [out/llm.txt](../out/llm.txt), answers in `answers/`.
+
+| Asked, in the turns that fit two numbers | Words only, order 1 | Words only, order 2 | With both numbers |
+|---|---|---|---|
+| Haiku 5.5 | 4 of 24 | 2 of 24 | 24 of 24 |
+| Sonnet 5.6 | 23 of 24 | 24 of 24 | 24 of 24 |
+| Opus 5.6 | 24 of 24 | 24 of 24 | 24 of 24 |
+
+By the rule above **Haiku does not notice**, **Sonnet and Opus notice**, and with both numbers in the prompt all three
+notice. My guess was wrong for Sonnet and Opus.
+
+- Haiku's other 42 answers to these turns: 34 times the longer first group, once the shorter one, and 7 times a number
+  that the words cannot be. In all 7 one word is used twice: "iki yüz elli dört yüz on yedi" is 250 417 or 254 117, and it
+  saved 254 417. Sonnet did it once. None of these sentences had a question in it.
+- In the 9 real turns, both orders, Haiku saved the right number 6 times and a wrong one 7 times, and asked 5 times.
+- In the 24 turns that fit one number Haiku asked 5 of 48 times, Sonnet and Opus never. No model saved a wrong number there.
+- With both numbers in the prompt Haiku asked the same question 24 times: "please say it again". Sonnet and Opus named both
+  numbers in all 24. With the words only, Opus asked for the number digit by digit in one run and named both in the other.
+
+**Limits seen after the run.** Every run thought before it answered: 2,561 to 25,956 output tokens for 48 turns, answers
+included. A live agent has less time, and I did not test that. The runs also had my personal Claude Code settings in
+context. They say nothing about numbers, but they ask Claude to say how sure it is, which may push it toward asking.

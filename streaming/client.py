@@ -22,23 +22,27 @@ class Stop(Exception):
 
 
 class Turn:
-    """Text and ends of one turn. `done` is text closed by an end, `finals` is final text after it, `interim` may change."""
+    """Text and ends of one turn. `final` will not change. `interim` is a guess at the words after it and may be replaced."""
 
     def __init__(self):
-        self.done, self.finals, self.interim, self.ends = [], [], '', []
+        self.final, self.interim, self.new, self.ends, self.closed = [], '', False, [], 0.0
 
-    def open_text(self):
-        return ' '.join(x for x in (''.join(self.finals).strip(), self.interim.strip()) if x)
+    def add(self, text, final):
+        if final:
+            self.final.append(text)
+            self.interim = ''
+        else:
+            self.interim = text
+        self.new = self.new or bool(text.strip())
 
-    def end(self, t, text=None):
-        text = self.open_text() if text is None else text.strip()
-        self.finals, self.interim = [], ''
-        if text:                                                      # an end without words is not an end of a turn
-            self.done.append(text)
-            self.ends.append((t, ' '.join(self.done)))
+    def end(self, t):
+        if self.new:                                                  # an end without new words is not an end of a turn
+            self.ends.append((t, self.whole()))
+            self.final.append(' ')
+        self.new = False
 
     def whole(self):
-        return ' '.join(x for x in (*self.done, self.open_text()) if x)
+        return ' '.join((''.join(self.final) + ' ' * (self.interim[:1] != ' ') * bool(self.interim) + self.interim).split())
 
 
 def twice(pcm):
@@ -59,16 +63,18 @@ class Soniox:
     def read(turn, m, t):
         if m.get('error_code'):
             raise RuntimeError(f'{m["error_code"]} {m.get("error_type")}')
-        turn.interim = ''
+        turn.interim, guess = '', ''
         for tok in m.get('tokens', []):
             if tok['text'] == '<end>':
                 turn.end(t)
             elif tok['text'] == '<fin>':
                 pass
             elif tok.get('is_final'):
-                turn.finals.append(tok['text'])
+                turn.add(tok['text'], True)
             else:
-                turn.interim += tok['text']
+                guess += tok['text']
+        if guess:
+            turn.add(guess, False)
 
 
 class Nova:
@@ -83,15 +89,11 @@ class Nova:
     def read(turn, m, t):
         if m.get('type') == 'Results':
             text = m['channel']['alternatives'][0]['transcript']
-            if m.get('is_final'):
-                turn.interim = ''
-                if text:
-                    turn.finals.append(text + ' ')
-            else:
-                turn.interim = text
+            turn.add(text + ' ', True) if m.get('is_final') else turn.add(text, False)
             if m.get('speech_final'):
                 turn.end(t)
-        elif m.get('type') == 'UtteranceEnd':
+                turn.closed = m['start'] + m['duration']
+        elif m.get('type') == 'UtteranceEnd' and m['last_word_end'] > turn.closed:     # not one for words that have ended already
             turn.end(t)
         elif m.get('type') == 'Error':
             raise RuntimeError(str(m.get('code') or m.get('description')))
@@ -107,10 +109,10 @@ class Flux:
     @staticmethod
     def read(turn, m, t):
         if m.get('type') == 'TurnInfo':
-            if m['event'] == 'EndOfTurn':
-                turn.end(t, m['transcript'])
-            else:
-                turn.interim = m['transcript']                        # the transcript of the whole open turn
+            done = m['event'] == 'EndOfTurn'
+            turn.add(m['transcript'] + ' ' * done, done)              # the transcript of the whole open turn
+            if done:
+                turn.end(t)
         elif m.get('type') in ('Error', 'FatalError'):
             raise RuntimeError(str(m.get('code') or m.get('description')))
 
@@ -147,7 +149,7 @@ async def send_audio(ws, pcm, turn, clock, speed, rate):
         await pace(pcm[i:i + size])
     spoken, sent = clock(), 0.0
     while sent < SILENCE['most']:
-        if sent >= SILENCE['least'] and turn.ends and not turn.open_text():
+        if sent >= SILENCE['least'] and turn.ends and not turn.new:
             break
         if sent >= SILENCE['no_text'] and not turn.whole():
             break

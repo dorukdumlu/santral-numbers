@@ -104,3 +104,30 @@ been sent.
 
 Ten turns without a long number per arm, drawn with seed 0, to see that messages, ends and times are stored. They are sent
 again in the full run. A change to the client after the trial is noted here.
+
+## Results
+
+Run on 27 December 2026, 1,759 turns per arm, none without a result. Full output: [results.txt](results.txt).
+
+| | nova, file | nova | flux | flux16 |
+|---|---|---|---|---|
+| Turns with every long number right, of 162 | 142 | 137 | 61 | 59 |
+| The same at the first end of turn | | 125 | | |
+| Cuts, of 162 | | 15 [3.9-15.8%] | 12 | 13 |
+| Word error rate, not planned | 10.77% | 11.81% | 44.09% | 45.81% |
+
+- **Question 1** stays open. There was no Soniox run.
+- **Cuts: under the limit of 17** for every system, but for nova only just, and the interval goes past 10%. In 13 of its 15
+  cuts some digits were there already. This is with a silence of 500 ms, my choice.
+- **Loss against the file, nova: under the limit of 8.** Six turns are right only in the file, one only in streaming. All
+  seven are among the 41 challenging turns.
+- **Flux is far behind Nova, at 8 and at 16 kHz.** It confirmed the Turkish hint in the trial, and still wrote words of
+  other languages in 596 of 1,759 turns (671 at 16 kHz). Its cuts and its pair with nova say little, because it
+  has few long numbers right to begin with. Why it does this, and whether it does so on clean speech, I did not test.
+- **Waiting after the last speech chunk, median:** nova 0.80 s, flux 0.65 s, flux16 0.55 s.
+
+**A fault in my reading, found after the first scoring.** The first scoring gave nova 132 turns and "costs accuracy". I
+read the turns and found words counted twice: when an `UtteranceEnd` came, the client kept words that were not final yet,
+and then added the final version too. The protocol says "whole" is final text only. An `UtteranceEnd` for words that a
+`speech_final` had already closed also counted as an end. Both are fixed, with a test from a real turn. The stored messages
+are the same, and `check.py` reads them with separate code and gets the same text in all 5,277 cases.

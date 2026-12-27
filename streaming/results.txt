@@ -1,0 +1,53 @@
+File outputs: 162 turns with a long number; soniox + nova: agree 128, right 126 (98.4% [95.9-100.0])
+Turns without a result: {'nova': 0, 'flux': 0, 'flux16': 0} | retried: {'nova': 1, 'flux': 0, 'flux16': 0}
+
+Q1 pair rule
+    nova + flux (one provider), whole: agree 64, right 60 (93.8% [87.0-98.6])
+    nova + flux (one provider), first: agree 56, right 51 (91.1% [83.0-98.1])
+    nova + flux16 (one provider), whole: agree 62, right 58 (93.5% [86.9-98.6])
+    nova + flux16 (one provider), first: agree 54, right 49 (90.7% [82.5-98.0])
+    one system, whole: nova right in 137 of 162, a long number nobody said in 4, flux right in 61 of 162, a long number nobody said in 8, flux16 right in 59 of 162, a long number nobody said in 9
+
+Q2 cuts
+    nova: 15 of 162 [3.9-15.8], 13 after some digits, 2 before any; no end 0
+    flux: 12 of 162 [3.3-12.3], 8 after some digits, 4 before any; no end 1
+    flux16: 13 of 162 [4.2-12.4], 7 after some digits, 6 before any; no end 0
+
+Q3 against the file
+    nova: file 142, streaming 137; only in the file 6, only in streaming 1
+    flux (against the nova file): file 142, streaming 61; only in the file 82, only in streaming 1
+    flux16 (against the nova file): file 142, streaming 59; only in the file 84, only in streaming 1
+
+Q4 waiting time after the last speech chunk
+    nova: median 0.80 s, 90th percentile 1.29 s, 162 turns
+    flux: median 0.65 s, 90th percentile 1.27 s, 161 turns
+    flux16: median 0.55 s, 90th percentile 1.43 s, 162 turns
+
+== check.py
+turns where the plain join differs from the client: {}
+languages {'nova': {}, 'flux': {'other or mixed': 596, 'only tr': 1157, 'none': 6}, 'flux16': {'other or mixed': 671, 'only tr': 1083, 'none': 5}}
+turns that needed a new connection, max opens {'nova': (54, 4), 'flux': (52, 4), 'flux16': (52, 5)}
+WER file nova 10.77 {'nova': 11.81, 'flux': 44.09, 'flux16': 45.81}
+standard file 5.51 {'nova': 5.77, 'flux': 35.6, 'flux16': 37.27}
+challenging file 25.39 {'nova': 28.6, 'flux': 67.68, 'flux16': 69.54}
+
+empty whole: {'nova': 54, 'flux': 6, 'flux16': 5} file 25
+
+### NOVA differ
+AJ_JxcWwgtGhynE_U011 ['06370'] file ['06370'] stream ['1006370'] challenging 
+    Yok, yanlış aldım ya. Ünlü mahalle Kardelen mahallesi, | iki bin otuz dört cadde, | Noah'da dokuz Taksim, on iki ya, Potsak on | sıfır altı üç yüz yetmiş.
+AJ_a6AXugecLiLt_U006 ['12884'] file ['12884'] stream [] challenging 
+    Yanlış duysun. B, O, Z, D, | seksen dört. Yani on iki olsun.
+AJ_6y7M5G9wXL2W_U011 ['21051051'] file ['21051051'] stream ['21051055'] challenging 
+    İki yüz on, beş yüz on, elli beş.
+AJ_YG85sPyhxcdh_U007 ['53904417'] file ['53904417'] stream [] challenging 
+    Dört, on yedi, sekiz tane değil mi?
+AJ_YG85sPyhxcdh_U008 ['53904417'] file ['53904417'] stream [] challenging 
+    Elli bir, doksan küsur, sonra yetmiş sekiz tane.
+AJ_JxcWwgtGhynE_U006 ['61285930'] file ['61285930'] stream ['6128593'] challenging 
+    Söyleyeyim. Altı, bir, iki, | sekiz, | beş, dokuz, üç,
+AJ_JxcWwgtGhynE_U014 ['06370'] file ['10341', '06370'] stream ['06370'] challenging 
+    Cadde diyorum cadde. İki bin otuz dördüncü cadde. | Posta kurdu da sıfır altı, üç, yedi, sıfır.
+
+### NOVA cuts: condition Counter({'standard': 10, 'challenging': 5})
+nova first right 125 | whole right 137

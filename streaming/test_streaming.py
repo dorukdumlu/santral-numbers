@@ -21,8 +21,8 @@ def fake(arm, script):
 
     def nova(kind, text):
         if kind == 'late':
-            return dict(type='UtteranceEnd')
-        return dict(type='Results', is_final=kind != 'part', speech_final=kind == 'end', channel=dict(alternatives=[dict(transcript=text)]))
+            return dict(type='UtteranceEnd', last_word_end=float(text))
+        return dict(type='Results', is_final=kind != 'part', speech_final=kind == 'end', start=0.0, duration=nova.at, channel=dict(alternatives=[dict(transcript=text)]))
 
     def flux(kind, text):
         return dict(type='TurnInfo', event='EndOfTurn' if kind == 'end' else 'Update', transcript=text)
@@ -46,6 +46,7 @@ def fake(arm, script):
             got += client.CHUNK_S
             serve.seconds = got
             while left and left[0][0] <= got:
+                nova.at = left[0][0]
                 await ws.send(json.dumps(make(*left.pop(0)[1:])))
         if arm == 'soniox':
             open_part = [x[2] for x in script if x[0] <= got][-1:] if script and script[0][1] == 'part' and len(script) == 1 else []
@@ -96,9 +97,20 @@ def test_soniox_subwords_and_start():
 
 
 def test_nova_utterance_end_without_speech_final():
-    s = fake('nova', [(0.6, 'final', A), (1.9, 'late', ''), (2.3, 'final', B), (2.8, 'end', ''), (3.0, 'late', '')])
+    s = fake('nova', [(0.6, 'final', A), (1.9, 'late', '0.6'), (2.3, 'final', B), (2.8, 'end', ''), (3.0, 'late', '2.3')])
     _, turn = asyncio.run(call('nova', s))
     assert [e[1] for e in turn.ends] == [A, f'{A} {B}']               # the last UtteranceEnd has no new text
+
+
+def test_nova_interim_words_are_not_counted_twice():
+    # AJ_5pGcDkDySbda_U005 as Nova sent it: the UtteranceEnd is for words that a speech_final has closed already
+    s = fake('nova', [(0.8, 'end', 'Sekiz yüz kırk beş.'), (1.2, 'part', 'Yüz altmış'), (1.3, 'late', '0.7'), (2.4, 'end', 'Yüz altmış sekiz,')])
+    _, turn = asyncio.run(call('nova', s))
+    assert long_numbers(turn.whole()) == ['845168'] and [e[1] for e in turn.ends] == ['Sekiz yüz kırk beş.', 'Sekiz yüz kırk beş. Yüz altmış sekiz,']
+    # and one that does end the turn, on words that are not final yet
+    s = fake('nova', [(1.0, 'part', 'Altı yüz'), (1.8, 'late', '0.9'), (2.6, 'end', 'Altı yüz dokuz yüz on sekiz')])
+    _, turn = asyncio.run(call('nova', s))
+    assert turn.ends[0][1] == 'Altı yüz' and turn.whole() == 'Altı yüz dokuz yüz on sekiz'
 
 
 def arm_run(tmp_path, s, name='soniox', **kw):

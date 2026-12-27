@@ -17,7 +17,7 @@ RUN = re.compile(rf"\b((?:{WORD})+(?:[\s,.]*\b(?:{WORD})+)*){END}\b")
 FILLER = re.compile(r"[\s,.]*\b(?:e+|i+|[ei]?h?m+|şey)\b[\s,.]*|\.{2,}|…")
 
 def numbers(text, digits=5):
-    """For each number with at least this many digits: every way to read it with the fewest groups."""
+    """For each number with at least this many digits: every way to read it with the fewest groups, greedy first."""
     found = []
     for run in RUN.findall(FILLER.sub(" ", fold(text))):
         words, ways = re.findall(rf"(?:{WORD})(?:\s*[,.])?", run), [[()]]
@@ -26,12 +26,12 @@ def numbers(text, digits=5):
                     if (g := " ".join(words[start:end]).rstrip(" ,.")) in GROUPS for way in ways[start]]
             fewest = min(map(len, here), default=0)
             ways.append([way for way in here if len(way) == fewest])
-        found.append([way for way in ways[-1] if len("".join(way)) >= digits])
+        found.append(sorted((way for way in ways[-1] if len("".join(way)) >= digits), reverse=True))
     return [ways for ways in found if ways]
 
-def ask(ways):
-    """The first group that differs: what to ask the caller."""
-    return next(sorted(set(g)) for g in zip(*ways) if len(set(g)) > 1)
+def read_back(way):
+    """("724", "153") -> "yedi iki dört, bir beş üç" """
+    return ", ".join(" ".join(ONES[int(d)] or "sıfır" for d in group) for group in way)
 
 
 # The part above is in the post. Below: python -X utf8 parsers/numbers_in.py > out/numbers_in.txt
@@ -59,9 +59,12 @@ def main():
     rng = random.Random(1); some = rng.sample(sorted(share), 60000)
     assert all([sorted(share[w])] == [sorted(x) for x in numbers(w)] for w in some); two = [w for w in share.values() if len(w) > 1]
     assert all(len(w) == 2 for w in two); same = collections.Counter()
-    for (a, b), (c, d) in map(sorted, two): same[a[:2] == c[:2] and b[1:] == d[1:] and a[2] == '0' and c[2] == b[0] and d[0] == '1' and len(ask([(a, b), (c, d)])) == 2] += 1
+    for (a, b), (c, d) in map(sorted, two): same[a[:2] == c[:2] and b[1:] == d[1:] and a[2] == '0' and c[2] == b[0] and d[0] == '1'] += 1
+    assert all(numbers(w)[0][0][0] >= numbers(w)[0][-1][0] for w in some)
+    clear = sum(numbers(read_back(way)) == [[tuple(''.join(way))]] for w in two for way in w)
     print(f'\n{sum(map(len, two))} of 810000 numbers of two three-digit groups share their words with exactly one other. numbers() gives both on {len(some)} random word strings of {len(share)}.')
     print(f'In {same[True]} of {len(two)} pairs only two neighbouring digits differ: the last of the first group (0 or n) and the first of the second (n or 1).')
+    print(f'Read back digit by digit, {clear} of {sum(map(len, two))} of these numbers have only one reading, the right digits.')
     n = collections.Counter(len(numbers(' '.join(say(rng.randint(100, 999)) for _ in range(3)))[0]) for _ in range(30000)); print(f'Three random groups of three, ways to read: {dict(sorted(n.items()))} of 30000')
     print('Mobile numbers, "sıfır", prefix, then a group from 100 to 999: how many of the 900 groups fit two numbers')
     for p in range(530, 550): fits = [b for b in range(100, 1000) if len(numbers(f'sıfır {say(p)} {say(b)}')[0]) > 1]; print(f"  0{p}: {len(fits)}{f', from {fits[0]} to {fits[-1]}' if fits else ''}")
@@ -74,10 +77,12 @@ def main():
         kind = 'long number' if want else 'no long number'; c[kind, 'turns'] += 1; c[kind, 'nothing found'] += not got; c[kind, 'more than one reading'] += bool(open_); c[kind, 'old function on the whole turn: more than one'] += len(old.readings(text)) > 1; c[kind, 'old function on the whole turn: nothing'] += not old.readings(text)
         if want:
             hit = any(want[0].endswith(x) or x.endswith(want[0]) for w in got for x in map(''.join, w)); c[kind, 'one reading, right' if hit and not open_ else 'right one among them' if hit else 'wrong or nothing'] += 1
-            greedy = [max(w) for w in got]; c[kind, 'longest reading is right'] += any(want[0].endswith(x) or x.endswith(want[0]) for x in map(''.join, greedy))
+            greedy = [w[0] for w in got]; c[kind, 'longest reading is right'] += any(want[0].endswith(x) or x.endswith(want[0]) for x in map(''.join, greedy))
             c[kind, 'a wrong number'] += bool(got) and not hit; c[kind, 'a wrong number of the right length'] += bool(got) and not hit and any(len(''.join(x)) == len(want[0]) for w in got for x in w)
             if not hit: print(f'  not right {i} want {want} got {[[" ".join(x) for x in w] for w in got]} | {text[:110]}')
-        if open_: print(f"  {i} {[' '.join(w) for w in open_[0]]}, ask {ask(open_[0])}")
+        if open_ and want:
+            good = [any(want[0].endswith(x) or x.endswith(want[0]) for x in [''.join(way)]) for way in open_[0]]; c[f'read-back that is right: {good.index(True) + 1 if True in good else None}'] += 1
+        if open_: print(f"  {i} {[' '.join(w) for w in open_[0]]}, read back: {read_back(open_[0][0])}")
         elif got and not want: print(f'  no long number {i} {got} | {text[:90]}')
     for k, v in c.items(): print(' ', k if isinstance(k, str) else ' '.join(k), v)
     print('\nThe same turns as Speechmatics wrote them, mostly in words. I had not looked at these when I wrote the function')
@@ -86,6 +91,7 @@ def main():
         want = [x for x in score.runs(r['text']) if len(x) >= 5]; got = [w for w in numbers(heard['speechmatics'].get(r['segment_id'], '')) if len(w) > 1]
         if not got or r['segment_id'] == PRICE: continue
         hit = any(want and (want[0].endswith(x) or x.endswith(want[0])) for w in got for x in map(''.join, w)); c['turns with more than one reading'] += 1; c['the right number is one of them'] += hit
+        c['the greedy reading is right'] += any(want and (want[0].endswith(x) or x.endswith(want[0])) for w in got for x in [''.join(w[0])]); c['one of the first two is right'] += any(want and (want[0].endswith(x) or x.endswith(want[0])) for w in got for x in map(''.join, w[:2]))
         if not hit: print(f"  none is right {r['segment_id']} want {want} got {[[' '.join(x) for x in w] for w in got]}")
     for k, v in c.items(): print(' ', k, v)
 

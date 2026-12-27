@@ -44,14 +44,18 @@ one other word is enough to stop it. `numbers_in.py` finds the number in the sen
   ("bir iki yüz üç yüz lira") does give two, a false question.
 - It drops fillers ("eee") and an ellipsis, so "yirmi, eee, dört" keeps both readings. It splits glued words
   ("yirmidört"). It skips a number with "bin" (thousand). It knows the endings of "üçtü" and "altıymış" but not
-  "üçü", which loses the last digit. It joins across a full stop, so "Bir dakika" after a number adds a 1.
-- `ask()` gives the first group that differs. In all 72,000 pairs only two neighbouring digits differ, so one group is
-  enough to tell them apart.
+  "üçü", which turns the last digit into 0. It joins across a full stop, so "Bir dakika" after a number adds a 1.
+- In all 72,000 pairs only two neighbouring digits differ. `read_back()` says a reading digit by digit, and all 144,000
+  numbers then have one reading.
+- The greedy reading comes first. In the 12 turns it is right in 9, and the second one is right in the other 3.
 - After 0530 or 0540, 800 of the 900 groups from 100 to 999 fit two mobile numbers. After 0532 to 0539 and 0542 to 0549 it is
   the 100 groups from 100 to 199. After 0531 and 0541 it is none.
 
 On the words of Speechmatics, which I had not looked at before, 23 turns have more than one reading and the right number is
-one of them in 15. In the other 8 it misheard a word. So an answer to the question still needs a read-back.
+one of them in 15: the greedy one in 12, the second in 3. In the other 8 none is right.
+
+`repeats.py` looks for a long number that the same caller says again later in the call. Output:
+[out/repeats.txt](../out/repeats.txt). 19 pairs in 14 calls, some of them amounts. 14 have the same words and 5 have other words.
 
 I changed the function after I had seen Deepgram's turns, so the counts describe them and test nothing.
 

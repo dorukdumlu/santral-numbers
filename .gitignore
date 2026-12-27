@@ -12,4 +12,5 @@ out/*
 !out/choose.txt
 !out/numbers_in.txt
 !out/languages.txt
+!out/repeats.txt
 __pycache__/

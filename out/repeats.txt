@@ -1,0 +1,20 @@
+  AJ_JxcWwgtGhynE U011 and U014: other words | Yok, yanlış aldın ya. Yenimahalle, Kardelen mahallesi, iki bin otuz dört cadde,  | Cadde diyorum, cadde. İki bin otuz dördüncü cadde. Posta kodu da sıfır altı üç y
+  AJ_a6AXugecLiLt U009 and U010: the same words | Dur bi bakıyım, ıı, uygulamada yazıyodu galiba, hah. Kırk yetmiş bir, yirmi iki  | Kırk, yetmiş bir, yirmi iki, altmış sekiz.
+  AJ_5pGcDkDySbda U003 and U007: other words | Söyleyeyim. Seksen dört elli bir, altmış sekiz sıfır yirmi yedi. | Sekiz yüz kırk beş yüz altmış sekiz sıfır yirmi yedi.
+  AJ_uzEgKXwwPUTU U005 and U007: the same words | PayPal ve AliExpress'ten iki bin sekiz yüz kırk yedi altmış üç, Steam'den üç yüz | Ama sen şu an beni ignorluyorsun ya. Ben hani sana paramı geri alabilecek miyim 
+  AJ_BvHVvkpnKMJd U008 and U009: other words | Dört sıfır yedi bir iki iki altmış sekiz. | Yanlış anladınız. Kırk, yetmiş, bir, yirmi iki, altmış sekiz.
+  AJ_BvHVvkpnKMJd U009 and U010: the same words | Yanlış anladınız. Kırk, yetmiş, bir, yirmi iki, altmış sekiz. | Kırk yetmiş bir yirmi iki altmış sekiz. Nasıl anlamazsın ya.
+  AJ_L3YPcKsGBtQf U013 and U025: the same words | Tamam, söyleyeyim. Beş yüz doksan dokuz sekiz yüz otuz altı on elli iki. | Beş yüz doksan dokuz sekiz yüz otuz altı on elli iki.
+  AJ_L3YPcKsGBtQf U025 and U026: the same words | Beş yüz doksan dokuz sekiz yüz otuz altı on elli iki. | Yok, yanlış aldın. Beş yüz doksan dokuz sekiz yüz otuz altı on elli iki.
+  AJ_YG85sPyhxcdh U007 and U008: the same words | ben onu telefonun notlarına yazmıştım ama şimdi telefonla konuşuyorum ya, dur bi | Elli üç, doksan, kırk dört, on yedi, sekiz hane.
+  AJ_ZVqnNsPNP5MQ U015 and U016: the same words | Iı, Yeni numaram beş yüz doksan dokuz, sekiz yüz otuz altı, on, elli iki. | Beş yüz doksan dokuz, sekiz yüz otuz altı, on, elli iki.
+  AJ_ZVqnNsPNP5MQ U016 and U018: the same words | Beş yüz doksan dokuz, sekiz yüz otuz altı, on, elli iki. | Numaramı yanlış aldınız. Beş yüz doksan dokuz, sekiz yüz otuz altı, on, elli iki
+  AJ_H3uUerqzMaBs U007 and U008: the same words | Tamam, tamam. Sekiz yüz elli bir sıfır kırk altı. | Tamam, Kemal Aydoğan sekiz yüz elli bir sıfır kırk altı.
+  AJ_H3uUerqzMaBs U009 and U011: other words | Dört yüz on sekiz üç yüz yedi. | Tamam, söylüyorum şimdi. Sıfırdan her şeyi düşün. Dört bir sekiz üç sıfır yedi.
+  AJ_VuVZ7wCjB7gg U006 and U010: the same words | Güncel kura göre, ıı, olan o, on dört bin sekiz yüz lirayı ödemek istiyorum. | Ancak o gün internetteki güncel kura göre, ıı, benden on dört bin sekiz yüz lira
+  AJ_VuVZ7wCjB7gg U010 and U020: the same words | Ancak o gün internetteki güncel kura göre, ıı, benden on dört bin sekiz yüz lira | On dört bin sekiz yüz lira ödemem lazım. Siz banka olarak, ıı, daha yukarıdan, ı
+  AJ_9baq42gPDjXS U003 and U007: the same words | Altmış dört yetmiş iki elli dokuz. | Altmış dört yetmiş iki elli dokuz.
+  AJ_TG6ucYXvvsar U006 and U007: other words | Poliçe numaram kırk bir elli dokuz altmış. | Evet, dört yüz on beş dokuz yüz altmış, doğru.
+  AJ_bqp8QtVgh4ob U005 and U006: the same words | Tabii. Beş sıfır üç bir yedi iki. | Beş sıfır üç bir yedi iki.
+  AJ_m32FxfzXxYTM U008 and U013: the same words | Tamam, söylüyorum. Dört yüz on sekiz iki yüz yedi dokuz yüz otuz beş. | Dört yüz on sekiz iki yüz yedi dokuz yüz otuz beş.
+{'pairs': 19, 'other words': 5, 'next number turn': 15, 'the same words': 14} calls 14

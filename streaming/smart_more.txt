@@ -1,0 +1,20 @@
+
+Speech that goes on is noticed 0.2 s after it starts, as in Pipecat
+                                     split numbers   ended early, all   wait: average  median  90%
+    0.3 s for everyone                 43 of 165      568 of 1292        0.300    0.30   0.30
+    0.5 s for everyone                 34 of 165      477 of 1292        0.500    0.50   0.50
+    0.5 s, 1.0 s after a number word   16 of 165      453 of 1292        0.577    0.50   1.00
+    Smart Turn 1.2                     34 of 165      507 of 1292        0.296    0.20   0.20
+    Smart Turn 1.2 and the rule        10 of 165      475 of 1292        0.413    0.20   1.00
+    Smart Turn 3                       33 of 165      502 of 1292        0.444    0.20   0.20
+    Smart Turn 3 and the rule           9 of 165      469 of 1292        0.564    0.20   1.00
+
+Speech that goes on is noticed at once
+                                     split numbers   ended early, all   wait: average  median  90%
+    0.3 s for everyone                 30 of 165      478 of 1292        0.300    0.30   0.30
+    0.5 s for everyone                 23 of 165      383 of 1292        0.500    0.50   0.50
+    0.5 s, 1.0 s after a number word    6 of 165      358 of 1292        0.577    0.50   1.00
+    Smart Turn 1.2                     31 of 165      482 of 1292        0.298    0.20   0.20
+    Smart Turn 1.2 and the rule         4 of 165      442 of 1292        0.415    0.20   1.00
+    Smart Turn 3                       30 of 165      478 of 1292        0.451    0.20   0.20
+    Smart Turn 3 and the rule           3 of 165      437 of 1292        0.568    0.20   1.00

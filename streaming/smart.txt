@@ -1,0 +1,56 @@
+
+Digital silence between and after the segments
+1341 turns, 49 in which the VAD hears nothing (left out), 165 with a long number, 2.1 pieces of speech in a turn
+                                     split numbers   ended early, all   wait: average  median  90%
+    0.5 s for everyone                 34 of 165      477 of 1292        0.500    0.50   0.50
+    0.5 s, 1.0 s after a number word   16 of 165      453 of 1292        0.577    0.50   1.00
+    0.577 s for everyone               29 of 165      441 of 1292        0.577    0.58   0.58
+    Smart Turn, stop_secs 4.50         33 of 165      501 of 1292        0.562    0.20   0.20
+    Smart Turn, stop_secs 3 (Pipecat)   33 of 165      502 of 1292        0.444    0.20   0.20
+    Smart Turn, stop_secs 1.2 (demo)   34 of 165      507 of 1292        0.296    0.20   0.20
+    Smart Turn 4.50 and the rule        9 of 165      468 of 1292        0.688    0.20   1.00
+Smart Turn on the last piece of speech alone, where the turn is over: complete in 92%
+    split numbers: rule 16, Smart Turn 33, difference -17 [-27 to -8]  THE RULE IS BETTER
+    ended early: rule 453, Smart Turn 501, difference -48 [-73 to -24]
+
+Check: quiet noise there (-72 dBFS)
+1341 turns, 48 in which the VAD hears nothing (left out), 165 with a long number, 2.1 pieces of speech in a turn
+                                     split numbers   ended early, all   wait: average  median  90%
+    0.5 s for everyone                 34 of 165      475 of 1293        0.500    0.50   0.50
+    0.5 s, 1.0 s after a number word   16 of 165      450 of 1293        0.577    0.50   1.00
+    0.577 s for everyone               29 of 165      438 of 1293        0.577    0.58   0.58
+    Smart Turn, stop_secs 4.50         32 of 165      502 of 1293        0.555    0.20   0.20
+    Smart Turn, stop_secs 3 (Pipecat)   32 of 165      503 of 1293        0.439    0.20   0.20
+    Smart Turn, stop_secs 1.2 (demo)   33 of 165      508 of 1293        0.294    0.20   0.20
+    Smart Turn 4.50 and the rule        9 of 165      468 of 1293        0.672    0.20   1.00
+Smart Turn on the last piece of speech alone, where the turn is over: complete in 93%
+    split numbers: rule 16, Smart Turn 32, difference -16 [-26 to -7]  THE RULE IS BETTER
+    ended early: rule 450, Smart Turn 502, difference -52 [-78 to -27]
+
+Check: the audio for Smart Turn starts 10 ms later
+1341 turns, 49 in which the VAD hears nothing (left out), 165 with a long number, 2.1 pieces of speech in a turn
+                                     split numbers   ended early, all   wait: average  median  90%
+    0.5 s for everyone                 34 of 165      477 of 1292        0.500    0.50   0.50
+    0.5 s, 1.0 s after a number word   16 of 165      453 of 1292        0.577    0.50   1.00
+    0.577 s for everyone               29 of 165      441 of 1292        0.577    0.58   0.58
+    Smart Turn, stop_secs 4.47         33 of 165      499 of 1292        0.577    0.20   0.20
+    Smart Turn, stop_secs 3 (Pipecat)   33 of 165      500 of 1292        0.453    0.20   0.20
+    Smart Turn, stop_secs 1.2 (demo)   34 of 165      507 of 1292        0.299    0.20   0.20
+    Smart Turn 4.47 and the rule        9 of 165      467 of 1292        0.699    0.20   1.00
+Smart Turn on the last piece of speech alone, where the turn is over: complete in 92%
+    split numbers: rule 16, Smart Turn 33, difference -17 [-27 to -8]  THE RULE IS BETTER
+    ended early: rule 453, Smart Turn 499, difference -46 [-71 to -22]
+
+Check: 20 ms later
+1341 turns, 49 in which the VAD hears nothing (left out), 165 with a long number, 2.1 pieces of speech in a turn
+                                     split numbers   ended early, all   wait: average  median  90%
+    0.5 s for everyone                 34 of 165      477 of 1292        0.500    0.50   0.50
+    0.5 s, 1.0 s after a number word   16 of 165      453 of 1292        0.577    0.50   1.00
+    0.577 s for everyone               29 of 165      441 of 1292        0.577    0.58   0.58
+    Smart Turn, stop_secs 4.20         34 of 165      502 of 1292        0.577    0.20   0.20
+    Smart Turn, stop_secs 3 (Pipecat)   34 of 165      503 of 1292        0.469    0.20   0.20
+    Smart Turn, stop_secs 1.2 (demo)   35 of 165      509 of 1292        0.307    0.20   0.20
+    Smart Turn 4.20 and the rule        9 of 165      469 of 1292        0.695    0.20   1.00
+Smart Turn on the last piece of speech alone, where the turn is over: complete in 92%
+    split numbers: rule 16, Smart Turn 34, difference -18 [-29 to -9]  THE RULE IS BETTER
+    ended early: rule 453, Smart Turn 502, difference -49 [-76 to -25]

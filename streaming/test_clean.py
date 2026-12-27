@@ -23,6 +23,10 @@ def test_unpack_send_score(tmp_path, monkeypatch, capsys):
     a, b = (wavfile.read(tmp_path / 'wav' / f'{k}.wav')[1].astype(int) for k in (0, 1))
     assert a.max() > 16000 and np.abs(a - b).max() <= 1
 
+    quiet = io.BytesIO(); wavfile.write(quiet, 16000, x / 300)            # about 59 dB below full scale
+    up = clean.as_16_bit(quiet.getvalue()) / 32767
+    assert abs(clean.level(up) + 26) < 0.1 and np.abs(up / up.max() - x / x.max()).max() < 0.001
+
     heard = dict(nova16=text, nova=text, flux16='Günde sadece on sekiz tane kitap', flux='Günde')
     servers = {k: fake(k, [(0.8, 'end', v)]) for k, v in heard.items()}
 

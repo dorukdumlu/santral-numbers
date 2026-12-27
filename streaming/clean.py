@@ -17,6 +17,7 @@ REVISION = '70bb2e84b976b7e960aa89f1c648e09c59f894dd'
 URL = f'https://huggingface.co/datasets/google/fleurs/resolve/{REVISION}/data/tr_tr/'
 SHA256 = '7476fc01bc50750f2854dbc1b4fa285f00092808e7e43244e0b978e031cbe712'
 CLIPS, RATE = 338, 16000
+QUIET, RAISED = -45, -26                                              # dB below full scale, RMS of the clip
 RUN = ['nova16', 'nova', 'flux16', 'flux']
 PHONE, WEAK, BAND = 5, 15, 5                                          # points of word error rate, see CLEAN.md
 
@@ -30,14 +31,19 @@ def rows():
     return out
 
 
+def level(x):
+    return 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9)
+
+
 def as_16_bit(raw):
+    """16-bit samples. A clip under QUIET is raised first, while it still has its full precision (CLEAN.md, "Audio")."""
     rate, x = wavfile.read(io.BytesIO(raw))
     assert rate == RATE and x.ndim == 1, (rate, x.shape)
-    if x.dtype.kind == 'f':
-        x = np.clip(np.rint(x * 32767), -32768, 32767)
-    else:
-        assert x.dtype == np.int16, x.dtype
-    return x.astype('<i2')
+    assert x.dtype in (np.float32, np.int16), x.dtype
+    x = x.astype(float) / (32767 if x.dtype == np.int16 else 1)
+    if level(x) < QUIET:
+        x *= min(10 ** ((RAISED - level(x)) / 20), 0.9 / np.abs(x).max())
+    return np.clip(np.rint(x * 32767), -32768, 32767).astype('<i2')
 
 
 def unpack(tar_path):

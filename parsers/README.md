@@ -32,6 +32,35 @@ The made-up mobile numbers use a list of prefixes I wrote down myself, each with
 - Two readings always have the same number of digits, so a known length does not choose between them.
 - It does not know "bin" (thousand), and it reads a comma or a full stop as the end of a group.
 
+## The version in the post
+
+`readings.py` needs the words of the number and nothing else. On a whole turn it finds nothing in 92 of the 161, because
+one other word is enough to stop it. `numbers_in.py` finds the number in the sentence first. Output:
+[out/numbers_in.txt](../out/numbers_in.txt).
+
+- On the 161 whole turns: one reading and it is right in 126, two readings with the right one among them in 12, a wrong
+  number in 13, nothing in 10. In 6 of the 13 the wrong number has the right length.
+- On the 1,597 turns without a long number it finds one in 3, and never two readings. The price range that is left out
+  ("bir iki yüz üç yüz lira") does give two, a false question.
+- It drops fillers ("eee") and an ellipsis, so "yirmi, eee, dört" keeps both readings. It splits glued words
+  ("yirmidört"). It skips a number with "bin" (thousand). It knows the endings of "üçtü" and "altıymış" but not
+  "üçü", which loses the last digit. It joins across a full stop, so "Bir dakika" after a number adds a 1.
+- `ask()` gives the first group that differs. In all 72,000 pairs only two neighbouring digits differ, so one group is
+  enough to tell them apart.
+- After 0530 or 0540, 800 of the 900 groups from 100 to 999 fit two mobile numbers. After 0532 to 0539 and 0542 to 0549 it is
+  the 100 groups from 100 to 199. After 0531 and 0541 it is none.
+
+On the words of Speechmatics, which I had not looked at before, 23 turns have more than one reading and the right number is
+one of them in 15. In the other 8 it misheard a word. So an answer to the question still needs a read-back.
+
+I changed the function after I had seen Deepgram's turns, so the counts describe them and test nothing.
+
+## Other languages
+
+`languages.py` counts the same thing from grammar rules: 17.8% in Turkish and Korean, 14.4% in French, 14.2% in Italian,
+none in Spanish or English with "hundred". Output: [out/languages.txt](../out/languages.txt). num2words 0.5.14 gives 17.8%,
+11.0%, 13.8% and none. French is lower there because it writes the silent s of "deux cents". These are rules, not calls.
+
 ## How to choose between two readings
 
 `choose.py` takes the 12 turns that Deepgram's words leave open and applies each way to choose. Output:

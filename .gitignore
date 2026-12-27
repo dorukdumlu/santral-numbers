@@ -10,4 +10,6 @@ out/*
 !out/readings.txt
 !out/llm.txt
 !out/choose.txt
+!out/numbers_in.txt
+!out/languages.txt
 __pycache__/

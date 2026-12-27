@@ -1,0 +1,6 @@
+turkish: 144000 of 810000 share their words with another number, 17.8%. 720 453 and 724 153 are the same: True. 720 453 is "yedi yüz yirmi dört yüz elli üç"
+french: 117000 of 810000 share their words with another number, 14.4%. 720 453 and 724 153 are the same: True. 720 453 is "sept cent vingt quatre cent cinquante trois"
+italian: 115200 of 810000 share their words with another number, 14.2%. 720 453 and 724 153 are the same: True. 720 453 is "settecentoventi quattrocentocinquantatre"
+korean: 144000 of 810000 share their words with another number, 17.8%. 720 453 and 724 153 are the same: True. 720 453 is "칠백이십 사백오십삼"
+spanish: 0 of 810000 share their words with another number, 0.0%. 720 453 and 724 153 are the same: False. 720 453 is "setecientos veinte cuatrocientos cincuenta y tres"
+english: 0 of 810000 share their words with another number, 0.0%. 720 453 and 724 153 are the same: False. 720 453 is "seven hundred twenty four hundred fiftythree"

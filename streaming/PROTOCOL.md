@@ -73,6 +73,19 @@ the post about it gets a correction at the top.
 - Recorded role-play calls, ten speakers. One day, one computer, one network. The times hold for this setup only.
 - The file outputs are from 16 and 17 December 2026. A provider may have changed a model since.
 
+## Change on 27 December 2026, before any request
+
+I have no Soniox account to run with, so the first run is Deepgram only: nova and flux. What that means:
+
+- **Question 1 is not answered.** Whether the rule for Soniox and Deepgram holds in streaming stays open, and no result
+  of this run may be written as if it did. Its limits above stay as they are for a later run with Soniox.
+- **Question 2, the cuts, is now the main one**, with the limit above: 17 or more of the 162 turns is a problem.
+- **Question 3, for nova:** streaming costs accuracy if the file has at least 8 more turns right (5% of 162) than streaming,
+  net. Flux is set against the same file output, but it is another model, so its difference is not a cost of streaming.
+- **Question 4** is reported for each system alone.
+- **Added: nova with flux as a pair**, on both transcripts, as counts without a verdict. Both come from one provider and
+  may share errors, so this says nothing about two providers.
+
 ## Trial
 
 Ten turns without a long number per arm, drawn with seed 0, to see that messages, ends and times are stored. They are sent

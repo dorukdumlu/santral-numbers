@@ -1,5 +1,8 @@
 # santral-numbers
 
+Write-ups: [when two recognizers agree](https://dorukdumlu.com/blog/long-numbers-agreement/) · [the same words, two numbers](https://dorukdumlu.com/blog/same-words-two-numbers/) ·
+[count the digits before you answer](https://dorukdumlu.com/blog/count-the-digits/)
+
 How often do speech recognizers get a whole number right on Turkish phone calls, and what does it say when two of them
 agree? Scored on the published outputs of eight systems. Only `streaming/` runs a recognizer.
 
@@ -50,3 +53,7 @@ text normalizer come from their [code repository](https://github.com/ThinkVoiceA
 copied here. `out/agreement.txt`, `out/two_readings.txt`, `out/pauses.txt`, `out/parsers.txt`, `out/readings.txt` and the
 files in `llm/` quote a few transcript lines from the dataset. The callers followed role cards, so
 the numbers in it are invented.
+
+## License
+
+MIT for the code. The quoted transcript lines stay CC BY 4.0, from ThinkVoice-Santral.

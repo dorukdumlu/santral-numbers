@@ -1,0 +1,26 @@
+1341 turns after joining, 165 with a long number, 201 end on a number word
+Not joined, 0.5 s for everyone: 4 split numbers in 162 turns
+
+The same wait for everyone
+    wait    split numbers   ends before the last word, all turns
+    0.30 s   13 of 165       332 of 1341
+    0.40 s   11 of 165       300 of 1341
+    0.50 s    7 of 165       240 of 1341
+    0.60 s    6 of 165       194 of 1341
+    0.75 s    4 of 165       145 of 1341
+    1.00 s    1 of 165        81 of 1341
+    1.25 s    0 of 165        54 of 1341
+    1.50 s    0 of 165        43 of 1341
+    2.00 s    0 of 165        19 of 1341
+
+0.5 s, longer after a number word (all calls, for reading only)
+    0.75 s    4 of 165       233 of 1341      average wait 0.537 s
+    1.00 s    1 of 165       228 of 1341      average wait 0.575 s
+    1.25 s    0 of 165       227 of 1341      average wait 0.612 s
+    1.50 s    0 of 165       226 of 1341      average wait 0.650 s
+    2.00 s    0 of 165       222 of 1341      average wait 0.725 s
+
+Test: V chosen on one half of the calls, counted on the other
+    V 1.0 s, average wait 0.574 s: 1 split of 86, with 0.574 s for everyone 2
+    V 1.0 s, average wait 0.576 s: 0 split of 79, with 0.576 s for everyone 4
+    together: rule 1, fixed 6 of 165; difference -5 [-10 to -1]  WORKS

@@ -48,3 +48,36 @@ Also reported: the fixed waits from 0.3 to 2.0 s, how many turns get the long wa
   long waits look better than they are.
 - Ten speakers in both halves. The numbers are read from a role card, not from memory.
 - The simulation knows the final words. Live, the last word may arrive late. A live run has to confirm this.
+
+## Results of the simulation
+
+Full output: [wait.txt](wait.txt). 1,341 turns after joining, 165 with a long number.
+
+| | Split numbers, of 165 | Average wait |
+|---|---|---|
+| 0.5 s for everyone | 7 | 0.50 s |
+| 1.0 s for everyone | 1 | 1.00 s |
+| 0.5 s, 1.0 s after a number word | 1 | 0.575 s |
+| 0.575 s for everyone | 6 | 0.575 s |
+
+**Works, by the rule above:** V = 1.0 s on both halves, 1 split against 6, difference -5 [-10 to -1].
+
+**But the simulation misses about half of the splits.** On turns that are not joined it finds 4 at 0.5 s, and the live run
+had 9 in the same 162 turns. Nova stretches the end of a word over the pause after it, so the gaps come out too short. All
+9 live splits came after a number word, which is what the rule needs, but how many of them 1.0 s saves is open. The
+simulation is not enough to recommend the rule.
+
+## Live
+
+Written before any request of this run.
+
+The 165 joined turns with a long number, 16 minutes, are sent to nova three times: with a silence of 0.5, 0.575 and
+1.0 s. The time between two joined segments is sent as digital silence. `utterance_end_ms` is 1000, and 1500 in the last
+arm. Everything is done twice, because streams differ from run to run. At most 24 streams at once, so that my uplink
+keeps up.
+
+**The rule is applied to the 0.5 s stream, the way an agent would do it:** when a turn ends on a number word, hold the
+answer for another 0.5 s. If nova reports speech (`SpeechStarted`) or new words in that time, the turn goes on.
+
+The test is the one above: split numbers with the rule against 0.575 s for everyone, both rounds together, with the same
+words for the result. V stays at 1.0 s. The average wait is not measured again, it depends only on how turns end.

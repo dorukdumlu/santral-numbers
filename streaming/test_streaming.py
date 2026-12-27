@@ -27,7 +27,7 @@ def fake(arm, script):
     def flux(kind, text):
         return dict(type='TurnInfo', event='EndOfTurn' if kind == 'end' else 'Update', transcript=text)
 
-    make = dict(soniox=soniox, nova=nova, nova16=nova, flux=flux, flux16=flux)[arm]
+    make = soniox if arm == 'soniox' else nova if arm.startswith('nova') else flux
 
     async def serve(ws):
         serve.auth.append(ws.request.headers['Authorization'])

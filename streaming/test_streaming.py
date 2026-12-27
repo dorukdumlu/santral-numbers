@@ -27,7 +27,7 @@ def fake(arm, script):
     def flux(kind, text):
         return dict(type='TurnInfo', event='EndOfTurn' if kind == 'end' else 'Update', transcript=text)
 
-    make = dict(soniox=soniox, nova=nova, flux=flux, flux16=flux)[arm]
+    make = dict(soniox=soniox, nova=nova, nova16=nova, flux=flux, flux16=flux)[arm]
 
     async def serve(ws):
         serve.auth.append(ws.request.headers['Authorization'])
@@ -151,9 +151,11 @@ def test_a_bad_key_stops_the_run(tmp_path, monkeypatch):
 def test_flux16_audio_and_address():
     import numpy as np
     x = (8000 * np.sin(2 * np.pi * 440 * np.arange(8000) / 8000)).astype('<i2')
-    y = np.frombuffer(client.twice(x.tobytes()), '<i2')
+    y = np.frombuffer(client.convert(x.tobytes(), 8000, 16000), '<i2')
     assert len(y) == 16000 and np.abs(y[::2][100:-100] - x[100:-100]).max() < 80
     assert 'sample_rate=16000' in client.Flux16.url and 'sample_rate=8000' in client.Flux.url
+    assert 'sample_rate=16000' in client.Nova16.url and 'sample_rate=8000' in client.Nova.url
+    assert len(client.convert(y.tobytes(), 16000, 8000)) == len(x) * 2 and client.convert(b'ab', 8000, 8000) == b'ab'
 
 
 def test_a_connection_that_hangs_is_opened_again(monkeypatch):

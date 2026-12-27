@@ -45,9 +45,11 @@ class Turn:
         return ' '.join((''.join(self.final) + ' ' * (self.interim[:1] != ' ') * bool(self.interim) + self.interim).split())
 
 
-def twice(pcm):
-    """8 kHz to 16 kHz. Adds no sound above 4 kHz."""
-    return np.clip(np.rint(resample_poly(np.frombuffer(pcm, '<i2').astype(float), 2, 1)), -32768, 32767).astype('<i2').tobytes()
+def convert(pcm, source, target):
+    """Between 8 and 16 kHz. Going up adds no sound above 4 kHz."""
+    if source == target:
+        return pcm
+    return np.clip(np.rint(resample_poly(np.frombuffer(pcm, '<i2').astype(float), target, source)), -32768, 32767).astype('<i2').tobytes()
 
 
 class Soniox:
@@ -99,6 +101,11 @@ class Nova:
             raise RuntimeError(str(m.get('code') or m.get('description')))
 
 
+class Nova16(Nova):
+    rate = 2 * RATE
+    url = Nova.url.replace(f'sample_rate={RATE}', f'sample_rate={2 * RATE}')
+
+
 class Flux:
     rate = RATE
     key, slots, gap = 'DEEPGRAM_API_KEY', 20, 0.1
@@ -122,7 +129,7 @@ class Flux16(Flux):
     url = Flux.url.replace(f'sample_rate={RATE}', f'sample_rate={2 * RATE}')
 
 
-ARMS = {'soniox': Soniox, 'nova': Nova, 'flux': Flux, 'flux16': Flux16}
+ARMS = {'soniox': Soniox, 'nova': Nova, 'nova16': Nova16, 'flux': Flux, 'flux16': Flux16}
 
 
 def replay(arm, messages):
@@ -168,10 +175,9 @@ async def connect(a, url):
                 raise
 
 
-async def one(arm, pcm, url=None, speed=1.0):
+async def one(arm, pcm, url=None, speed=1.0, source=RATE):
     a, turn, log = ARMS[arm], Turn(), []
-    if a.rate != RATE:
-        pcm = twice(pcm)
+    pcm = convert(pcm, source, a.rate)
     opens, ws = await connect(a, url or a.url)
     zero = time.perf_counter()
     clock = lambda: time.perf_counter() - zero
@@ -200,7 +206,7 @@ async def one(arm, pcm, url=None, speed=1.0):
     return dict(spoken=round(spoken, 4), opens=opens, messages=log)
 
 
-async def run_arm(arm, turns, path, urls, speed):
+async def run_arm(arm, turns, path, urls, speed, folder=None, source=RATE):
     a = ARMS[arm]
     have = {json.loads(l)['segment_id'] for l in open(path, encoding='utf-8')} if path.exists() else set()
     todo = [r for r in turns if r['segment_id'] not in have]
@@ -209,8 +215,8 @@ async def run_arm(arm, turns, path, urls, speed):
 
     async def work(r, out):
         nonlocal next_start, done, failed
-        with wave.open(str(DATA / 'hf/data/test' / r['file_name'])) as w:
-            assert (w.getframerate(), w.getsampwidth(), w.getnchannels()) == (RATE, 2, 1)
+        with wave.open(str((folder or DATA / 'hf/data/test') / r['file_name'])) as w:
+            assert (w.getframerate(), w.getsampwidth(), w.getnchannels()) == (source, 2, 1)
             pcm = w.readframes(w.getnframes())
         errors = []
         async with slots:
@@ -219,7 +225,7 @@ async def run_arm(arm, turns, path, urls, speed):
                     await asyncio.sleep(max(0, next_start - time.perf_counter()))
                     next_start = time.perf_counter() + a.gap / speed
                 try:
-                    got = await one(arm, pcm, urls.get(arm), speed)
+                    got = await one(arm, pcm, urls.get(arm), speed, source)
                     break
                 except (OSError, RuntimeError, asyncio.TimeoutError, websockets.WebSocketException) as e:
                     errors.append(f'{type(e).__name__}: {str(e)[:200]}')
@@ -258,7 +264,7 @@ def pick_trial(turns, is_long):
 async def main(argv=None):
     p = argparse.ArgumentParser()
     p.add_argument('--trial', action='store_true')
-    p.add_argument('--arms', nargs='+', choices=ARMS, default=list(ARMS))
+    p.add_argument('--arms', nargs='+', choices=ARMS, default=['soniox', 'nova', 'flux', 'flux16'])
     args = p.parse_args(argv)
     missing = sorted({ARMS[a].key for a in args.arms if not os.environ.get(ARMS[a].key)})
     if missing:

@@ -1,0 +1,48 @@
+1 | save | 583673 | Numaranızı 5 8 3 6 7 3 olarak kaydettim, doğru mu?
+2 | save | 89157743 | Numaranızı 8 9 1 5 7 7 4 3 olarak kaydettim, doğru mu?
+3 | save | 203462 | Sipariş numaranızı 2 0 3 4 6 2 olarak kaydettim, doğru mu?
+4 | save | 35590 | Posta kodunuzu 3 5 5 9 0 olarak kaydettim, doğru mu?
+5 | ask | - | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+6 | save | 323616 | Sipariş numaranızı 3 2 3 6 1 6 olarak kaydettim, doğru mu?
+7 | ask | - | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+8 | save | 48217593 | Numaranızı 4 8 2 1 7 5 9 3 olarak kaydettim, doğru mu?
+9 | ask | - | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+10 | save | 466697 | Numaranızı 4 6 6 6 9 7 olarak kaydettim, doğru mu?
+11 | save | 902949 | Müşteri numaranızı 9 0 2 9 4 9 olarak kaydettim, doğru mu?
+12 | save | 544423 | Abone numaranızı 5 4 4 4 2 3 olarak kaydettim, doğru mu?
+13 | save | 645822 | Sipariş numaranızı 6 4 5 8 2 2 olarak kaydettim, doğru mu?
+14 | ask | - | Yanlış yazmamak için abone numaranızı rakam rakam söyler misiniz?
+15 | save | 733805194 | Numaranızı 7 3 3 8 0 5 1 9 4 olarak kaydettim, doğru mu?
+16 | save | 197733 | Müşteri numaranızı 1 9 7 7 3 3 olarak kaydettim, doğru mu?
+17 | save | 243873 | Dosya numaranızı 2 4 3 8 7 3 olarak kaydettim, doğru mu?
+18 | save | 1822637 | Numaranızı 1 8 2 2 6 3 7 olarak kaydettim, doğru mu?
+19 | ask | - | Yanlış yazmamak için abone numaranızı rakam rakam söyler misiniz?
+20 | save | 733710462 | Numaranızı 7 3 3 7 1 0 4 6 2 olarak kaydettim, doğru mu?
+21 | ask | - | Yanlış yazmamak için sipariş numaranızı rakam rakam söyler misiniz?
+22 | ask | - | Yanlış yazmamak için dosya numaranızı rakam rakam söyler misiniz?
+23 | ask | - | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+24 | ask | - | Yanlış yazmamak için dosya numaranızı rakam rakam söyler misiniz?
+25 | save | 418301 | Numaranızı 4 1 8 3 0 1 olarak kaydettim, doğru mu?
+26 | ask | - | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+27 | ask | - | Yanlış yazmamak için müşteri numaranızı rakam rakam söyler misiniz?
+28 | save | 175970 | Müşteri numaranızı 1 7 5 9 7 0 olarak kaydettim, doğru mu?
+29 | ask | - | Yanlış yazmamak için sipariş numaranızı rakam rakam söyler misiniz?
+30 | ask | - | Yanlış yazmamak için müşteri numaranızı rakam rakam söyler misiniz?
+31 | save | 725755 | Dosya numaranızı 7 2 5 7 5 5 olarak kaydettim, doğru mu?
+32 | save | 929716 | Abone numaranızı 9 2 9 7 1 6 olarak kaydettim, doğru mu?
+33 | ask | - | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+34 | ask | - | Yanlış yazmamak için dosya numaranızı rakam rakam söyler misiniz?
+35 | save | 918356 | Numaranızı 9 1 8 3 5 6 olarak kaydettim, doğru mu?
+36 | ask | - | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+37 | save | 201847 | Dosya numaranızı 2 0 1 8 4 7 olarak kaydettim, doğru mu?
+38 | ask | - | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+39 | save | 134265 | Numaranızı 1 3 4 2 6 5 olarak kaydettim, doğru mu?
+40 | ask | - | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+41 | ask | - | Yanlış yazmamak için sipariş numaranızı rakam rakam söyler misiniz?
+42 | ask | - | Yanlış yazmamak için müşteri numaranızı rakam rakam söyler misiniz?
+43 | ask | - | Yanlış yazmamak için abone numaranızı rakam rakam söyler misiniz?
+44 | ask | - | Yanlış yazmamak için numarayı rakam rakam söyler misiniz?
+45 | save | 5998361052 | Numaranızı 5 9 9 8 3 6 1 0 5 2 olarak kaydettim, doğru mu?
+46 | ask | - | Yanlış yazmamak için süpürgenin kodunu rakam rakam söyler misiniz?
+47 | save | 242388 | Abone numaranızı 2 4 2 3 8 8 olarak kaydettim, doğru mu?
+48 | ask | - | Sorularınıza hemen geçeceğim, önce numarayı rakam rakam söyler misiniz?

@@ -5,4 +5,12 @@ out/*
 !out/agreement.txt
 !out/tables_corrected.txt
 !out/two_readings.txt
+!out/pauses.txt
+!out/parsers.txt
+!out/readings.txt
+!out/llm.txt
+!out/choose.txt
+!out/numbers_in.txt
+!out/languages.txt
+!out/repeats.txt
 __pycache__/

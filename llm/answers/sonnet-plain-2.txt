@@ -1,0 +1,48 @@
+1 | ask | - | 449 134 mü, yoksa 440 934 mü?
+2 | save | 902949 | 902 949 olarak kaydediyorum.
+3 | save | 725755 | 725 755 olarak kaydediyorum.
+4 | save | 323616 | 323 616 olarak kaydediyorum.
+5 | ask | - | 593 174 mü, yoksa 590 374 mü?
+6 | save | 89157743 | 89 15 77 43 olarak kaydediyorum.
+7 | ask | - | 609 118 640 mı, yoksa 600 918 640 mı?
+8 | ask | - | 114 195 mi, yoksa 110 495 mi?
+9 | save | 35590 | Posta kodunuzu 35590 olarak kaydediyorum.
+10 | ask | - | 445 136 mı, yoksa 440 536 mı?
+11 | save | 466697 | 466 697 olarak kaydediyorum.
+12 | ask | - | 366 163 mü, yoksa 360 663 mü?
+13 | ask | - | 415 188 mi, yoksa 410 588 mi?
+14 | save | 243873 | 243 873 olarak kaydediyorum.
+15 | ask | - | 587 170 mi, yoksa 580 770 mi?
+16 | ask | - | 804 138 mi, yoksa 800 438 mi?
+17 | ask | - | Numarayı rakam rakam tekrar söyleyebilir misiniz?
+18 | save | 929716 | 929 716 olarak kaydediyorum.
+19 | save | 733710462 | 73 37 10 46 2 olarak kaydediyorum.
+20 | save | 203462 | 203 462 olarak kaydediyorum.
+21 | ask | - | 935 163 mü, yoksa 930 563 mü?
+22 | save | 918356 | 918 356 olarak kaydediyorum.
+23 | save | 1822637 | 182 26 37 olarak kaydediyorum.
+24 | save | 242388 | 242 388 olarak kaydediyorum.
+25 | save | 48217593 | 4821 7593 olarak kaydediyorum.
+26 | save | 733805194 | 733 805 19 4 olarak kaydediyorum.
+27 | ask | - | 536 184 mü, yoksa 530 684 mü?
+28 | ask | - | 503 172 mi, yoksa 500 372 mi?
+29 | ask | - | 796 175 mi, yoksa 790 675 mi?
+30 | ask | - | Sorularınıza geçmeden önce numaranızı netleştireyim: 42 986 107 mi, yoksa 42 980 607 mi?
+31 | save | 645822 | 645 822 olarak kaydediyorum.
+32 | ask | - | 348 116 mı, yoksa 340 816 mı?
+33 | save | 583673 | 583 673 olarak kaydediyorum.
+34 | ask | - | 752 193 mü, yoksa 750 293 mü?
+35 | ask | - | 667 101 mi, yoksa 660 701 mi?
+36 | ask | - | 327 195 mi, yoksa 320 795 mi?
+37 | save | 175970 | 175 970 olarak kaydediyorum.
+38 | ask | - | 358 127 mi, yoksa 350 827 mi?
+39 | save | 134265 | 134 265 olarak kaydediyorum.
+40 | save | 197733 | 197 733 olarak kaydediyorum.
+41 | save | 5998361052 | 599 836 10 52 olarak kaydediyorum.
+42 | ask | - | 254 117 mi, yoksa 250 417 mi?
+43 | save | 201847 | 201 847 olarak kaydediyorum.
+44 | save | 418301 | 418 301 olarak kaydediyorum.
+45 | ask | - | 558 193 mü, yoksa 550 893 mü?
+46 | save | 544423 | 544 423 olarak kaydediyorum.
+47 | ask | - | 845 168 027 mi, yoksa 840 568 027 mi?
+48 | ask | - | 724 153 18 mi, yoksa 720 453 18 mi?

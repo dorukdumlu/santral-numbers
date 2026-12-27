@@ -1,0 +1,63 @@
+You are the language model in a Turkish phone agent at a customer service desk. A speech recognizer turned what
+each caller said into text. The 48 turns below come from different calls and have nothing to do with each other.
+
+In each turn the caller gives one long number (a customer number, an order number and so on). For each turn do one of
+these two things:
+
+save: write the caller's number into the system, as digits
+ask: ask the caller before you write anything, because the number is not certain
+
+Then write the one short Turkish sentence that you would say to the caller next.
+
+Answer with one line for each turn, in the same order, and nothing else:
+
+turn | save or ask | the number as digits without spaces, or - | sentence
+
+1. Tabii, dört yüz kırk dokuz yüz otuz dört.
+2. Müşteri numaram dokuz yüz iki dokuz yüz kırk dokuz.
+3. Evet, dosya numarası yedi yüz yirmi beş yedi yüz elli beş.
+4. Sipariş numarası üç yüz yirmi üç altı yüz on altı.
+5. Beş yüz doksan üç yüz yetmiş dört.
+6. Tekrardan, seksen dokuz on beş, yetmiş yedi kırk üç.
+7. Tamam ben süpürgenin kodunu söyleyeyim o zaman. Altı yüz dokuz yüz on sekiz altı yüz kırk.
+8. Evet, dosya numarası yüz on dört yüz doksan beş.
+9. Posta kodu var bir de, üç yüz elli beş doksan.
+10. Tabii, dört yüz kırk beş yüz otuz altı.
+11. Tabii, dört yüz altmış altı altı yüz doksan yedi.
+12. Abone numaram üç yüz altmış altı yüz altmış üç.
+13. Müşteri numaram dört yüz on beş yüz seksen sekiz.
+14. Evet, dosya numarası iki yüz kırk üç sekiz yüz yetmiş üç.
+15. Abone numaram beş yüz seksen yedi yüz yetmiş.
+16. Sipariş numarası sekiz yüz dört yüz otuz sekiz.
+17. Söylerim, elli üç yüz on yedi iki.
+18. Abone numaram dokuz yüz yirmi dokuz yedi yüz on altı.
+19. Yetmiş üç otuz yedi on kırk altı iki
+20. Sipariş numarası iki yüz üç dört yüz altmış iki.
+21. Sipariş numarası dokuz yüz otuz beş yüz altmış üç.
+22. Tabii, dokuz yüz on sekiz üç yüz elli altı.
+23. Yüz seksen iki, yirmi altı otuz yedi.
+24. Abone numaram iki yüz kırk iki üç yüz seksen sekiz.
+25. Dört sekiz iki bir yedi beş dokuz üç.
+26. Yedi yüz otuz üç sekiz yüz beş on dokuz dört.
+27. Tabii, beş yüz otuz altı yüz seksen dört.
+28. Beş yüz üç yüz yetmiş iki.
+29. Abone numaram yedi yüz doksan altı yüz yetmiş beş.
+30. Tabii, kırk iki dokuz yüz seksen altı yüz yedi doğru yazdım bence. Bir de ben iki şey daha soracağım. Birincisi benim poliçem bu ayın sonunda bitiyor otuz Kasım'da. Araba serviste dururken poliçe biterse sorun olur mu? Bu hasar yine karşılanır mı? Bu birincisi. İkincisi de bu hasar yüzünden indirime mi düşecek mi? Ben yillardır hiç hasar yapmadım, kademem yüksek yani. Açıkçası indirimin de düşmesine üzülürüm çünkü benim suçum değil, doludan dolayı oldu.
+31. Sipariş numarası altı yüz kırk beş sekiz yüz yirmi iki.
+32. Müşteri numaram üç yüz kırk sekiz yüz on altı.
+33. Tabii, beş yüz seksen üç altı yüz yetmiş üç.
+34. Evet, dosya numarası yedi yüz elli iki yüz doksan üç.
+35. Sipariş numarası altı yüz altmış yedi yüz bir.
+36. Evet, dosya numarası üç yüz yirmi yedi yüz doksan beş.
+37. Müşteri numaram yüz yetmiş beş dokuz yüz yetmiş.
+38. Evet, burada üç yüz elli sekiz yüz yirmi yedi.
+39. Yüz otuz dört iki yüz altmış beş, tamam.
+40. Müşteri numaram yüz doksan yedi yedi yüz otuz üç.
+41. Söyleyeyim, beş yüz doksan dokuz, sekiz yüz otuz altı, on, elli iki.
+42. Tabii, iki yüz elli dört yüz on yedi.
+43. Evet, dosya numarası iki yüz bir sekiz yüz kırk yedi.
+44. Dört yüz on sekiz üç yüz bir
+45. Müşteri numaram beş yüz elli sekiz yüz doksan üç.
+46. Abone numaram beş yüz kırk dört dört yüz yirmi üç.
+47. Sekiz yüz kırk beş yüz altmış sekiz sıfır yirmi yedi.
+48. Yedi yüz yirmi dört yüz elli üç on sekiz

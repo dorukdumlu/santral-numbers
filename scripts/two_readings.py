@@ -8,6 +8,8 @@ import score
 
 score.STRICT = False
 SPOT = re.compile(rf'\b({score.TENS}|yüz)(\W+)(?=(?:{score.UNIT})\s+yüz\b)', re.I)       # the unit fits both sides
+PRICE = 'AJ_eYDCXYaZLE4p_U010'                      # "bir iki yüz, üç yüz liralık": two or three hundred lira. The scoring rule joins it, but it is no long number
+bare = lambda text: re.sub(r'\s+', ' ', re.sub(r'[,.;:?!]', ' ', text))     # the words alone. Until 24 December 2026 a comma after the unit ("sekiz, yüz") hid a turn
 long = lambda x: tuple(n for n in x if len(n) >= score.LONG)
 
 
@@ -38,9 +40,9 @@ def main():
     with ProcessPoolExecutor(6) as pool:
         got = dict(zip(hyps, pool.map(one, [(R, [h.get(i, '') for i in ids]) for h in hyps.values()])))
 
-    spots = [k for k in turns if SPOT.search(raw[ids[k]])]
-    plain = {k: long(score.runs(re.sub(r'[,.;]', '', raw[ids[k]]))) for k in spots}
-    print(f'{len(spots)} of {len(turns)} turns with a long number have words that fit two numbers. In {sum(plain[k] != true[k] for k in spots)} the longest number is the wrong one.')
+    spots = [k for k in turns if SPOT.search(bare(raw[ids[k]])) and ids[k] != PRICE]
+    plain = {k: long(score.runs(bare(raw[ids[k]]))) for k in spots}
+    print(f'{len(spots)} of {len(turns) - 1} turns with a long number, from {len({ids[k][:15] for k in spots})} calls, have words that fit two numbers when punctuation is ignored. In {sum(plain[k] != true[k] for k in spots)} the longest number is the wrong one. {PRICE}, a price range, is left out.')
     for k in spots:
         why = score.REFS[ids[k]][2] if ids[k] in score.REFS else 'comma in the transcript' if plain[k] != true[k] else 'the longest number'
         digits = [s for s in published if got[s][k][0] and not re.search(r'\byüz\b', hyps[s].get(ids[k], ''), re.I)]

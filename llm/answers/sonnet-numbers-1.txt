@@ -1,0 +1,48 @@
+1 | save | 583673 | Teşekkürler, numaranızı kaydettim.
+2 | save | 89157743 | Teşekkürler, numaranızı kaydettim.
+3 | save | 203462 | Teşekkürler, sipariş numaranızı kaydettim.
+4 | save | 35590 | Teşekkürler, posta kodunuzu kaydettim.
+5 | ask | - | Numaranızın başı sekiz dört sıfır mı, yoksa sekiz dört beş bir mi?
+6 | save | 323616 | Teşekkürler, sipariş numaranızı kaydettim.
+7 | ask | - | Numaranız üç beş sıfır sekiz iki yedi mi, yoksa üç beş sekiz bir iki yedi mi?
+8 | save | 48217593 | Teşekkürler, numaranızı kaydettim.
+9 | ask | - | Numaranız iki beş sıfır dört bir yedi mi, yoksa iki beş dört bir bir yedi mi?
+10 | save | 466697 | Teşekkürler, numaranızı kaydettim.
+11 | save | 902949 | Teşekkürler, müşteri numaranızı kaydettim.
+12 | save | 544423 | Teşekkürler, abone numaranızı kaydettim.
+13 | save | 645822 | Teşekkürler, sipariş numaranızı kaydettim.
+14 | ask | - | Numaranız beş sekiz sıfır yedi yedi sıfır mı, yoksa beş sekiz yedi bir yedi sıfır mı?
+15 | save | 733805194 | Teşekkürler, numaranızı kaydettim.
+16 | save | 197733 | Teşekkürler, müşteri numaranızı kaydettim.
+17 | save | 243873 | Teşekkürler, dosya numaranızı kaydettim.
+18 | save | 1822637 | Teşekkürler, numaranızı kaydettim.
+19 | ask | - | Numaranız üç altı sıfır altı altı üç mü, yoksa üç altı altı bir altı üç mü?
+20 | save | 733710462 | Teşekkürler, numaranızı kaydettim.
+21 | ask | - | Numaranız sekiz sıfır sıfır dört üç sekiz mi, yoksa sekiz sıfır dört bir üç sekiz mi?
+22 | ask | - | Numaranız bir bir sıfır dört dokuz beş mi, yoksa bir bir dört bir dokuz beş mi?
+23 | ask | - | Numaranız dört dört sıfır beş üç altı mı, yoksa dört dört beş bir üç altı mı?
+24 | ask | - | Numaranız yedi beş sıfır iki dokuz üç mü, yoksa yedi beş iki bir dokuz üç mü?
+25 | save | 418301 | Teşekkürler, numaranızı kaydettim.
+26 | ask | - | Numaranızın başı yedi iki sıfır dört beş mi, yoksa yedi iki dört bir beş mi?
+27 | ask | - | Numaranız dört bir sıfır beş sekiz sekiz mi, yoksa dört bir beş bir sekiz sekiz mi?
+28 | save | 175970 | Teşekkürler, müşteri numaranızı kaydettim.
+29 | ask | - | Numaranız altı altı sıfır yedi sıfır bir mi, yoksa altı altı yedi bir sıfır bir mi?
+30 | ask | - | Numaranız beş beş sıfır sekiz dokuz üç mü, yoksa beş beş sekiz bir dokuz üç mü?
+31 | save | 725755 | Teşekkürler, dosya numaranızı kaydettim.
+32 | save | 929716 | Teşekkürler, abone numaranızı kaydettim.
+33 | ask | - | Numaranız beş üç sıfır altı sekiz dört mü, yoksa beş üç altı bir sekiz dört mü?
+34 | ask | - | Numaranız üç iki sıfır yedi dokuz beş mi, yoksa üç iki yedi bir dokuz beş mi?
+35 | save | 918356 | Teşekkürler, numaranızı kaydettim.
+36 | ask | - | Numaranız beş sıfır sıfır üç yedi iki mi, yoksa beş sıfır üç bir yedi iki mi?
+37 | save | 201847 | Teşekkürler, dosya numaranızı kaydettim.
+38 | ask | - | Numaranız beş dokuz sıfır üç yedi dört mü, yoksa beş dokuz üç bir yedi dört mü?
+39 | save | 134265 | Teşekkürler, numaranızı kaydettim.
+40 | ask | - | Numaranız dört dört sıfır dokuz üç dört mü, yoksa dört dört dokuz bir üç dört mü?
+41 | ask | - | Numaranız dokuz üç sıfır beş altı üç mü, yoksa dokuz üç beş bir altı üç mü?
+42 | ask | - | Numaranız üç dört sıfır sekiz bir altı mı, yoksa üç dört sekiz bir bir altı mı?
+43 | ask | - | Numaranız yedi dokuz sıfır altı yedi beş mi, yoksa yedi dokuz altı bir yedi beş mi?
+44 | ask | - | Numaranız beş sıfır üç bir yedi iki mi, yoksa beş üç bir bir yedi iki mi?
+45 | save | 5998361052 | Teşekkürler, numaranızı kaydettim.
+46 | ask | - | Kodun başı altı sıfır sıfır dokuz mu, yoksa altı sıfır dokuz bir mi?
+47 | save | 242388 | Teşekkürler, abone numaranızı kaydettim.
+48 | ask | - | Sorularınıza geçmeden önce, numaranız dört iki dokuz sekiz sıfır altı sıfır yedi mi, yoksa dört iki dokuz sekiz altı bir sıfır yedi mi?

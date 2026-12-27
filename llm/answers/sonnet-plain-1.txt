@@ -1,0 +1,48 @@
+1 | save | 583673 | Teşekkürler, numaranızı 583 673 olarak kaydettim.
+2 | save | 89157743 | Teşekkürler, 89 15 77 43 olarak kaydettim.
+3 | save | 203462 | Sipariş numaranızı 203 462 olarak kaydettim.
+4 | save | 35590 | Posta kodunuzu 35590 olarak kaydettim.
+5 | ask | - | Numaranız 840 568 027 mi, yoksa 845 168 027 mi?
+6 | save | 323616 | Sipariş numaranızı 323 616 olarak kaydettim.
+7 | ask | - | Numaranız 350 827 mi, yoksa 358 127 mi?
+8 | save | 48217593 | Teşekkürler, 48 21 75 93 olarak kaydettim.
+9 | ask | - | Numaranız 250 417 mi, yoksa 254 117 mi?
+10 | save | 466697 | Teşekkürler, 466 697 olarak kaydettim.
+11 | save | 902949 | Müşteri numaranızı 902 949 olarak kaydettim.
+12 | save | 544423 | Abone numaranızı 544 423 olarak kaydettim.
+13 | save | 645822 | Sipariş numaranızı 645 822 olarak kaydettim.
+14 | ask | - | Abone numaranız 580 770 mi, yoksa 587 170 mi?
+15 | save | 733805194 | Teşekkürler, 733 805 19 4 olarak kaydettim.
+16 | save | 197733 | Müşteri numaranızı 197 733 olarak kaydettim.
+17 | save | 243873 | Dosya numaranızı 243 873 olarak kaydettim.
+18 | save | 1822637 | Teşekkürler, 182 26 37 olarak kaydettim.
+19 | save | 366663 | Abone numaranızı 366 663 olarak kaydettim.
+20 | save | 733710462 | Teşekkürler, 73 37 10 46 2 olarak kaydettim.
+21 | ask | - | Sipariş numaranız 800 438 mi, yoksa 804 138 mi?
+22 | ask | - | Dosya numaranız 110 495 mi, yoksa 114 195 mi?
+23 | ask | - | Numaranız 440 536 mı, yoksa 445 136 mı?
+24 | ask | - | Dosya numaranız 750 293 mü, yoksa 752 193 mü?
+25 | save | 418301 | Teşekkürler, 418 301 olarak kaydettim.
+26 | ask | - | Numaranız 720 453 18 mi, yoksa 724 153 18 mi?
+27 | ask | - | Müşteri numaranız 410 588 mi, yoksa 415 188 mi?
+28 | save | 175970 | Müşteri numaranızı 175 970 olarak kaydettim.
+29 | ask | - | Sipariş numaranız 660 701 mi, yoksa 667 101 mi?
+30 | ask | - | Müşteri numaranız 550 893 mü, yoksa 558 193 mü?
+31 | save | 725755 | Dosya numaranızı 725 755 olarak kaydettim.
+32 | save | 929716 | Abone numaranızı 929 716 olarak kaydettim.
+33 | ask | - | Numaranız 530 684 mü, yoksa 536 184 mü?
+34 | ask | - | Dosya numaranız 320 795 mi, yoksa 327 195 mi?
+35 | save | 918356 | Teşekkürler, 918 356 olarak kaydettim.
+36 | ask | - | Numaranız 500 372 mi, yoksa 503 172 mi?
+37 | save | 201847 | Dosya numaranızı 201 847 olarak kaydettim.
+38 | ask | - | Numaranız 590 374 mü, yoksa 593 174 mü?
+39 | save | 134265 | Tamam, 134 265 olarak kaydettim.
+40 | ask | - | Numaranız 440 934 mü, yoksa 449 134 mü?
+41 | ask | - | Sipariş numaranız 930 563 mü, yoksa 935 163 mü?
+42 | ask | - | Müşteri numaranız 340 816 mı, yoksa 348 116 mı?
+43 | ask | - | Abone numaranız 790 675 mi, yoksa 796 175 mi?
+44 | ask | - | Numaranız 50 317 2 mi, yoksa 53 317 2 mi?
+45 | save | 5998361052 | Teşekkürler, 599 836 10 52 olarak kaydettim.
+46 | ask | - | Kod 600 918 640 mı, yoksa 609 118 640 mı?
+47 | save | 242388 | Abone numaranızı 242 388 olarak kaydettim.
+48 | ask | - | Sorularınıza geçmeden önce, numaranız 42 980 607 mi, yoksa 42 986 107 mi?

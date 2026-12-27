@@ -1,0 +1,117 @@
+  yedi yüz yirmi dört yüz elli üç: [['720 453', '724 153']]
+  Yedi yüz yirmi, dört yüz elli üç: [['720 453']]
+  yedi yüz yirmi dört yüz elli üç on sekiz. Doğru mu?: [['720 453 18', '724 153 18']]
+  Numaram yedi yüz yirmi dört yüz elli üç?: [['720 453', '724 153']]
+  Yedi yüz yirmi, eee, dört yüz elli üç: [['720 453', '724 153']]
+  yedi yüz yirmi dört... yüz elli üç: [['720 453', '724 153']]
+  yediyüz yirmidört yüz elliüç: [['720 453', '724 153']]
+  YEDİ YÜZ YİRMİ DÖRT YÜZ ELLİ ÜÇ: [['720 453', '724 153']]
+  üç yüz yirmi beş yüz kırk üç yüz on: [['320 540 310', '320 543 110', '325 140 310', '325 143 110']]
+  sıfır beş yüz otuz iki yüz yirmi üç kırk beş altmış yedi: [['0 530 223 45 67', '0 532 123 45 67']]
+  Numaram yedi yüz yirmi dört yüz elli üçtü.: [['720 453', '724 153']]
+  Sekiz yüz kırk beş, yüz altmış altıydı: [['845 166']]
+  yedi yüz yirmi dört yüz ondur: [['720 410', '724 110']]
+  dört sekiz iki bir yedi beş dokuz üç: [['4 8 2 1 7 5 9 3']]
+  yüz yirmi bin dört yüz elli: []
+  Onu altında bir arayın, üç dakika: []
+  : []
+
+144000 of 810000 numbers of two three-digit groups share their words with exactly one other. numbers() gives both on 60000 random word strings of 738000.
+In 72000 of 72000 pairs only two neighbouring digits differ: the last of the first group (0 or n) and the first of the second (n or 1).
+Read back digit by digit, 144000 of 144000 of these numbers have only one reading, the right digits.
+Three random groups of three, ways to read: {1: 20307, 2: 8766, 4: 927} of 30000
+Mobile numbers, "sıfır", prefix, then a group from 100 to 999: how many of the 900 groups fit two numbers
+  0530: 800, from 200 to 999
+  0531: 0
+  0532: 100, from 100 to 199
+  0533: 100, from 100 to 199
+  0534: 100, from 100 to 199
+  0535: 100, from 100 to 199
+  0536: 100, from 100 to 199
+  0537: 100, from 100 to 199
+  0538: 100, from 100 to 199
+  0539: 100, from 100 to 199
+  0540: 800, from 200 to 999
+  0541: 0
+  0542: 100, from 100 to 199
+  0543: 100, from 100 to 199
+  0544: 100, from 100 to 199
+  0545: 100, from 100 to 199
+  0546: 100, from 100 to 199
+  0547: 100, from 100 to 199
+  0548: 100, from 100 to 199
+  0549: 100, from 100 to 199
+
+Whole turns as Deepgram wrote them
+  AJ_3UpYexymZGnf_U009 ['536 184', '530 684'], read back: beş üç altı, bir sekiz dört
+  AJ_4e83UNgEXCZy_U028 ['503 172', '500 372'], read back: beş sıfır üç, bir yedi iki
+  AJ_RH6FbszRbuKT_U018 ['358 127', '350 827'], read back: üç beş sekiz, bir iki yedi
+  AJ_RSzXJdyPummU_U012 ['358 127', '350 827'], read back: üç beş sekiz, bir iki yedi
+  not right AJ_RSzXJdyPummU_U032 want ['72720'] got [] | Yetmiş iki sıfır
+  AJ_RSzXJdyPummU_U035 ['724 153 18', '720 453 18'], read back: yedi iki dört, bir beş üç, bir sekiz
+  not right AJ_Tj7S4AbcUzq4_U010 want ['418307'] got [] | Kırk bir, seksen iki Anladım.
+  AJ_pYcSxqF7AZ4e_U004 ['609 118 640', '600 918 640'], read back: altı sıfır dokuz, bir bir sekiz, altı dört sıfır
+  AJ_5pGcDkDySbda_U007 ['845 168 0 27', '840 568 0 27'], read back: sekiz dört beş, bir altı sekiz, sıfır, iki yedi
+  not right AJ_SxasfgTMUAZS_U008 want ['8012001'] got [] | Sekiz sıfır bir iki bin bir.
+  AJ_k4ptdqzvvvLM_U011 ['593 174', '590 374'], read back: beş dokuz üç, bir yedi dört
+  left out, a price range: [['1 203 100', '1 200 300']] | Burada kasap var, ismi Fehmi. Fehmi Kasap'a gittim. Fehmi Kasap'ta bir iki yüz üç yüz lira
+  not right AJ_rjY4SeX278FH_U004 want ['926058'] got [['9 2 6 2 40 5 8']] | Dokuz, iki, altı, iki, kırk, beş, sekiz.
+  not right AJ_uzEgKXwwPUTU_U005 want ['284763'] got [] | PyPal ve AliExpress'ten iki bin sekiz yüz kırk yedi altmış üç TL, Steam'den üç yüz doksan dokuz TL harcanmış.
+  not right AJ_uzEgKXwwPUTU_U007 want ['284763'] got [] | Ama sen şu an beni ikna oluyorsun ya. Ben hani sana paramı geri alabilecek miyim diyorum, şey demiyorsun. İki 
+  not right AJ_BvHVvkpnKMJd_U016 want ['05994123807'] got [['0 589 412 38']] | Evet, yeni telefon numaramı da söyleyeyim, sıfır beş yüz seksen dokuz. Dört yüz on iki otuz sekiz sıfırıydı.
+  not right AJ_YG85sPyhxcdh_U007 want ['53904417'] got [['53 90 44 17 8']] | Telefon notlarını yapmıştım, şimdi telefonla konuşuyorum ya, dur bilgisayarla bakayım. Hobilerim elli üç, doks
+  not right AJ_YG85sPyhxcdh_U008 want ['53904417'] got [['53 90 44 17 8']] | Elli üç, doksan, kırk dört, on yedi, sekiz hane.
+  no long number AJ_JxcWwgtGhynE_U012 [[('0', '6', '170')]] | Iki bin otuz dördüncü yerde on altı, ay sıfır altı, yüz yetmiş,
+  not right AJ_JxcWwgtGhynE_U013 want ['06270'] got [] | Posta kodu yanlış oldu. Sıfır altı iki binmiş. Bir de iki bin otuz dördüncü cadde.
+  not right AJ_KpZ5FKMsu5bN_U007 want ['61285930'] got [['6 1 2 8 5 9 3 9']] | Hızlı bana bir kağıda yazmıştı, gözlüğümü diyeyim. Tamam, okuyorum. Altı, bir, iki sekiz, beş dokuz, üç dokuz.
+  not right AJ_ZVqnNsPNP5MQ_U006 want ['17696'] got [['17 6 96 17']] | Doğum tarihim de on yedi altı doksan altı, on yedi Haziran.
+  not right AJ_ZVqnNsPNP5MQ_U007 want ['89157743'] got [] | Bir saniye, seksen sekiz on ve yetmiş yedi kırk üç.
+  not right AJ_ZVqnNsPNP5MQ_U015 want ['5998361052'] got [['596 8 9 6 10 52']] | Yeni numaram beş yüz doksan altı sekiz dokuz altı on elli iki.
+  not right AJ_ZVqnNsPNP5MQ_U016 want ['5998361052'] got [['599 806 10 52']] | Beş yüz doksan dokuz sekiz yüz altı on elli iki
+  not right AJ_a6AXugecLiLt_U009 want ['40712268'] got [['40 71 22 62']] | Kırk, yetmiş bir, yirmi iki, altmış iki.
+  not right AJ_a6AXugecLiLt_U010 want ['40712268'] got [['40 71 22 62']] | Kırk, yetmiş bir, yirmi iki, altmış iki.
+  not right AJ_VuVZ7wCjB7gg_U006 want ['14800'] got [] | Güncel kura göre olan on on dört bin sekiz yüz lirayı ödemek istiyorum.
+  not right AJ_VuVZ7wCjB7gg_U010 want ['14800', '15453'] got [] | Ancak o gün internetteki güncel kura göre benden on dört bin sekiz yüz lira çekmesini beklerken ekstremi kontr
+  not right AJ_VuVZ7wCjB7gg_U020 want ['14800'] got [] | On dört bin sekiz yüz lira ödemem lazım. Siz banka olarak daha yukarıdan yansıtmışsınız.
+  AJ_kEkCjrLHYcFs_U013 ['53 117 2', '50 317 2'], read back: beş üç, bir bir yedi, iki
+  AJ_KxzsSYcU8Vk8_U002 ['358 127', '350 827'], read back: üç beş sekiz, bir iki yedi
+  AJ_PaaBBGMyUXxd_U003 ['609 118 640', '600 918 640'], read back: altı sıfır dokuz, bir bir sekiz, altı dört sıfır
+  not right AJ_TG6ucYXvvsar_U013 want ['283596741'] got [['283 596 741 1']] | İki yüz seksen üç beş yüz doksan altı yedi yüz kırk bir. Bir not aldım.
+  AJ_xDcE3MjMHRda_U012 ['42 986 107', '42 980 607'], read back: dört iki, dokuz sekiz altı, bir sıfır yedi
+  not right AJ_79VjzfTwjKGZ_U014 want ['78346102'] got [['78 34 65 0 2']] | Yetmiş sekiz otuz dört altmış beş sıfır iki
+  no long number AJ_X3txBWu8zSnA_U037 [[('6', '2', '1', '9', '7', '2')]] | En Cit U V P altı iki bir dokuz yedi iki.
+  no long number AJ_X3txBWu8zSnA_U049 [[('601', '1', '9', '7', '2')]] | Altı yüz bir bir dokuz yedi iki
+  not right AJ_ytREpdmd3D2U_U019 want ['92640375'] got [['92 64 0 3']] | Köylü, doksan iki altmış dört sıfır üç.
+  turns with a mobile number 9
+  no long number turns 1597
+  no long number nothing found 1594
+  no long number more than one reading 0
+  no long number old function on the whole turn: more than one 0
+  no long number old function on the whole turn: nothing 1546
+  long number turns 161
+  long number nothing found 10
+  long number more than one reading 12
+  long number old function on the whole turn: more than one 5
+  long number old function on the whole turn: nothing 92
+  long number one reading, right 126
+  long number longest reading is right 135
+  long number a wrong number 13
+  long number a wrong number of the right length 6
+  long number right one among them 12
+  read-back that is right: 1 9
+  long number wrong or nothing 23
+  read-back that is right: 2 3
+
+The same turns as Speechmatics wrote them, mostly in words. I had not looked at these when I wrote the function
+  none is right AJ_Dfs2VVa4tCeb_U014 want ['39481056'] got [['39 104 181 0 56', '39 100 481 0 56', '30 904 181 0 56', '30 900 481 0 56']]
+  none is right AJ_6y7M5G9wXL2W_U010 want ['245550500500'] got [['2 3 4 5 555 105 100', '2 3 4 5 555 100 500', '2 3 4 5 550 505 100', '2 3 4 5 550 500 500']]
+  none is right AJ_6y7M5G9wXL2W_U011 want ['21051051'] got [['215 155', '210 555']]
+  none is right AJ_ZVqnNsPNP5MQ_U016 want ['5998361052'] got [['598 110 52', '590 810 52']]
+  none is right AJ_a6AXugecLiLt_U009 want ['40712268'] got [['75 22 100 68', '75 20 200 68']]
+  none is right AJ_H3uUerqzMaBs_U009 want ['418307'] got [['418 103 107', '418 100 307', '410 803 107', '410 800 307']]
+  none is right AJ_TG6ucYXvvsar_U006 want ['415960'] got [['41 59 160', '41 50 960']]
+  none is right AJ_m32FxfzXxYTM_U013 want ['418207935'] got [['259 135', '250 935']]
+  turns with more than one reading 23
+  the right number is one of them 15
+  the greedy reading is right 12
+  one of the first two is right 15

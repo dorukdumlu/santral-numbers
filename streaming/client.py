@@ -7,7 +7,6 @@ from urllib.parse import urlencode
 
 import numpy as np
 import websockets
-from scipy.signal import resample_poly
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = pathlib.Path(os.environ.get('SANTRAL_DATA', ROOT / 'data'))
@@ -47,6 +46,7 @@ class Turn:
 
 def convert(pcm, source, target):
     """Between 8 and 16 kHz. Going up adds no sound above 4 kHz."""
+    from scipy.signal import resample_poly
     if source == target:
         return pcm
     return np.clip(np.rint(resample_poly(np.frombuffer(pcm, '<i2').astype(float), target, source)), -32768, 32767).astype('<i2').tobytes()

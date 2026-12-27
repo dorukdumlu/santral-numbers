@@ -42,3 +42,6 @@ this is what Smart Turn is made for. If it is much better there, that goes into 
 - The limits of WAIT.md: ten speakers, role play, pauses that the recording agent may have cut.
 - The time between two joined segments and after the last one is digital silence. The model hears 0.2 s of it. As a check
   everything is repeated with quiet noise there.
+- **Smart Turn is not steady where it is unsure.** Found while testing the code, before any result: on 80 questions its answer
+  changed in 7 when the audio began up to 32 ms earlier or later. So everything is repeated with the audio starting 10 and
+  20 ms later. A result that does not survive this is not a result.

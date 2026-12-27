@@ -8,7 +8,7 @@ these phone recordings: 8 kHz, a codec, people who talk freely. This run separat
 **Audio.** The Turkish dev set of [FLEURS](https://huggingface.co/datasets/google/fleurs) (Google, CC-BY 4.0): 338 clips,
 145 sentences, 67 minutes, 16 kHz, people reading Wikipedia sentences. All clips are used.
 
-82 of the 338 clips are nearly silent files: 50 to 60 dB below full scale, the others 18 to 38. Their speech stands as
+82 of the 338 clips are nearly silent files: 50 to 60 dB below full scale, the others 21 to 40. Their speech stands as
 far above the background as in the others (37 dB), so they are clean, only too quiet. They are raised to 26 dB below
 full scale from the original 32-bit audio, or less if the peaks would clip, the same for both models. The other 256 are
 not changed. I saw this when I checked the files and decided it before any request.

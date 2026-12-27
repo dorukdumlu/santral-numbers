@@ -81,3 +81,25 @@ answer for another 0.5 s. If nova reports speech (`SpeechStarted`) or new words 
 
 The test is the one above: split numbers with the rule against 0.575 s for everyone, both rounds together, with the same
 words for the result. V stays at 1.0 s. The average wait is not measured again, it depends only on how turns end.
+
+## Results of the live run
+
+Run on 27 December 2026, 165 turns in each of six streams, none missing. Full output: [wait_live.txt](wait_live.txt).
+
+| Silence that ends the turn | Split numbers, of 165 | Average wait |
+|---|---|---|
+| 0.5 s for everyone | 11 and 11 | 0.50 s |
+| 0.575 s for everyone | 10 and 10 | 0.575 s |
+| 1.0 s for everyone | 0 and 0 | 1.00 s |
+| **0.5 s, 1.0 s after a number word** | **2 and 2** | 0.575 s |
+
+**Works, by the rule above:** 4 splits against 20 over both rounds, difference -16 [-30 to -4].
+
+- What the rule misses: a caller who goes on later than the hold, and new speech that nova reports too late. The second is why
+  it is behind 1.0 s for everyone, which looks only at the silence itself.
+- The two rounds are the same 11 turns, so they show that the result repeats, not that there are 22 cases.
+- In the second round my uplink was slower (median lag 1.7 s against 0.4 s). The counts are the same.
+- The average wait is the simulated one, from how the 1,341 turns end. It was not timed live.
+- After the end of a turn this run sends digital silence. On a real line noise can set off `SpeechStarted` during the
+  hold, and the agent would then wait for words that do not come. An agent needs a time limit there. Not tested.
+- The limits above still hold: short recordings of role play, ten speakers, and pauses that the recording agent may have cut.

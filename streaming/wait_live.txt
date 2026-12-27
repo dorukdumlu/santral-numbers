@@ -1,0 +1,6 @@
+165 turns, 2 rounds. Turns with a split number:
+    0.5 s for everyone                 11 and 11
+    0.575 s for everyone               10 and 10
+    1.0 s for everyone                 0 and 0
+    0.5 s, 1.0 s after a number word   2 and 2
+    rule against 0.575 s, both rounds: 4 and 20, difference -16 [-30 to -4]  WORKS

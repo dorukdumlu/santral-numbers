@@ -125,6 +125,9 @@ Run on 27 December 2026, 1,759 turns per arm, none without a result. Full output
   other languages in 596 of 1,759 turns (671 at 16 kHz). Its cuts and its pair with nova say little, because it
   has few long numbers right to begin with. Why it does this, and whether it does so on clean speech, I did not test.
 - **Waiting after the last speech chunk, median:** nova 0.80 s, flux 0.65 s, flux16 0.55 s.
+  These include my own uplink, which fell behind at times. Over the streams that kept within 1 s: 0.80, 0.58 and 0.47 s.
+- **The cuts are not made by the network.** 14 of nova's 15 fall on a real pause of 0.5 s or more in the recording, the
+  other on one of 0.44 s ([network.txt](network.txt)).
 
 **A fault in my reading, found after the first scoring.** The first scoring gave nova 132 turns and "costs accuracy". I
 read the turns and found words counted twice: when an `UtteranceEnd` came, the client kept words that were not final yet,

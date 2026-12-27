@@ -1,0 +1,14 @@
+
+Phone, nova: lag median 0.42 s, over 2 s in 195 of 1759
+    waiting time, streams with a lag of at most 1 s: median 0.80 s, 90th percentile 1.22 s, 117 turns
+    pauses in the recordings at the 15 cuts: 14 of 0.5 s or more; all: 0.44 0.56 0.70 0.86 0.86 0.86 0.94 0.94 1.00 1.04 1.08 1.18 1.46 1.50 1.76
+
+Phone, flux: lag median 0.54 s, over 2 s in 50 of 1759
+    waiting time, streams with a lag of at most 1 s: median 0.58 s, 90th percentile 1.06 s, 128 turns
+    pauses in the recordings at the 12 cuts: 10 of 0.5 s or more; all: 0.14 0.38 0.54 0.56 0.70 0.76 0.86 0.92 1.04 1.46 1.48 2.08
+
+Phone, flux16: lag median 0.45 s, over 2 s in 75 of 1759
+    waiting time, streams with a lag of at most 1 s: median 0.47 s, 90th percentile 1.05 s, 130 turns
+    pauses in the recordings at the 13 cuts: 11 of 0.5 s or more; all: 0.14 0.38 0.56 0.64 0.68 0.70 0.76 0.84 0.86 0.94 1.04 1.46 2.22
+
+Clean run: not complete yet

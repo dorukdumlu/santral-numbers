@@ -73,7 +73,9 @@ the post about it gets a correction at the top.
 - Recorded role-play calls, ten speakers. One day, one computer, one network. The times hold for this setup only.
 - The file outputs are from 16 and 17 December 2026. A provider may have changed a model since.
 
-## Change on 27 December 2026, before any request
+## Change on 27 December 2026: Deepgram only
+
+Written without seeing any output. The trial for Deepgram had started 30 seconds before this was committed.
 
 I have no Soniox account to run with, so the first run is Deepgram only: nova and flux. What that means:
 
@@ -85,6 +87,18 @@ I have no Soniox account to run with, so the first run is Deepgram only: nova an
 - **Question 4** is reported for each system alone.
 - **Added: nova with flux as a pair**, on both transcripts, as counts without a verdict. Both come from one provider and
   may share errors, so this says nothing about two providers.
+
+## Change on 27 December 2026, after the trial
+
+The trial sent ten turns without a long number to nova and flux. I read those transcripts. No turn with a long number has
+been sent.
+
+- **Added arm, flux16:** the same Flux model with the audio converted to 16 kHz. Flux wrote much worse Turkish than Nova,
+  one turn in Norwegian, although it confirmed the Turkish hint. Deepgram recommends 16 kHz for Flux, so 8 kHz may be
+  unfair to it. The conversion adds no sound that was not there. Both arms are run in full and both are reported.
+- **Opening a connection:** about a quarter of the connections to Deepgram hung for 15 seconds, also without a key and
+  without audio. The client now gives up after 4 seconds and opens a new one, up to ten times. This happens before any
+  audio is sent and does not count as one of the three tries. The times in question 4 start after the connection is open.
 
 ## Trial
 

@@ -64,7 +64,7 @@ def main():
     T = [k for k in range(len(refs)) if L[k]]
     nums = lambda text: [long_numbers(text(i), R[k]) for k, i in enumerate(ids)]
     file = {'soniox': nums(lambda i: hyps['soniox'].get(i, '')), 'nova': nums(lambda i: hyps['deepgram'].get(i, ''))}
-    file['flux'] = file['nova']                                       # another model: its difference is not a cost of streaming
+    file['flux'] = file['flux16'] = file['nova']                                       # another model: its difference is not a cost of streaming
     n, k, line = pair(file['soniox'], file['nova'], L, calls)
     assert (len(T), n, k) == (162, 128, 126), (len(T), n, k)          # the published result, from the same code
     print(f'File outputs: {len(T)} turns with a long number; soniox + nova: {line}')
@@ -88,9 +88,9 @@ def main():
         for name, X in (('whole', W), ('first', F)):
             n, k, line = pair(X['soniox'], X[b], L, calls)
             print(f'    soniox + {b}, {name}: {line}' + (f'  {verdict(n, k)}' if (b, name) == ('nova', 'whole') else ''))
-    if 'nova' in S and 'flux' in S:
+    for b in [x for x in ('flux', 'flux16') if x in S and 'nova' in S]:
         for name, X in (('whole', W), ('first', F)):
-            print(f'    nova + flux (one provider), {name}: {pair(X["nova"], X["flux"], L, calls)[2]}')
+            print(f'    nova + {b} (one provider), {name}: {pair(X["nova"], X[b], L, calls)[2]}')
     print('    one system, whole:', ', '.join(f'{a} right in {sum(W[a][k] == L[k] for k in T)} of {len(T)}, '
           f'a long number nobody said in {sum(bool(W[a][k]) for k in range(len(refs)) if not L[k])}' for a in S))
 
@@ -104,9 +104,9 @@ def main():
     print('\nQ3 against the file')
     for a in S:
         f, w = [file[a][k] == L[k] for k in T], [W[a][k] == L[k] for k in T]
-        print(f'    {a}{" (against the nova file)" if a == "flux" else ""}: file {sum(f)}, streaming {sum(w)}; only in the file {sum(x and not y for x, y in zip(f, w))}, '
+        print(f'    {a}{" (against the nova file)" if a.startswith("flux") else ""}: file {sum(f)}, streaming {sum(w)}; only in the file {sum(x and not y for x, y in zip(f, w))}, '
               f'only in streaming {sum(y and not x for x, y in zip(f, w))}'
-              + ('  COSTS ACCURACY' if a != 'flux' and sum(f) - sum(w) >= 8 else ''))
+              + ('  COSTS ACCURACY' if not a.startswith('flux') and sum(f) - sum(w) >= 8 else ''))
 
     print('\nQ4 waiting time after the last speech chunk')
     for a in S:

@@ -1,18 +1,20 @@
-# Sends the caller turns to three streaming recognizers at the speed of speech and stores every message. Rules: PROTOCOL.md.
+# Sends the caller turns to streaming recognizers at the speed of speech and stores every message. Rules: PROTOCOL.md.
 #   python -X utf8 streaming/client.py --trial            ten turns per arm
 #   python -X utf8 streaming/client.py                    all turns; run it again to continue after a stop
 # Keys come from SONIOX_API_KEY and DEEPGRAM_API_KEY and are never written.
 import argparse, asyncio, json, os, pathlib, random, sys, time, wave
 from urllib.parse import urlencode
 
+import numpy as np
 import websockets
+from scipy.signal import resample_poly
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = pathlib.Path(os.environ.get('SANTRAL_DATA', ROOT / 'data'))
 RATE, CHUNK_S = 8000, 0.08
-CHUNK = int(RATE * CHUNK_S) * 2
 SILENCE = dict(least=2.0, no_text=3.0, most=7.0)
-TRIES = 3
+TRIES = 3                                                             # of a whole turn
+OPENS, OPEN_S = 10, 4                                                 # of opening a connection, before anything is sent
 
 
 class Stop(Exception):
@@ -39,7 +41,13 @@ class Turn:
         return ' '.join(x for x in (*self.done, self.open_text()) if x)
 
 
+def twice(pcm):
+    """8 kHz to 16 kHz. Adds no sound above 4 kHz."""
+    return np.clip(np.rint(resample_poly(np.frombuffer(pcm, '<i2').astype(float), 2, 1)), -32768, 32767).astype('<i2').tobytes()
+
+
 class Soniox:
+    rate = RATE
     key, slots, gap = 'SONIOX_API_KEY', 9, 0.65                       # limits: 10 streams at once, 100 starts a minute
     url = 'wss://stt-rt.soniox.com/transcribe-websocket'
     start = json.dumps(dict(model='stt-rt-v6', audio_format='pcm_s16le', sample_rate=RATE, num_channels=1,
@@ -64,6 +72,7 @@ class Soniox:
 
 
 class Nova:
+    rate = RATE
     key, slots, gap = 'DEEPGRAM_API_KEY', 20, 0.1
     url = 'wss://api.deepgram.com/v1/listen?' + urlencode(dict(
         model='nova-3', language='tr', encoding='linear16', sample_rate=RATE, channels=1, punctuate='true', smart_format='false',
@@ -89,6 +98,7 @@ class Nova:
 
 
 class Flux:
+    rate = RATE
     key, slots, gap = 'DEEPGRAM_API_KEY', 20, 0.1
     url = 'wss://api.deepgram.com/v2/listen?' + urlencode(dict(
         model='flux-general-multi-v1.5', language_hint='tr', encoding='linear16', sample_rate=RATE))
@@ -105,7 +115,12 @@ class Flux:
             raise RuntimeError(str(m.get('code') or m.get('description')))
 
 
-ARMS = {'soniox': Soniox, 'nova': Nova, 'flux': Flux}
+class Flux16(Flux):
+    rate = 2 * RATE
+    url = Flux.url.replace(f'sample_rate={RATE}', f'sample_rate={2 * RATE}')
+
+
+ARMS = {'soniox': Soniox, 'nova': Nova, 'flux': Flux, 'flux16': Flux16}
 
 
 def replay(arm, messages):
@@ -116,9 +131,10 @@ def replay(arm, messages):
     return turn
 
 
-async def send_audio(ws, pcm, turn, clock, speed):
+async def send_audio(ws, pcm, turn, clock, speed, rate):
     """Returns the time the last speech chunk went out."""
-    pcm += b'\0' * (-len(pcm) % CHUNK)
+    size = int(rate * CHUNK_S) * 2
+    pcm += b'\0' * (-len(pcm) % size)
     begin, n = clock(), 0
 
     async def pace(chunk):
@@ -127,25 +143,37 @@ async def send_audio(ws, pcm, turn, clock, speed):
         n += 1
         await asyncio.sleep(max(0, (begin + n * CHUNK_S / speed) - clock()))
 
-    for i in range(0, len(pcm), CHUNK):
-        await pace(pcm[i:i + CHUNK])
+    for i in range(0, len(pcm), size):
+        await pace(pcm[i:i + size])
     spoken, sent = clock(), 0.0
     while sent < SILENCE['most']:
         if sent >= SILENCE['least'] and turn.ends and not turn.open_text():
             break
         if sent >= SILENCE['no_text'] and not turn.whole():
             break
-        await pace(b'\0' * CHUNK)
+        await pace(b'\0' * size)
         sent += CHUNK_S
     return spoken
 
 
+async def connect(a, url):
+    for k in range(1, OPENS + 1):
+        try:
+            return k, await websockets.connect(url, additional_headers={'Authorization': f'{a.auth} {os.environ[a.key]}'},
+                                               open_timeout=OPEN_S, close_timeout=5, max_size=None)
+        except (OSError, asyncio.TimeoutError):
+            if k == OPENS:
+                raise
+
+
 async def one(arm, pcm, url=None, speed=1.0):
     a, turn, log = ARMS[arm], Turn(), []
+    if a.rate != RATE:
+        pcm = twice(pcm)
+    opens, ws = await connect(a, url or a.url)
     zero = time.perf_counter()
     clock = lambda: time.perf_counter() - zero
-    async with websockets.connect(url or a.url, additional_headers={'Authorization': f'{a.auth} {os.environ[a.key]}'},
-                                  open_timeout=15, close_timeout=5, max_size=None) as ws:
+    async with ws:
         async def listen():
             async for raw in ws:
                 t, m = round(clock(), 4), json.loads(raw)
@@ -156,7 +184,7 @@ async def one(arm, pcm, url=None, speed=1.0):
         try:
             if a.start:
                 await ws.send(a.start)
-            mouth = asyncio.create_task(send_audio(ws, pcm, turn, clock, speed))
+            mouth = asyncio.create_task(send_audio(ws, pcm, turn, clock, speed, a.rate))
             await asyncio.wait({ear, mouth}, return_when=asyncio.FIRST_COMPLETED)
             if ear.done():                                            # the server hung up before the audio was out
                 mouth.cancel()
@@ -167,7 +195,7 @@ async def one(arm, pcm, url=None, speed=1.0):
             await asyncio.wait_for(ear, 20)
         finally:
             ear.cancel()
-    return dict(spoken=round(spoken, 4), messages=log)
+    return dict(spoken=round(spoken, 4), opens=opens, messages=log)
 
 
 async def run_arm(arm, turns, path, urls, speed):

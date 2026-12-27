@@ -27,7 +27,7 @@ def fake(arm, script):
     def flux(kind, text):
         return dict(type='TurnInfo', event='EndOfTurn' if kind == 'end' else 'Update', transcript=text)
 
-    make = dict(soniox=soniox, nova=nova, flux=flux)[arm]
+    make = dict(soniox=soniox, nova=nova, flux=flux, flux16=flux)[arm]
 
     async def serve(ws):
         serve.auth.append(ws.request.headers['Authorization'])
@@ -42,7 +42,7 @@ def fake(arm, script):
                     continue
                 assert m == client.ARMS[arm].close
                 break
-            assert len(m) == client.CHUNK
+            assert len(m) == client.ARMS[arm].rate * 2 * 8 // 100
             got += client.CHUNK_S
             serve.seconds = got
             while left and left[0][0] <= got:
@@ -134,6 +134,39 @@ def test_a_bad_key_stops_the_run(tmp_path, monkeypatch):
     s = fake('soniox', []); s.drop = 10 ** 6
     assert arm_run(tmp_path, s, n=12) == []
     assert len(s.auth) <= 45
+
+
+def test_flux16_audio_and_address():
+    import numpy as np
+    x = (8000 * np.sin(2 * np.pi * 440 * np.arange(8000) / 8000)).astype('<i2')
+    y = np.frombuffer(client.twice(x.tobytes()), '<i2')
+    assert len(y) == 16000 and np.abs(y[::2][100:-100] - x[100:-100]).max() < 80
+    assert 'sample_rate=16000' in client.Flux16.url and 'sample_rate=8000' in client.Flux.url
+
+
+def test_a_connection_that_hangs_is_opened_again(monkeypatch):
+    monkeypatch.setattr(client, 'OPEN_S', 0.3)
+    hung = []
+
+    async def go():
+        async def hang(r, w):
+            hung.append(w)
+            if len(hung) <= 2:
+                return await asyncio.sleep(3)
+            r2, w2 = await asyncio.open_connection('127.0.0.1', real.sockets[0].getsockname()[1])
+
+            async def pipe(a, b):
+                while data := await a.read(65536):
+                    b.write(data)
+                b.close()
+            await asyncio.gather(pipe(r, w2), pipe(r2, w), return_exceptions=True)
+        async with websockets.serve(fake('nova', [(0.5, 'end', A)]), '127.0.0.1', 0) as real:
+            door = await asyncio.start_server(hang, '127.0.0.1', 0)
+            got = await client.one('nova', b'\1\0' * 8000, f'ws://127.0.0.1:{door.sockets[0].getsockname()[1]}', SPEED)
+            door.close()
+        return got
+    got = asyncio.run(go())
+    assert got['opens'] == 3 and client.replay('nova', got['messages']).whole() == A
 
 
 def test_scoring_rules():

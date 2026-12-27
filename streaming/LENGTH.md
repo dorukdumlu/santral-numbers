@@ -38,3 +38,25 @@ The two stored rounds of 165 turns with 0.5 s of silence. No requests. The rule 
 
 The rule of WAIT.md split 4 numbers in the two rounds. **So this can show a shorter wait, but hardly fewer splits.** Cases 2 and 3 are
 reported and not tested. The wait follows from the last words of nova: a number that nova heard with a digit too few costs 2.0 s.
+
+## Results
+
+Full output: [length.txt](length.txt). 165 turns with a long number, each in two rounds.
+
+| | Split numbers | Average wait at the end of these turns |
+|---|---|---|
+| 0.5 s for everyone | 11 and 11 | 0.50 s |
+| 1.0 s after a number word | 2 and 2 | 0.89 s |
+| **knows the length** | **0 and 1** | **0.58 s** |
+| knows the possible lengths | 0 and 1 | 0.73 s |
+| expects one digit too many | 0 and 1 | 1.65 s |
+
+**Works, by the test above:** 1 split against 4, and 0.31 s less wait [0.24 to 0.36].
+
+- What is shown is the shorter wait. 1 against 4 is too few to say that it splits less than the rule of WAIT.md.
+- The one split left is a turn in which nova reported the new speech 2.2 s late, in the round with the slow uplink.
+- A wrong length does not break numbers, but it costs 1.65 s. This belongs next to the question the agent asks, not in one setting for all.
+- 5% of the turns wait the full 2.0 s: nova missed a digit, or the caller corrected themselves or said the number in parts. An agent knows
+  at that moment that the number is not complete, and can ask for it.
+- The wait follows from the rule and nova's words. It was not timed live. The recordings are the same as in WAIT.md and SMART.md, so this
+  has not been shown on new callers.

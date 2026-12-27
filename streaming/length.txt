@@ -1,0 +1,15 @@
+Possible lengths: bank_card_loss [6]; bank_dispute [5, 6, 8]; bank_info_update [5, 8, 10, 11]; ecom_return [6, 9]; ecom_tracking [6, 9]; ins_accident [6]; ins_health [6, 9]; telco_bill [6]
+165 turns with a long number, 2 rounds
+                               split numbers   average wait    0.5 s  1.0 s  2.0 s
+    0.5 s for everyone            11 and 11       0.500 s      100%     0%     0% 
+    1.0 s after a number word      2 and  2       0.888 s       22%    78%     0% 
+    knows the length               0 and  1       0.582 s       93%     2%     5% 
+    knows the possible lengths     0 and  1       0.727 s       67%    27%     6% 
+    expects one digit too many     0 and  1       1.648 s       23%     1%    76% 
+    knows the length: splits 1 against 4, wait -0.306 s [-0.363 to -0.244]  WORKS
+    knows the possible lengths: splits 1 against 4, wait -0.161 s [-0.228 to -0.094]
+    expects one digit too many: splits 1 against 4, wait +0.761 s [+0.684 to +0.837]
+Splits, both rounds
+    1.0 s after a number word: AJ_pYcSxqF7AZ4e_U004 (round 1), AJ_VuVZ7wCjB7gg_U012 (round 1), AJ_pYcSxqF7AZ4e_U004 (round 2), AJ_k4ptdqzvvvLM_U005 (round 2)
+    knows the length: AJ_k4ptdqzvvvLM_U005 (round 2)
+    knows the possible lengths: AJ_k4ptdqzvvvLM_U005 (round 2)

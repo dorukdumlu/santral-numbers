@@ -1,0 +1,4 @@
+165 turns with a long number, from 91 calls
+audio starts 0 ms later: finished at 40 of 63 pauses inside a number; at any of them in 33 of 41 numbers with a pause (30 calls), 20% of all; at the end of the turn in 155 of 165 (94%)
+audio starts 10 ms later: finished at 40 of 63 pauses inside a number; at any of them in 33 of 41 numbers with a pause (30 calls), 20% of all; at the end of the turn in 156 of 165 (95%)
+audio starts 20 ms later: finished at 40 of 63 pauses inside a number; at any of them in 34 of 41 numbers with a pause (30 calls), 21% of all; at the end of the turn in 153 of 165 (93%)

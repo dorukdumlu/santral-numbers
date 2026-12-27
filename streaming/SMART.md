@@ -79,3 +79,6 @@ For reading only, chosen after the table above. Full output: [smart_more.txt](sm
 **Do not compare these counts with the live run of WAIT.md.** 0.5 s for everyone splits 34 numbers here and 11 there. 10 of the 11 are
 among the 34. Pipecat's VAD notices only after 0.2 s that speech goes on. Without that delay it is 23 (the rule 6, Smart Turn 1.2 31, both 4). The rest
 is not explained: nova has its own way to measure silence. The order of the methods is the same with and without the delay.
+
+**Asked at every pause.** [pauses.txt](pauses.txt) counts Smart Turn's answers alone. 41 of the 165 numbers have a pause inside
+them that the VAD hears. In 33 of these 41 Smart Turn says "complete" at one of the pauses, and at the real end of the turn in 155 of 165.

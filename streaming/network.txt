@@ -11,4 +11,8 @@ Phone, flux16: lag median 0.45 s, over 2 s in 75 of 1759
     waiting time, streams with a lag of at most 1 s: median 0.47 s, 90th percentile 1.05 s, 130 turns
     pauses in the recordings at the 13 cuts: 11 of 0.5 s or more; all: 0.14 0.38 0.56 0.64 0.68 0.70 0.76 0.84 0.86 0.94 1.04 1.46 2.22
 
-Clean run: not complete yet
+Clean run: word error rate of streams that kept up and streams that did not
+    nova16  lag up to 2 s: 4.3% of 114 clips | over 2 s: 4.2% of 224 clips
+    nova    lag up to 2 s: 5.1% of 57 clips | over 2 s: 4.7% of 281 clips
+    flux16  lag up to 2 s: 11.1% of 122 clips | over 2 s: 9.3% of 216 clips
+    flux    lag up to 2 s: 13.8% of 88 clips | over 2 s: 12.1% of 250 clips

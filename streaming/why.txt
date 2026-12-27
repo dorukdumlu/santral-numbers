@@ -1,0 +1,24 @@
+
+Phone, by words in the reference
+       1 to 3      261 turns  nova  19.2%  flux  85.4%  other language in 34% (flux)
+       3 to 6      352 turns  nova  13.2%  flux  73.7%  other language in 35% (flux)
+       6 to 11     490 turns  nova  12.5%  flux  59.2%  other language in 36% (flux)
+      11 to 21     377 turns  nova  10.8%  flux  45.6%  other language in 32% (flux)
+      21 to 999    278 turns  nova  11.6%  flux  31.7%  other language in 32% (flux)
+
+Phone, by loudness of the turn, dB below full scale
+     -90 to -40      7 turns  nova  40.0%  flux 100.0%  other language in 14% (flux)
+     -40 to -35     59 turns  nova  42.9%  flux  83.6%  other language in 42% (flux)
+     -35 to -30    318 turns  nova  24.2%  flux  61.4%  other language in 46% (flux)
+     -30 to -25    694 turns  nova   9.6%  flux  43.4%  other language in 35% (flux)
+     -25 to -20    620 turns  nova   6.1%  flux  34.0%  other language in 26% (flux)
+     -20 to 0       61 turns  nova   6.0%  flux  34.9%  other language in 28% (flux)
+
+standard: other language in 28% of 1359 turns
+
+challenging: other language in 54% of 400 turns
+
+Clean at 8 kHz, by words in the reference
+       1 to 11      68 turns  nova   4.4%  flux  13.0%  other language in 4% (flux)
+      11 to 21     189 turns  nova   4.2%  flux  12.9%  other language in 14% (flux)
+      21 to 999     81 turns  nova   5.6%  flux  11.9%  other language in 12% (flux)

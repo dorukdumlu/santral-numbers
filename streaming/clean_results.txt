@@ -1,0 +1,11 @@
+338 clips, 145 sentences
+
+Word error rate
+    nova16    4.2% [3.3-5.3]
+    nova      4.7% [3.7-6.0]
+    flux16    9.9% [8.2-11.8]   a language other than Turkish in 5 clips
+    flux     12.5% [10.9-14.3]   a language other than Turkish in 39 clips
+
+Flux against Nova, 16 kHz: +5.7 points [4.5-7.0]  BOTH
+8 kHz against 16 kHz, nova: +0.5 points [0.2-0.9]
+8 kHz against 16 kHz, flux: +2.6 points [1.5-3.7]
